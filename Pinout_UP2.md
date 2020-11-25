@@ -1,6 +1,6 @@
 # Pinout
 
-> ![](https://github.com/up-board/up-community/blob/main/images/up2pinout.JPG)![](https://github.com/up-board/up-community/blob/main/images/up2pinout_legends.JPG)
+> ![](https://github.com/up-board/up-community/blob/main/images/up2/up2pinout.JPG)![](https://github.com/up-board/up-community/blob/main/images/up2/up2pinout_legends.JPG)
 
 ***
 
@@ -135,7 +135,7 @@ You should now see the I2C configuration menu.
  LPSS I2C #2 refers to I2C1 on HAT pins 3,5
 ```
 * To change the speed on I2C1, **select Set LPSS I2C #2 Speed** and press **Enter**.
-![](https://github.com/up-board/up-community/blob/main/images/900px-I2C_Speeds_UP2.jpg)
+![](https://github.com/up-board/up-community/blob/main/images/up2/900px-I2C_Speeds_UP2.jpg)
 
 
 * The 4 speeds listed are:
