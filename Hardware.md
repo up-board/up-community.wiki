@@ -1,1 +1,74 @@
-hw
+# Intro
+## [I/O Matrix Overview](https://github.com/up-board/up-community/wiki/IO_Matrix_Overview)
+
+# UP Products
+## UP Xtreme
+* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP_Xtreme)
+* [Pinout](https://github.com/up-board/up-community/wiki/Pinout_Xtreme)
+* [Pinout MCU](https://github.com/up-board/up-community/wiki/Pinout_Xtreme_MCU)
+* [UP Xtreme Carrier Boards](https://github.com/up-board/up-community/wiki/Carrier_boards)
+* Longevity:2034
+
+## UP Core Plus
+* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP_Core_Plus)
+* [Pinout](https://github.com/up-board/up-community/wiki/Pinout_UP_Core_Plus)
+* [UP Xtreme Carrier Boards](https://github.com/up-board/up-community/wiki/Carrier_boards)
+* Longevity:2031
+
+## UP Squared
+* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP2)
+* [Pinout](https://github.com/up-board/up-community/wiki/Pinout_UP2)
+* Longevity:2031
+
+## UP Core
+* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP_Core)
+* [Pinout](https://github.com/up-board/up-community/wiki/Pinout_UP_Core)
+* [UP Core Carrier Boards](https://github.com/up-board/up-community/wiki/Carrier_boards_UP_Core)
+* [How to remove heatsink?](https://github.com/up-board/up-community/wiki/Remove_Heatsink_UP_Core)
+* Longevity:2024
+
+## UP Board
+* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP)
+* [Pinout](https://github.com/up-board/up-community/wiki/Pinout)
+* Longevity:2024
+
+
+## Peripherals
+
+* [Audio](https://github.com/up-board/up-community/wiki/Audio)
+* [Bluetooth](https://github.com/up-board/up-community/wiki/Bluetooth)
+* FutureLabs touchscreens:
+  * [10" DSI Kit](https://up-community.org/downloads/download/22-documentation/21-dsam-101jdhx30bp1u1_01)
+  * [7" DSI Kit](https://up-community.org/downloads/download/22-documentation/30-dsam-07x0ettx30003u1_01)
+* [Intel RealSense cameras](https://github.com/up-board/up-community/wiki/RealSense)
+* [Serial console](https://github.com/up-board/up-community/wiki/Serial-Console)
+* [Wireless](https://github.com/up-board/up-community/wiki/Wireless)
+
+## Hardware Attached on Top (HAT)
+
+A list of HATs which have been verified on UP can be found here:
+
+* [Verified HATs](https://github.com/up-board/up-community/wiki/Verified_HATs)
+
+### For more detailed information on individual HATs, please consult the following pages:
+
+* [PoE HAT](https://github.com/up-board/up-community/wiki/PoE_Hat)
+* [TFT Display HATs](https://github.com/up-board/up-community/wiki/TFT_Display_HATs)
+* [GrovePi](https://github.com/up-board/up-community/wiki/GrovePi)
+* [Adafruit](https://github.com/up-board/up-community/wiki/Adafruit)
+* [SIGFOX](https://github.com/up-board/up-community/wiki/Sigifox)
+* [PiFace](https://github.com/up-board/up-community/wiki/PiFace)
+* [Olmatic](https://github.com/up-board/up-community/wiki/Olmatic)
+
+
+## Connectivity
+
+Tutorials and Guides for Network interfaces available on UP Series
+
+* [GPS](https://github.com/up-board/up-community/wiki/GPS)
+
+## Other
+
+* ABS chassis for hobbyists ([Sketchfab preview](https://sketchfab.com/models/c38cb411538d41c281d08b0f8ed3b875))
+<!---* [ABS_chassis_assembly_instructions]--->
+
