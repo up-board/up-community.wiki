@@ -1,0 +1,1 @@
+**NOTE**: _This wiki is the main source of documentation for developers working with (or contributing to) the UP products. If this is your first time hearing about UP, we recommend starting with our main [UP](https://up-board.org/) website, and our [UP community](https://forum.up-community.org/) page._
