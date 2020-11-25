@@ -2,7 +2,7 @@
 
 
 Connect the carrier board as shown in the picture, including the additional cable. <br>
-> ![](https://github.com/up-board/up-community/blob/main/images/450px-VisionPlusX_UPXtreme.png)
+> ![](https://github.com/up-board/up-community/blob/main/images/xtreme/450px-VisionPlusX_UPXtreme.png)
 > <br> Vision Plus with UP Xtreme
 
 You can now power on the system and the 3 Myriad-X devices on the carrier board will be automatically available by the Operating System as USB3.0 devices.
