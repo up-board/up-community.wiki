@@ -1,13 +1,13 @@
 The UP board can be controlled without a monitor or input peripherals (_headless_ setup) but through a serial connection to a host machine. Various hardware ports can be enabled for this serial console. The following sections document the procedure for each of them.
 
 # 10-pin connector CN7 (UART0)
-> ![](https://github.com/up-board/up-community/blob/main/images/300px-Up-drawing-highlight-cn7.png) 
+> ![](https://github.com/up-board/up-community/blob/main/images/serialconsole/300px-Up-drawing-highlight-cn7.png) 
 > <br> Location of 10-pin connector CN7 on the UP board, highlighted in blue
 
-> ![](https://github.com/up-board/up-community/blob/main/images/300px-10-pin-adapter.png)
+> ![](https://github.com/up-board/up-community/blob/main/images/serialconsole/300px-10-pin-adapter.png)
 > <br>CN7 adapter to serial + USB2.0. Find it at [UP shop](https://up-shop.org/up-peripherals/110-usb-20-pin-header-cable.html)
 
-> ![](https://github.com/up-board/up-community/blob/main/images/300px-FTDI_Cable.jpg)
+> ![](https://github.com/up-board/up-community/blob/main/images/serialconsole/300px-FTDI_Cable.jpg)
 > <br> FTDI (serial to USB) cable
 
 The `UART0` interface can be found in pins 9 and 10 on 10-pin connector <tt>CN7</tt>.
@@ -83,17 +83,17 @@ The adapter from the [UP shop](http://up-shop.org/up-board-chassis-peripherals/5
 <td>9    </td>
 <td> <tt>UART0_RXD</tt> </td>
 <td rowspan="3"> <tt>UART0</tt> </td>
-<td> 3-pin: pin 2 <img src="https://github.com/up-board/up-community/blob/main/images/75px-Wire_red.png" alt="" ></img>
+<td> 3-pin: pin 2 <img src="https://github.com/up-board/up-community/blob/main/images/serialconsole/75px-Wire_red.png" alt="" ></img>
 </td></tr>
 <tr>
 <td>10   </td>
 <td> <tt>UART0_TXD</tt>                               </td>
-<td> 3-pin: pin 1 <img src="https://github.com/up-board/up-community/blob/main/images/75px-Wire_white.png" alt="" ></img> (with ▲ mark)
+<td> 3-pin: pin 1 <img src="https://github.com/up-board/up-community/blob/main/images/serialconsole/75px-Wire_white.png" alt="" ></img> (with ▲ mark)
 </td></tr>
 <tr>
 <td>4, 8 </td>
 <td> <tt>GND</tt>                                     </td>
-<td> 3-pin: pin 3 <img src="https://github.com/up-board/up-community/blob/main/images/75px-Wire_black.png" alt="" ></img>
+<td> 3-pin: pin 3 <img src="https://github.com/up-board/up-community/blob/main/images/serialconsole/75px-Wire_black.png" alt="" ></img>
 </td></tr></table>
 
 For serial console usage, the 3-pin connector can then be brought to some other kind of serial cable (for instance, using jumper wires).
@@ -107,16 +107,16 @@ For a FTDI cable, for example, the mapping should be:
 <th>FTDI
 </th></tr>
 <tr>
-<td> 1 <img src="https://github.com/up-board/up-community/blob/main/images/75px-Wire_white.png" alt="" ></img> </td>
-<td> <img src="https://github.com/up-board/up-community/blob/main/images/75px-Wire_yellow.png" alt="" ></img> 5
+<td> 1 <img src="https://github.com/up-board/up-community/blob/main/images/serialconsole/75px-Wire_white.png" alt="" ></img> </td>
+<td> <img src="https://github.com/up-board/up-community/blob/main/images/serialconsole/75px-Wire_yellow.png" alt="" ></img> 5
 </td></tr>
 <tr>
-<td> 2 <img src="https://github.com/up-board/up-community/blob/main/images/75px-Wire_red.png" alt="" ></img>   </td>
-<td> <img src="https://github.com/up-board/up-community/blob/main/images/75px-Wire_orange.png" alt="" ></img> 4
+<td> 2 <img src="https://github.com/up-board/up-community/blob/main/images/serialconsole/75px-Wire_red.png" alt="" ></img>   </td>
+<td> <img src="https://github.com/up-board/up-community/blob/main/images/serialconsole/75px-Wire_orange.png" alt="" ></img> 4
 </td></tr>
 <tr>
-<td> 3 <img src="https://github.com/up-board/up-community/blob/main/images/75px-Wire_black.png" alt="" ></img> </td>
-<td> <img src="https://github.com/up-board/up-community/blob/main/images/75px-Wire_black.png" alt="" ></img> 1
+<td> 3 <img src="https://github.com/up-board/up-community/blob/main/images/serialconsole/75px-Wire_black.png" alt="" ></img> </td>
+<td> <img src="https://github.com/up-board/up-community/blob/main/images/serialconsole/75px-Wire_black.png" alt="" ></img> 1
 </td></tr>
 </table>
 
@@ -174,7 +174,7 @@ _Notes_
 * Jumper cables for the GPIO pins may be needed
 
 ## USB3.0 OTG port in device mode
-> ![](https://github.com/up-board/up-community/blob/main/images/450px-Usb-3.0-male-a-to-micro-b.png)`
+> ![](https://github.com/up-board/up-community/blob/main/images/serialconsole/450px-Usb-3.0-male-a-to-micro-b.png)`
 > USB 3.0 device mode (Type-A to Micro-B) cable`
 
 ### UP
