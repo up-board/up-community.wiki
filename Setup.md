@@ -32,7 +32,7 @@ To be able to set up the board, you'll need ''either'':
 
 ### Alternative Power sources
 * If your application doesn't require a lot of power, the UP board and UP Squared could also be powered through the 5V HAT pins
-*(Early innovators only) pre-production revisions of the boards should '''only''' be powered through the DC jack.
+* (Early innovators only) pre-production revisions of the boards should **only** be powered through the DC jack.
 
 ## Setup guides
 
@@ -64,5 +64,5 @@ Videos and Tutorials from our Community:
 
 
 ## [[FAQs]]
-* [#Not_Booting_or_Powering_up Not-Booting or Powering-Up](https://wiki.up-community.org/FAQs)
-* [Windows FAQs]()
+* [#Not_Booting_or_Powering_up Not-Booting or Powering-Up](https://github.com/up-board/up-community/wiki/FAQs)
+* [Windows FAQs](https://github.com/up-board/up-community/wiki/FAQs)
