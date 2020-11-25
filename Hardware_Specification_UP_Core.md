@@ -20,4 +20,4 @@
 
 * [2D & 3D drawing](https://downloads.up-community.org/download/2d3d-drawing-of-up-core-board/)
 * [Carrier board design guide](https://downloads.up-community.org/download/up-core-carrier-board-design-guide/)
-* [A1.1 PCB block diagram](https://github.com/up-board/up-community/blob/main/images/UP_Core_A1.1_block_diagram.jpg) : UPC-CHT01-A20-XXXX-A11 series
+* [A1.1 PCB block diagram](https://github.com/up-board/up-community/blob/main/images/upcore_and_upcplus/UP_Core_A1.1_block_diagram.jpg) : UPC-CHT01-A20-XXXX-A11 series
