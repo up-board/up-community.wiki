@@ -65,4 +65,4 @@ Videos and Tutorials from our Community:
 
 ## [[FAQs]]
 * [#Not_Booting_or_Powering_up Not-Booting or Powering-Up](https://github.com/up-board/up-community/wiki/FAQs)
-* [Windows FAQs](https://github.com/up-board/up-community/wiki/FAQs)
+* [Windows FAQs](https://github.com/up-board/up-community/wiki/FAQs#windows-issues)
