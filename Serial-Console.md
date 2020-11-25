@@ -10,7 +10,9 @@ The UP board can be controlled without a monitor or input peripherals (_headless
 > ![](https://github.com/up-board/up-community/blob/main/images/300px-FTDI_Cable.jpg)
 > <br> FTDI (serial to USB) cable
 
-The `UART0` interface can be found in pins 9 and 10 on 10-pin connector <tt>CN7</tt> (refer to the [connectors description document](https://up-community.org/downloads/summary/22-documentation/18-up-cht01-a10_rev_a10_connectors-description)).
+The `UART0` interface can be found in pins 9 and 10 on 10-pin connector <tt>CN7</tt>.
+
+<!---(refer to the [connectors description document](https://up-community.org/downloads/summary/22-documentation/18-up-cht01-a10_rev_a10_connectors-description))--->
 
 It is enabled as a debug terminal as early as the BIOS stage.
 
@@ -165,7 +167,7 @@ Run sudo /etc/init/ttyS4.conf and add this config:<br><br>
 ## 40-pin GPIO header (UART1)
 _Notes_
 * BIOS menus are not available through this interface by default.
-* Detailed instructions will be added here. For now, see: [Pinout#UART]()
+* Detailed instructions will be added here. For now, see: [Pinout_UART](https://github.com/up-board/up-community/wiki/Pinout#UART)
 
 ### Required parts
 * Serial cable (for example, an FTDI cable)
