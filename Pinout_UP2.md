@@ -1,4 +1,4 @@
-#Pinout
+# Pinout
 
 > ![](https://github.com/up-board/up-community/blob/main/images/up2pinout.JPG)![](https://github.com/up-board/up-community/blob/main/images/up2pinout_legends.JPG)
 
