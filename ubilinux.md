@@ -96,7 +96,11 @@ For example on my system with ubilinux 4.0 installer the command looks like,
 ```
 * Let’s write the ubilinux image to our Pendrive.
 
-{{Warning|These commands need to be run with root privileges and you risk to wipe out your hard disk if you do it incorrectly. Do this at your own risk.}}
+***
+
+> **Warning:** ***These commands need to be run with root privileges and you risk to wipe out your hard disk if you do it incorrectly. Do this at your own risk.***
+
+***
 
 * In the terminal type:
 
@@ -135,7 +139,7 @@ For example on my system with ubilinux 4.0 installer the command looks like,
 
 That's it! Now you can login using your chosen username and password.
 
-<big><em><span style="color: red; font-weight: bold;">Warning:</span> ubilinux 4 installer Errata</em></big>
+> **Warning**: ubilinux 4 installer Errata
 
 There's an issue where the installer may stop in some cases after the partitioning.
 
