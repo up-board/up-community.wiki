@@ -110,6 +110,6 @@ Intel® MAX® 5 CPLD
 ## Related links
 * [UP Xtreme Pinout](https://github.com/up-board/up-community/wiki/Pinout_Xtreme)
 * [UP Xtreme MCU Pinout](https://github.com/up-board/up-community/wiki/Pinout_Xtreme_MCU)
-* [UP Xtreme main page](http://www.up-board.org/up-xtreme/)
-* [UP Xtreme specification Document](https://up-board.org/wp-content/uploads/up-xtreme/Datasheet-UP-xtreme.pdf)
+* [UP Xtreme Main page](http://www.up-board.org/up-xtreme/)
+* [UP Xtreme Specifications page](https://up-board.org/wp-content/uploads/up-xtreme/Datasheet-UP-xtreme.pdf)
 
