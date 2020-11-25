@@ -29,6 +29,6 @@
 
 * [3D drawing](https://downloads.up-community.org/download/up-core-plus-3d-drawing/)
 * [Carrier board design guide](https://downloads.up-community.org/download/up-core-plus-carrier-board-design-guide/)
-* [Block diagram](https://github.com/up-board/up-community/blob/main/images/UP_Core_Plus_block_diagram.jpg)
+* [Block diagram](https://github.com/up-board/up-community/blob/main/images/upcore_and_upcplus/UP_Core_Plus_block_diagram.jpg)
 
 
