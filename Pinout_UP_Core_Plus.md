@@ -76,7 +76,7 @@ To enable access to SPI from userspace you should add an ACPI override on the ke
 3. Reboot the system</li>
 
 
-now you should see the SPI devices under /dev
+Now you should see the SPI devices under /dev
 ```
  $ ls /dev/spi*
  /dev/spidev1.0  /dev/spidev1.1
