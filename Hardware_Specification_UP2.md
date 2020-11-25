@@ -3,7 +3,7 @@
 * [Connector Specification](https://downloads.up-community.org/download/up-squared-connector-pin-guide-up-apl01/)
 * [2D/3D Drawings](https://downloads.up-community.org/download/up-squared-2d3d-drawings-v1-0/)
 * [2D/3D Drawings with heatsink](https://downloads.up-community.org/download/up-squared-2d-3d-drawings-heatsink/)
-* [Block diagram](https://github.com/up-board/up-community/blob/main/images/UP_Squared_block_diagram.jpg)
+* [Block diagram](https://github.com/up-board/up-community/blob/main/images/up2/UP_Squared_block_diagram.jpg)
 
 # SoC
 * [Intel Celeron N3550](https://ark.intel.com/products/95598/Intel-Celeron-Processor-N3350-2M-Cache-up-to-2_4-GHz)
