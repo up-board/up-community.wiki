@@ -1,6 +1,6 @@
 # Pinout
 
-> ![](https://github.com/up-board/up-community/blob/main/images/xtremepinout.JPG) ![](https://github.com/up-board/up-community/blob/main/images/xtremepinout_legend.JPG)
+> ![](https://github.com/up-board/up-community/blob/main/images/xtreme/xtremepinout.JPG) ![](https://github.com/up-board/up-community/blob/main/images/xtreme/xtremepinout_legend.JPG)
 
 ***
 
