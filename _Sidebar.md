@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](https://github.com/up-board/up-community/wiki)
 * [Setup](https://github.com/up-board/up-community/wiki/Setup)
 * [Hardware](https://github.com/up-board/up-community/wiki/Hardware)
 * [Software](https://github.com/up-board/up-community/wiki/Software)
