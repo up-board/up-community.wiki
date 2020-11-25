@@ -3,7 +3,7 @@
 * [Connector Specification](https://downloads.up-community.org/download/up-xtreme-users-manual-and-datasheet/)
 * [2D/3D Drawings](https://downloads.up-community.org/download/up-xtreme-2d3d-drawing/)
 * [Block diagram](https://wiki.up-community.org/images/f/f3/UP_Xtreme_block_diagram.JPG)
-* [Power Tree](https://github.com/up-board/up-community/blob/main/images/Up_xtreme_power_tree.jpg)
+* [Power Tree](https://github.com/up-board/up-community/blob/main/images/xtreme/Up_xtreme_power_tree.jpg)
 
 # SoC
 * [Intel Celeron](https://ark.intel.com/content/www/us/en/ark/products/193565/intel-celeron-processor-4305ue-2m-cache-2-00-ghz.html)
