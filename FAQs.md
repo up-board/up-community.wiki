@@ -1,0 +1,60 @@
+
+# Hardware Issues
+
+## Not Booting or Powering up
+
+### Hardware Requirements
+
+Please make sure you are using the correct PSU adapter with your board. Certified PSU are available from our shop: www.up-shop.org
+<br /><br />
+UP Board (5V only): 5V4A PSU https://up-shop.org/up-peripherals/65-dc-power-adapter-for-up-board-eu-plug.html
+<br />
+UP Core (5V only): 5V4A PSU https://up-shop.org/up-peripherals/65-dc-power-adapter-for-up-board-eu-plug.html
+<br />
+UP Squared (5V only): 5V6A PSU https://up-shop.org/up-peripherals/126-up-squared-power-supply-5v6a.html (power cord sold separately)
+<br />
+UP Core Plus (12V only): 12V5A PSU https://up-shop.org/up-peripherals/230-up-core-plus-power-supply-12v5a.html (power cord sold separately)
+<br />
+UP Xtreme (wide range 13+ to 60V): 19V3.42A PSU https://up-shop.org/up-peripherals/351-up-xtreme-power-supply.html (power cord sold separately)
+<br />
+
+### Test Procedure
+
+Boards: ALL
+OS: N/A
+
+* Restart your UP
+* Push the power button, on the same side of the DC jack
+* Pull-out the power cable from the DC jack
+* Remove the CMOS battery to clear BIOS for 30 seconds
+* Replug the CMOS battery
+* Plug in the power cable
+
+# BIOS Issues
+
+# WINDOWS Issues
+## Drivers 
+### Missing Drivers
+#### PWM
+
+![](https://github.com/up-board/up-community/blob/main/images/Missing_PWM.jpg)
+
+The unknown PCI device is PWM. The signal is provided directly from the Apollo Lake SoC, but Intel did not release a Windows driver for it.
+This I/O is not available on Windows 10, only Linux is supported.
+
+Boards affected:
+* UP Core Plus
+
+#### USB OTG
+![](https://github.com/up-board/up-community/blob/main/images/Missing_OTG_UPCP.jpg)
+
+The “Universal Serial Bus (USB) Controller” is referring to the USB OTG functionality on the micro USB port. 
+There is no driver available for Windows 10, the functionality is available only on Linux.
+
+
+Boards affected:
+* UP Core Plus
+* UP Squared
+
+
+* Resolution for Exclamation Yellow Mark after installing Windows driver
