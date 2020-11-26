@@ -7,9 +7,9 @@ It is possible to display images, movies, custom GUIs, and even desktops, on the
 The following TFT displays have been reported as working with UP:
 
 * [RPi-Display B+ - 2.8](http://www.watterott.com/en/RPi-Display-B-Plus)
-  * Verified by Björn Reichert: [link](http://upcommunity.org/forum/hardware/32-tested-compatible-little-lcd-tft-displays#150)
+  * Verified by Björn Reichert <!--(http://upcommunity.org/forum/hardware/32-tested-compatible-little-lcd-tft-displays#150)-->
 * [PiTFT 480x320 3.5" TFT (26 pin header)](https://www.adafruit.com/products/2097) / [PiTFT Plus 480x320 3.5" TFT (40 pin header)](https://www.adafruit.com/products/2441)
-  * Verified by Björn Reichert: [link](http://up-community.org/forum/hardware/32-tested-compatible-little-lcd-tft-displays#186)
+  * Verified by Björn Reichert <!--(http://up-community.org/forum/hardware/32-tested-compatible-little-lcd-tft-displays#186)-->
 * [PiTFT 320x240 2.8" TFT](https://www.adafruit.com/product/1601)
   * Verified by Emutex
 
