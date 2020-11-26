@@ -46,6 +46,7 @@ To be able to set up the board, you'll need ''either'':
   * [Yocto 2.1 (Krogoth)](https://github.com/emutex/meta-up-board/blob/krogoth/README)
   * [Yocto 2.0.1 (Jethro)](https://github.com/emutex/meta-up-board/blob/jethro/README)
 
+   [Yocto BSP layer](https://github.com/AAEONAEU-SW/meta-up-board/blob/sumo/README.md)
 
 * Deprecated:
   * [[ubilinux]]™
