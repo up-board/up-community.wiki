@@ -36,10 +36,10 @@
 ## Peripherals
 
 * [Audio](https://github.com/up-board/up-community/wiki/Audio)
-* [Bluetooth](https://github.com/up-board/up-community/wiki/Bluetooth)
+* [[Bluetooth]]
 * FutureLabs touchscreens:
-  * [10" DSI Kit](https://up-community.org/downloads/download/22-documentation/21-dsam-101jdhx30bp1u1_01)
-  * [7" DSI Kit](https://up-community.org/downloads/download/22-documentation/30-dsam-07x0ettx30003u1_01)
+  * [10" DSI Kit](https://up-community.org/downloads/download/22-documentation/21-dsam-101jdhx30bp1u1_01) -_broken link_
+  * [7" DSI Kit](https://up-community.org/downloads/download/22-documentation/30-dsam-07x0ettx30003u1_01) -_broken link_
 * [Intel RealSense cameras](https://github.com/up-board/up-community/wiki/RealSense)
 * [Serial console](https://github.com/up-board/up-community/wiki/Serial-Console)
 * [Wireless](https://github.com/up-board/up-community/wiki/Wireless)
