@@ -13,8 +13,7 @@
 <!---* [Projects](https://github.com/up-board/up-community/wiki/Projects)--->
 
 ***
-> ## 
-#### [UP Boards](https://up-board.org/)
-#### [UP Community Forums](https://forum.up-community.org/)
-#### [UP Downloads](https://downloads.up-community.org/)
-#### [UP Shop](http://www.up-shop.org/)
+> ### [UP Boards](https://up-board.org/)
+> ### [UP Community Forums](https://forum.up-community.org/)
+> ### [UP Downloads](https://downloads.up-community.org/)
+> ### [UP Shop](http://www.up-shop.org/)
