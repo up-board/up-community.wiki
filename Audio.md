@@ -1,5 +1,5 @@
 This page lists available options to get sound input and output on the UP/UP^2 board.
-# Up board 
+# UP board 
 
 ## HDMI audio 
 Audio output through HDMI and DP works on both [[Windows]] and [ubilinux](https://github.com/up-board/up-community/wiki/ubilinux). [Ubuntu](https://github.com/up-board/up-community/wiki/Ubuntu) 14.04 (Trusty Tahr) isn't supported, as it's currently running an older version of the kernel. Ubuntu HDMI audio support is supported on our kernel (4.10) on the 16.04 (Xenial Xerus).
