@@ -231,7 +231,7 @@ SPI
 
 ` sudo usermod -a -G spi ${USER}`
 
-i2c
+I2C
 
 ` sudo usermod -a -G i2c ${USER}`
 
