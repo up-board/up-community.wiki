@@ -27,7 +27,7 @@ In the case of [ubilinux](ubilinux), after installing you can run:
 * an empty USB drive
 
 ## Procedure 
-* Download the appropriate bios update for your board (UP Community Downloads[https://downloads.up-community.org])
+* Download the appropriate bios update for your board [UP Community Downloads](https://downloads.up-community.org)
 * Put the empty USB Pendrive in your pc.
 * Format it to FAT32.
 * Decompress the bios zip file into the formatted drive. At the end of those step you should have a USB drive similar to this:
