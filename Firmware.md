@@ -1,4 +1,4 @@
-# Official UEFI bios
+# Official UEFI BIOS
 
 The Official BIOS releases for the UP SBCs are available here: [UP Community Downloads](https://downloads.up-community.org)
 
@@ -7,7 +7,7 @@ The Official BIOS releases for the UP SBCs are available here: [UP Community Dow
 
 * [UP Squared BIOS History](https://github.com/up-board/up-community/wiki/UP_Squared_BIOS_History)
 
-# UEFI bios updates
+# UEFI BIOS updates
 
 ***
 
@@ -81,7 +81,7 @@ If the board is unusable and the regular update procedure can't be applied, the 
 If the board is unusable and the regular update procedure can't be applied, the board may be recoverable by directly flashing the BIOS chip with an SPI EEPROM programmer. See [BIOS chip flashing on UP Squared](BIOS_chip_flashing_on_UP_Squared) for instruction.
 
 
-# OpenSource UEFI bios 
+# OpenSource UEFI BIOS
 
 Intel made available the Open Source UEFI BIOS with support for UP2.
 You can find more information and all the necessary instructions from this link: [Open Source Firmware UP2](https://firmware.intel.com/projects/IntelAtomProcessorE3900)
