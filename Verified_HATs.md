@@ -6,7 +6,7 @@ Please add other HATs here that have been tested with the UP board. Instructions
 
 # UP VERIFIED HATs
 | Manufacturer | HAT | Status | Verified By | Instructions | Notes|
-|-|-|-|-|-|-|
+|-|-|:-:|-|-|-|
 | Adafruit | [Capacitive Touch HAT (MPR121)](https://www.adafruit.com/product/2340)|<img src="https://github.com/up-board/up-community/blob/main/images/green.jpg" height = "10" alt="" ></img> Fully working  | [Emutex](https://up-community.org/forum/profile/436-dan)| [How-To](Adafruit#Using_Adafruit_Capacitive_Touch_HAT_on_UP)| 
 | Adafruit | [16-Channel PWM / Servo HAT (PCA9685)](https://www.adafruit.com/product/2327)|<img src="https://github.com/up-board/up-community/blob/main/images/green.jpg" height = "10" alt="" ></img> Fully working| [Emutex](https://up-community.org/forum/profile/436-dan)| [How-To](Adafruit#Using_Adafruit_16-Channel_PWM_/_Servo_HAT_on_UP)| 
 | Adafruit | [DC & Stepper Motor HAT (TB6612)](https://www.adafruit.com/products/2348)|<img src="https://github.com/up-board/up-community/blob/main/images/green.jpg" height = "10" alt="" ></img> Fully working |[Emutex](https://up-community.org/forum/profile/436-dan)| [How-To](Adafruit#Using_Adafruit_DC_&_Stepper_Motor_HAT_on_UP)|
@@ -26,7 +26,7 @@ Please add other HATs here that have been tested with the UP board. Instructions
 # UP^2 VERIFIED HATs
 
 | Manufacturer | HAT | Status | Verified By | Instructions | Notes|
-|-|-|-|-|-|-|
+|-|-|:-:|-|-|-|
 | Adafruit| [Capacitive Touch HAT (MPR121)](https://www.adafruit.com/product/2340)|<img src="https://github.com/up-board/up-community/blob/main/images/green.jpg" height = "10" alt="" ></img> Fully working| [Emutex](https://up-community.org/forum/profile/436-dan)| [How-To](Adafruit#Using_Adafruit_Capacitive_Touch_HAT_on_UP)| 
 | Adafruit | [16-Channel PWM / Servo HAT (PCA9685)](https://www.adafruit.com/product/2327)|<img src="https://github.com/up-board/up-community/blob/main/images/green.jpg" height = "10" alt="" ></img> Fully working| [Emutex](https://up-community.org/forum/profile/436-dan)| [How-To](Adafruit#Using_Adafruit_16-Channel_PWM_/_Servo_HAT_on_UP)| 
 | Adafruit| [DC & Stepper Motor HAT (TB6612)](https://www.adafruit.com/products/2348)|<img src="https://github.com/up-board/up-community/blob/main/images/green.jpg" height = "10" alt="" ></img> Fully working| [Emutex](https://up-community.org/forum/profile/436-dan)| [How-To](Adafruit#Using_Adafruit_DC_&_Stepper_Motor_HAT_on_UP)| 
