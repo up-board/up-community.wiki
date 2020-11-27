@@ -1,5 +1,6 @@
 
-# Welcome to the UP Community wiki
+# <img src="https://github.com/up-board/up-community/blob/main/images/logo_frontpage_up-300x225.png" height = "50" alt="" ></img> Welcome to the UP Community wiki 
+
 
 The purpose of these wiki pages is to collect and share all useful technical information related to UP Board’s products, its hardware, software, and usage.
 
