@@ -107,5 +107,4 @@ If you would like to access the ADC function for 40 pin of UP Squared Atom E39xx
 
 ## Related links
 * [UP Squared Pinout](https://github.com/up-board/up-community/wiki/Pinout_UP2)
-* [UP Squared Main page](http://www.up-board.org/upsquared/)
-* [UP Squared Specifications page](http://www.up-board.org/upsquared/specifications-up2/)
+* [UP Squared Main page](http://up-board.org/upsquared/specifications/)
