@@ -12,7 +12,7 @@
 ## UP Core Plus
 * [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP_Core_Plus)
 * [Pinout](https://github.com/up-board/up-community/wiki/Pinout_UP_Core_Plus)
-* [UP Xtreme Carrier Boards](https://github.com/up-board/up-community/wiki/Carrier_boards)
+* [UP Core Plus Carrier Boards](https://github.com/up-board/up-community/wiki/Carrier_boards)
 * Longevity:2031
 
 ## UP Squared
