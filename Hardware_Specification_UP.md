@@ -50,7 +50,7 @@
 
 # Related links 
 * [Pinout](https://github.com/up-board/up-community/wiki/Pinout)
-* [UP Specifications page](http://www.up-board.org/specifications/)
-* [[Other documents]] (connector descriptions, drawings...)
+* [UP Specifications page](http://up-board.org/up/specifications/)
+* [Other documents](https://downloads.up-community.org/) (connector descriptions, drawings...)
 
 
