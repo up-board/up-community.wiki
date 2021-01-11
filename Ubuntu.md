@@ -5,9 +5,8 @@ Please refer to the following pages for setting up your board with Ubuntu:
 
 * [Ubuntu 16.04 installation and configuration](Ubuntu_16.04)
 * [Ubuntu 18.04 installation and configuration](Ubuntu_18.04)
-* [[Ubuntu 20.04 support is planned for Q4 2020]] *
+* [Ubuntu 20.04 support is planned for Q4 2020](Ubuntu_20.04)
 
-> *Originally planned for Q3
 
 # Compile your own Kernel for Ubuntu
 
