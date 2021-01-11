@@ -20,14 +20,13 @@ http://cdimage.ubuntu.com/releases/18.04.5/release/ubuntu-18.04.5-server-amd64.i
 * Insert the USB installer disk in an empty USB port and proceed with a normal Ubuntu installation.
   * While installing, do not select the option "automatic updates"
 
-# Install Ubuntu kernel 5.0.0 from PPA on Ubuntu 18.04 
+# Install Ubuntu kernel 5.4.0 from PPA on Ubuntu 18.04 
 
 This is the latest Kernel available for the UP Series. It has been validated on UP Board, UP Core, UP Squared, UP Core Plus, and UP Xtreme.
-It is the only Kernel for Ubuntu with support for UP Xtreme, it includes additional changes required by the Whiskey Lake-U SoC.
 
 After the reboot you need to add our repository:
 
-` sudo add-apt-repository ppa:aaeon-cm/upboard`
+` sudo add-apt-repository ppa:aaeon-cm/5.4-upboard
 
 Update the repository list
 
@@ -37,9 +36,9 @@ Remove all the generic installed kernel
 
 ` sudo apt-get autoremove --purge 'linux-.*generic'`
 
-Install our kernel:
+Install our kernel(18.04 and 20.04 share the same 5.4 kernel):
 
-` sudo apt-get install linux-generic-hwe-18.04-edge-upboard`
+` sudo apt-get install linux-generic-hwe-18.04-5.4-upboard`
 
 Install the updates:
 
@@ -54,20 +53,19 @@ Reboot
 After the reboot, you can verify that the kernel is indeed installed by typing
 ```
  $ uname -a
- Linux upxtreme-UP-WHL01 5.0.0-1-generic #2~upboard5-Ubuntu SMP Thu Jul 25 13:35:27 UTC 2019 x86_64 x86_64 x86_64 GNU/Linux
+ Linux upxtreme-UP-WHL01 5.4.0-1-generic #2~upboard2-Ubuntu SMP Thu Jul 25 13:35:27 UTC 2019 x86_64 x86_64 x86_64 GNU/Linux
 ```
-# Install Ubuntu kernel 5.0.0 locally from Debian packages on Ubuntu 18.04 
+# Install Ubuntu kernel 5.4.0 locally from debian packages on Ubuntu 18.04
 
-Download the next debian packages from our Launchpad site listing the archives inside **linux-hwe-edge - 5.0.0-1.2~upboard5**: 
+Download the next debian packages from our Launchpad site listing the archives inside **linux-hwe-edge - 5.4.0-1.2~upboard2**: 
 
-https://launchpad.net/~aaeon-cm/+archive/ubuntu/upboard/+packages
+https://launchpad.net/~aaeon-cm/+archive/ubuntu/5.4-upboard/+packages
 ```
- linux-headers-5.0.0-1_5.0.0-1.2~upboard5_all.deb 
- linux-headers-5.0.0-1-generic_5.0.0-1.2~upboard5_amd64.deb
- linux-image-unsigned-5.0.0-1-generic_5.0.0-1.2~upboard5_amd64.deb 
- linux-modules-5.0.0-1-generic_5.0.0-1.2~upboard5_amd64.deb
- linux-modules-extra-5.0.0-1-generic_5.0.0-1.2~upboard5_amd64.deb
- linux-source-5.0.0_5.0.0-1.2~upboard5_all.deb
+ linux-hwe-5.4-headers-5.4.0-1_5.4.0-1.0~upboard2_all.deb
+ linux-headers-5.4.0-1-generic_5.4.0-1.0~upboard2_amd64.deb
+ linux-image-unsigned-5.4.0-1-generic_5.4.0-1.0~upboard2_amd64.deb 
+ linux-modules-5.4.0-1-generic_5.4.0-1.0~upboard2_amd64.deb 
+ linux-modules-extra-5.4.0-1-generic_5.4.0-1.0~upboard2_amd64.deb
 ```
 Then, copy all the .deb files to your USB stick and connect to the USB port on your board.
 
@@ -84,12 +82,12 @@ Finally, reboot your machine and check your new kernel installed:
 ` sudo reboot`
 ```
  uname -a
- Linux upxtreme-UP-WHL01 5.0.0-1-generic #2~upboard5-Ubuntu SMP Thu Jul 25 13:35:27 UTC 2019 x86_64 x86_64 x86_64 GNU/Linux
+ Linux upxtreme-UP-WHL01 5.4.0-1-generic #2~upboard2-Ubuntu SMP Thu Jul 25 13:35:27 UTC 2019 x86_64 x86_64 x86_64 GNU/Linux
 ```
 
 # (Legacy) Install Ubuntu kernel 4.15.0 for UP from PPA on Ubuntu 18.04 (Not UP Xtreme)
 
-This is a legacy kernel to enable support for UP, UP Squared, UP Core, and UP Core plus. For the latest kernel available which supports all UP Series, including UP Xtreme please refer to the steps to [install the Kernel 5.0](https://github.com/up-board/up-community/wiki/Ubuntu_18.04#Install_Ubuntu_kernel_5.0.0_from_PPA_on_Ubuntu_18.04). 
+This is a legacy kernel to enable support for UP, UP Squared, UP Core, and UP Core plus. For the latest kernel available which supports all UP Series, including UP Xtreme please refer to the steps to [install the Kernel 5.0](https://github.com/up-board/up-community/wiki/Ubuntu_18.04#Install_Ubuntu_kernel_5.4.0_from_PPA_on_Ubuntu_18.04). 
 
 After the reboot you need to add our repository:
 
