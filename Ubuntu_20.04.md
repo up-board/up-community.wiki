@@ -150,7 +150,7 @@ Check your Bluetooth devices in your area:
 ` hcitool scan`
 
 # Setup for other WiFi/BT modules tested on UP Series
-## Install the Realtek firmware to enable WiFi with the 5M02.B module on Ubuntu 20.04 ==
+## Install the Realtek firmware to enable WiFi with the 5M02.B module on Ubuntu 20.04 
 
 To enable support on Ubuntu for WiFi when using our [UP WiFi Kit 5M02.B module](https://up-shop.org/up-peripherals/90-wifi-kit-for-up.html), please follow the steps available on the readme of our GitHub repository:
 
