@@ -37,7 +37,7 @@ Before requesting support on the [forum](http://forum.up-community.org) please b
 
 On Ubilinux/Debian-based distribution we provide a script to collect debug information from the system.
 
-Please download it [here](https://github.com/up-board/up-community/blob/main/Sysinfo.zip) extract and copy on the target machine.
+Please download it [here](https://github.com/up-board/up-community/blob/main/scripts/sysinfo.zip) extract and copy on the target machine.
 
 After that you need to run it like
 
