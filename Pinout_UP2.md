@@ -59,7 +59,7 @@ The most simple way to use interrupts from userspace is to use a userspace softw
 
 #### Example IRQ test using Python Periphery
 
-1. Download this [file](https://github.com/up-board/up-community/blob/main/Irqtest.zip) and extract it on the board
+1. Download this [file](https://github.com/up-board/up-community/blob/main/scripts/irqtest.zip) and extract it on the board
 2. install python3-pip
 
 ` sudo apt update && sudo apt install python3-pip`
@@ -161,7 +161,7 @@ By default, no SPI device is created for user access by default.
 To enable access to SPI from userspace you should add an ACPI override on the kernel
 
 
-1. Download this [zip file](https://github.com/up-board/up-community/blob/main/Spi-enable.zip) and uncompress it.
+1. Download this [zip file](https://github.com/up-board/up-community/blob/main/driver/spi-enable_up_squared_up_core_plus.zip) and uncompress it.
 2. Enter in the extracted directory and type in a terminal:
 ```
 $ chmod +x acpi-add acpi-upgrades install_hooks
