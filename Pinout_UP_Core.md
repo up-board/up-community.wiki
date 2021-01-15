@@ -65,7 +65,7 @@ SPI device nodes in Linux can be identified as follows:
 By default, no SPI  device is created for user access by default.
 To enable access to SPI from userspace you should add an ACPI override on the kernel
 
-1. Download this tar.gz [file](https://downloads.up-community.org/download/up-core-pinout-acpi-overrides-to-enable-spi/) and uncompress it.
+1. Download this tar.gz [file](https://github.com/up-board/up-community/blob/main/driver/spi-enable_up_core.tar.gz) and uncompress it.
 2. Enter in the extracted directory and type in a terminal:
 
 `$ sudo ./install_hooks && sudo acpi-add spidev*`
