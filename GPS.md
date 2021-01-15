@@ -69,7 +69,7 @@ Hardware Flow Control: No</pre>
 # Section 2: Using Python script 
 
 This test attempts to activate GNSS (Global Navigation Satellite Systems) engine present on the module and read GPS data using python script
-You can download the python script from [here](https://github.com/up-board/up-community/blob/main/Gpstest.zip).
+You can download the python script from [here](https://github.com/up-board/up-community/blob/main/scripts/gpstest.zip).
 
 ## Test Setup 
 
