@@ -216,7 +216,7 @@ Optionally enable it for EFI
 <br>`parted -s usb-up2.img set 1 esp on`
 
 Then
-<br>`command`
+<br>`dev=$(sudo losetup -f --show usb-up2.img)`
 <br>`sudo partprobe ${dev}`
 <br>`sudo mkdosfs ${dev}p1`
 
