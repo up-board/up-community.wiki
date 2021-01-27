@@ -207,45 +207,36 @@ Then, just enable the device and check the board is ready:
 
 #### Storage device
 For Linux UP2 devices, you will need to create your own disk partition and enable the g_mass_storage module:
+<br>`dd if=/dev/zero of=usb-up2.img bs=1M count=400`
+<br>`parted -s usb-up2.img mklabel msdos` 
+<br>`parted -s usb-up2.img mkpart primary fat32 0 100%`
 
-First, create a device image for your partition, in this case 400MB memory space:
-<br><br>
-` sudo dd if=/dev/zero of=/usb-up2.img bs=1M count=400`
+Optionally enable it for EFI
+<br>`parted -s usb-up2.img set 1 boot on`
+<br>`parted -s usb-up2.img set 1 esp on`
 
-Then, you must format your device as FAT32:
-<br><br>
- `sudo mkdosfs -F 32 /usb-up2.img`
+Then
+<br>`dev=\`sudo losetup -f --show usb-up2.img\``
+<br>`sudo partprobe ${dev}`
+<br>`sudo mkdosfs ${dev}p1`
 
-Finally, the g_mass_storage must be loaded for your new device:<br><br>
-` sudo modprobe g_mass_storage file=/usb-up2.img stall=0`
+Optionally mount and play with your new file system
+<br>`mkdir -p tmpmnt`
+<br>`sudo mount ${dev}p1 tmpmnt`
 
-For **Linux** hosts, If you connect your USB OTG port, you should see your new device automatically.
+add or modify files in the partition if needed
 
-For **Windows** hosts, you will need to reformat your UP2 storage device, using diskpart tool, for example:
-<br>
-Run CMD in Windows as an Administrator and execute the diskpart tool:
-<br><br>
-` diskpart`
-<br>
-` list disk`
-<br><br>
-Note the number assigned to your disk and replace X in the next command with that number
-<br><br>
-` select disk X`
-<br>
-` clean all`
-<br>
-` create partition primary`
-<br>
-` active`
-<br>
-` format fs=fat32 label="UP2-USB"`
-<br>
-` assign`
-<br>
-` exit`
-<br><br>
-Your UP2 storage device will be launched automatically if the format disk was done successfully.
+<br>`# Unmount`
+<br>`sudo umount tmpmnt`
+
+Enable Mass Storage
+<br>`sudo modprobe g_mass_storage file=usb-up2.img stall=0`
+
+Connect UP Squared via OTG to Windows/Linux Host
+The Host should now detect the UP Squared as device and mount the partition created above.
+
+Cleanup
+<br>`sudo losetup -d ${dev}`
 
 ### Required parts
 * Device mode USB3.0 cable
