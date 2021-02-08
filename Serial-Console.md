@@ -135,10 +135,15 @@ After installation, a TTY is always available on <tt>UART0</tt>, no matter how y
 ## Ubuntu
 To enable the serial console on Ubuntu, first configure GRUB:
 <br><br>
+`$ sudoedit /etc/default/grub`
+<br>
+Remove the options: quiet splash
+<br>
 ` $ sudo mkdir /etc/default/grub.d`
 <br>
 `$ sudoedit /etc/default/grub.d/serial.cfg`
 
+Note: in the below configurations, use ttyS5 (instead of ttyS4) if using UP Xtreme
 On that file, add the following config:
 <br><br>
 ` GRUB_CMDLINE_LINUX="$GRUB_CMDLINE_LINUX console=tty0 console=ttyS4,115200n8"`
