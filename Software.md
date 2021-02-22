@@ -70,6 +70,10 @@ Projects that officially support UP SBCs:
 
 * [List of Linux Kernels: Officially Supported and Community](https://github.com/up-board/up-community/wiki/Linux_Kernels)
 
+## Toolkits
+
+* [Intel oneAPI](https://github.com/up-board/up-community/wiki/oneAPI)
+
 ## IoT Frameworks 
 
 * [Balena.io - formerly Resin.io](https://www.balena.io/docs/learn/getting-started/up-board/nodejs/)
