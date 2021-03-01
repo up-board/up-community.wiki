@@ -5,7 +5,7 @@
 
 # Setup 
 
-_Note: For UP Xtreme please follow dedicated installation instruction below_
+_Note: If using Ubuntu 18.04, for UP Xtreme please follow dedicated installation instruction in the dedicated section below_
 
 To install and ensure that the most up-to-date version is installed, please run the following commands:
 ```
@@ -20,11 +20,11 @@ For javascript/nodejs support, it is recommended to install mraa using npm inste
  $ sudo apt-get install nodejs nodejs-legacy npm
  $ npm install mraa
 ```
-## Setup for UP Xtreme 
+## Setup for UP Xtreme on Ubuntu 18.04
 
 The necessary changes for supporting UP Xtreme have been upstreamed to the official MRAA Github Repository:
 
-Unfortunately, the deb pre-packaged version available on the official launchpad repository still does not include the latest changes.
+Unfortunately, the deb pre-packaged version available on the official launchpad repository for Ubuntu 18.04 still does not include the latest changes. If using Ubuntu 20.04 the official launchpad repository includes the necessary changes.
 We have compiled and pre-packaged the MRAA libraries in our repository and you can download and install following these steps:
 ```
  sudo add-apt-repository ppa:aaeonaeu/libmraa
