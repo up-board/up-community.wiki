@@ -2,6 +2,12 @@
 ## [I/O Matrix Overview](https://github.com/up-board/up-community/wiki/IO_Matrix_Overview)
 
 # UP Products
+
+## UP Squared Pro
+* (_WIP_)[[Hardware Specification]]
+* (_WIP_)[[Pinout]]
+* Longevity:2031
+
 ## UP Xtreme
 * [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP_Xtreme)
 * [Pinout](https://github.com/up-board/up-community/wiki/Pinout_Xtreme)
