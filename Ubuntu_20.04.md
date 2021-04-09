@@ -244,3 +244,7 @@ edit /etc/modprobe.d/blacklist.conf and add lines to the bottom
  install dw_dmac /bin/true
  install dw_dmac_core /bin/true
 ```
+
+Then run this command before rebooting:
+
+` sudo update-initramfs -u`
