@@ -5,7 +5,7 @@
 
 ## UP Squared Pro
 * (_WIP_)[[Hardware Specification]]
-* (_WIP_)[[Pinout]]
+* (_WIP_)[[Pinout_UPSPro]]
 * Longevity:2031
 
 ## UP Xtreme
