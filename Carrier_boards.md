@@ -8,5 +8,5 @@ Currently available and upcoming carrier boards for UP Core Plus
 [[How to assemble high-speed carrier board from UP Shop]]
 
 Compatibility with UP Core Plus and UP Xtreme:
-![](https://github.com/up-board/up-community/blob/main/images/1200px-Carrier_board_compatibility.jpg)
+![](https://github.com/up-board/up-community/blob/main/images/Carrier_board_compatibility.png)
 
