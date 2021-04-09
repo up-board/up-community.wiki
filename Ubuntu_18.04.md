@@ -232,6 +232,15 @@ On Recent Ubuntu images the HDMI Audio configuration is broken. Once the install
   load-module module-alsa-sink device=hw:0,2
   }' /etc/pulse/default.pa
 ``` 
+
+Modify grub configuration file (/etc/default/grub) on this line:
+
+` GRUB_CMDLINE_LINUX_DEFAULT="quiet splash snd_hda_intel.dmic_detect=0"`
+
+And then execute:
+
+` grub-mkconfig -o /boot/grub/grub.cfg`
+
 Once the system is rebooted the HDMI audio will work automatically.
 
 # Enable the HAT functionality from userspace 
