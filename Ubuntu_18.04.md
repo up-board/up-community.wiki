@@ -305,7 +305,11 @@ to apply the permission changes after issuing the previous command a reboot is n
 
 ` sudo reboot`
 
+***
+
 **NOTE**: The above upboard-extras package does not include the udev rule for PWM. Please install the PWM rules file available [here](https://github.com/up-board/up-community/blob/main/files/PWM%20rules_udev/pwm%20udev_v0.3.zip).
+
+***
 
 # Hang on Shutdown or Reboot for UP Board
 
