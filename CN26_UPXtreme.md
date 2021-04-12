@@ -19,6 +19,8 @@ Here are the settings,
 ![settings_usb3.0_cn26](https://us.v-cdn.net/6030431/uploads/editor/6b/yutcd5zobw9z.jpg)
 
 > Find the right mating connector and crimps for the pins, refer https://www.digikey.com/en/products/detail/jst-sales-america-inc/SHDR-30V-S-B/759926
+
+
 > Contact needed for each pin they for it, refer https://www.digikey.com/en/products/detail/jst-sales-america-inc/SSH-003GA-P0-2/759924
 
 
