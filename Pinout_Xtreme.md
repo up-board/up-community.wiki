@@ -7,7 +7,9 @@
 > **Warning:** **Pin Linux number** for I2C devices depend on kernel configuration. To check your bus numbering go to **I2C Ports**
 > **Warning:** Please note that the HAT40 definition of **UP Xtreme** is different from **UP Xtreme Lite**.
 For HAT40 pinout of UP Xtreme Lite, please visit AAEON website below and download UP Xtreme Lite Manual. [UP Xtreme Lite website](https://www.aaeon.com/en/p/up-series-developer-board-up-xtreme-lite)
+***
 
+> **Warning:** For accessing IO on pin **CN26** for SPI devices please check out this (WIP)[page](https://github.com/up-board/up-community/wiki/CN26_UPXtreme). 
 ***
 
 
