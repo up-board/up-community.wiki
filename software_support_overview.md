@@ -1,7 +1,7 @@
 |                               |     UP Board    |     UP Core     |    UP Squared   |   UP Core Plus  |  UP Xtreme  |
 |:-----------------------------:|:---------------:|:---------------:|:---------------:|:---------------:|:-----------:|
 | BIOS                          |                 |                 |                 |                 |             |
-| UEFI Official BIOS            | UPC1DM17        | UCR1BM18        | UPA1AM50        | UPCPSM14        | UPW1AM18    |
+| UEFI Official BIOS            | UPC1DM23        | UCR1BM18        | UPA1AM52        | UPCPSM15        | UPW1AM19    |
 | UEFI Open Source (TianoCore)  | No              | No              | Yes             | No              | No          |
 | Slimbootloader                | No              | No              | Yes             | No              | No          |
 | uboot                         | No              | No              | No              | No              | No          |
