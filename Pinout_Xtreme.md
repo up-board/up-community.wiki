@@ -9,7 +9,7 @@
 For HAT40 pinout of UP Xtreme Lite, please visit AAEON website below and download UP Xtreme Lite Manual. [UP Xtreme Lite website](https://www.aaeon.com/en/p/up-series-developer-board-up-xtreme-lite)
 ***
 
-> **Warning:** For accessing IO on pin **CN26** for SPI devices please check out this (WIP)[page](https://github.com/up-board/up-community/wiki/CN26_UPXtreme). 
+> **NOTE:** For accessing USB 3.0 on pin **CN26** please check out this [page](https://github.com/up-board/up-community/wiki/CN26_UPXtreme). 
 ***
 
 
