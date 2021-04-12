@@ -305,11 +305,38 @@ to apply the permission changes after issuing the previous command a reboot is n
 
 ` sudo reboot`
 
-***
 
-**NOTE**: The above upboard-extras package does not include the udev rule for PWM. Please install the PWM rules file available [here](https://github.com/up-board/up-community/blob/main/files/PWM%20rules_udev/pwm%20udev_v0.3.zip).
+**NOTE**: The above upboard-extras package does not include the udev rule for PWM. Please install the PWM rules file available [here](https://github.com/up-board/up-community/blob/main/files/PWM%20rules_udev/pwm%20udev_v0.3.zip). See the steps in below section (Also in readme file in the link)
 
 ***
+## udev rule for pwm0/pwm1/
+
+This section describes how to setup a udev rule for accessing pwm0, pwm1 device in user space from the file [here](https://github.com/up-board/up-community/blob/main/files/PWM%20rules_udev/pwm%20udev_v0.3.zip).
+
+### Pre-requisites
+- install upboard-extras and add groups and user to groups following the steps in the above [section](https://github.com/up-board/up-community/wiki/Ubuntu_18.04#install-upboard-extras)
+- copy file 99-pwm.rules to /lib/udev/rules.d
+- reboot
+
+
+### Test
+- Run script pwm.sh
+
+``` ./pwm.sh```
+
+### Expected Result
+- Simple PWM script writes to pwm0/pwm1's period, duty_cycle, enable and unexport
+- Accesses pwm0/pwm1/ in user space
+
+###  Version 
+0.3
+
+### Acknowledgments
+
+* Hat tip to anyone who's code was used
+
+
+
 
 # Hang on Shutdown or Reboot for UP Board
 
