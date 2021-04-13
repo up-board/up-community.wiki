@@ -71,7 +71,7 @@ http://up-shop.org/up-peripherals/110-usb-20-pin-header-cable.html (only one of 
 Each of the HAT pins has a dual function, a standard GPIO in/out mode, and a function mode.
 
 On the board start, all the pin are set in function mode by default but that can be changed within the bios menu
-see [40-pin multi-function I/O header](https://github.com/up-board/up-community/wiki/Pinout_UP2)
+see [40-pin multi-function I/O header](https://github.com/up-board/up-community/wiki/Pinout_Xtreme)
 
 * 28 GPIO-capable pins
 * 2 I2C ports:
