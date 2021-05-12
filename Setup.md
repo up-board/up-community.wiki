@@ -4,7 +4,7 @@
 > Please make sure you are using the correct PSU adapter with your board. Certified PSU are available from our [shop](www.up-shop.org)
 <br><br>
 
-* UP Board (5V only): 5V4A PSU https://up-shop.org/up-peripherals/65-dc-power-adapter-for-up-board-eu-plug.html
+* UP Board (5V only): 5V4A PSU https://up-shop.org/up-squared-power-supply-5vat6a.html(power cord sold separately)
 
 * UP Core (5V only): 5V4A PSU https://up-shop.org/up-peripherals/65-dc-power-adapter-for-up-board-eu-plug.html
 
