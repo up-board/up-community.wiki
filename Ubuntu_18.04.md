@@ -9,9 +9,9 @@
 
 * Download **Ubuntu 18.04.5** ISO from the Ubuntu download page (works with desktop and server edition)
 
-http://releases.ubuntu.com/18.04/ubuntu-18.04.5-desktop-amd64.iso
+https://releases.ubuntu.com/bionic/ubuntu-18.04.5-desktop-amd64.iso
 
-http://cdimage.ubuntu.com/releases/18.04.5/release/ubuntu-18.04.5-server-amd64.iso
+https://releases.ubuntu.com/bionic/ubuntu-18.04.5-live-server-amd64.iso
 
 * Burn the downloaded image on a USB stick. We suggest using etcher for doing that. You can download it from
 
