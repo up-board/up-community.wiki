@@ -1,7 +1,7 @@
 
 # Install Ubuntu for UP, UP Squared, UP Core, UP Core Plus, UP Xtreme, and UP Squared Pro
 ## Prerequisites
-* a UP, UP Squared, UP Core, UP Core Plus or UP Xtreme board
+* a UP, UP Squared, UP Core, UP Core Plus, UP Xtreme board or UP Squared Pro board
 * a USB stick with at least 8Gb of space
 * Keyboard, mouse, a screen and an internet connection
 
@@ -22,7 +22,7 @@ https://releases.ubuntu.com/20.04/ubuntu-20.04.1-live-server-amd64.iso
 
 # Install Ubuntu kernel 5.4.0 from PPA on Ubuntu 20.04
 
-This is the latest Kernel available for the UP Series. It has been validated on UP Board, UP Core, UP Squared, UP Core Plus and UP Xtreme.
+This is the latest Kernel available for the UP Series. It has been validated on UP Board, UP Core, UP Squared, UP Core Plus, UP Xtreme, and UP Squared Pro.
 
 After the reboot you need to add our repository:
 
