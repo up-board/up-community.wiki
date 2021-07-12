@@ -255,7 +255,7 @@ Because almost every connection to hat/exHAT passes through the FPGA is also pos
 
 # LEDs
 
-The UP Squared includes 4 LEDs (yellow, green, red, and blue) on the underside of the board (underneath Ethernet dual port), which are controlled by the pin control FPGA on the board.  As root, you can use the following commands to control the LEDs:
+The UP Squared Pro includes 4 LEDs (yellow, green, red, and blue) on the underside of the board (underneath Ethernet dual port), which are controlled by the pin control FPGA on the board.  As root, you can use the following commands to control the LEDs:
 ```
  # Turn on the Green LED
  echo 1 > /sys/class/leds/upboard\:green\:/brightness
@@ -265,6 +265,6 @@ The UP Squared includes 4 LEDs (yellow, green, red, and blue) on the underside o
 For other LEDs, replace "green" with "red", "blue" or "yellow" in the commands above.
 
 # Watchdog
-The iTCO Watchdog is implemented on UP Squared since [BIOS](https://github.com/up-board/up-community/wiki/Firmware) 4.6.
+The iTCO Watchdog is implemented on UP Squared Pro since [BIOS](https://github.com/up-board/up-community/wiki/Firmware) 4.6.
 
 To check the device, follow the instructions in [Ubuntu guides](https://github.com/up-board/up-community/wiki/iTCO_Watchdog) section.
