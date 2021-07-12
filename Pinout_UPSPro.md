@@ -265,6 +265,6 @@ The UP Squared Pro includes 4 LEDs (yellow, green, red, and blue) on the undersi
 For other LEDs, replace "green" with "red", "blue" or "yellow" in the commands above.
 
 # Watchdog
-The iTCO Watchdog is implemented on UP Squared Pro since [BIOS](https://github.com/up-board/up-community/wiki/Firmware) 4.6.
+The iTCO Watchdog is implemented on UP Squared Pro since BIOS ?.
 
 To check the device, follow the instructions in [Ubuntu guides](https://github.com/up-board/up-community/wiki/iTCO_Watchdog) section.
