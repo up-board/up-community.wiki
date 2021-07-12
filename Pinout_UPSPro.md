@@ -1,6 +1,6 @@
 # Pinout
 
-> ![](https://github.com/up-board/up-community/blob/main/images/up2pro/GPIO_final.png) ![](https://github.com/up-board/up-community/blob/main/images/up2pro/GPIO_final_legends.png)
+> ![](https://github.com/up-board/up-community/blob/main/images/up2pro/GPIO_final.jpg) ![](https://github.com/up-board/up-community/blob/main/images/up2pro/GPIO_final_legends.png)
 
 ***
 
