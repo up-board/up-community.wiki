@@ -52,7 +52,7 @@ if the scripts complain about missing packages and exit you need to follow the i
 
 * [UP Squared AI Vision and Vision X Developer Kit](https://github.com/up-board/up-community/wiki/UPS_AI_Vision_Kit)
 
-* [UP Squared RoboMaker Developer/Pro Kit](https://github.com/up-board/up-community/wiki/UPS_Robomaker_Kit)
+* [UP Squared RoboMaker Pro/Developer Kit](https://github.com/up-board/up-community/wiki/UPS_Robomaker_Kit)
 
 # Virtualization/Container technologies 
 
