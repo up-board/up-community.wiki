@@ -77,8 +77,6 @@ see [40-pin multi-function I/O header](https://github.com/up-board/up-community/
 * 3 PWM output
 * 1 i2s port
 
-If you would like to access the ADC function for 40 pin of UP Squared Pro Atom E39xx serious, please go to UP community downloads
-* Click [here]() to access
 
 
 # RTC
