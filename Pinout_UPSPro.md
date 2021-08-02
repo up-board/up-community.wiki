@@ -9,7 +9,8 @@
 ***
 
 
-# Accessing the peripherals on the UP Squared Pro (BIOS R1.2 and higher - current available version for UPS Pro R1.1)
+# Accessing the peripherals on the UP Squared Pro 
+`Below instructions are for BIOS version R1.2 and higher. Currently available version for UPS Pro is R1.1`
 ## GPIO 
 On UP Squared Pro at the system start, all the pins in the hat connector are configured in function mode.
 
