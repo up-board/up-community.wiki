@@ -32,7 +32,7 @@ Update the repository list
 
 ` sudo apt update`
 
-Remove all the generic installed kernel 
+Remove all the generic installed kernel (select No on the question "Abort Kernel Removal")
 
 ` sudo apt-get autoremove --purge 'linux-.*generic'`
 
