@@ -4,8 +4,8 @@
 # UP Products
 
 ## UP Squared Pro
-* (_WIP_)[Hardware Specification](Hardware_Specification_UPS_Pro)
-* (_WIP_)[[Pinout_UPSPro]]
+* [Hardware Specification](Hardware_Specification_UPS_Pro)
+* [Pinout_UPSPro](https://github.com/up-board/up-community/wiki/Pinout_UPSPro)
 * Longevity:2031
 
 ## UP Xtreme
