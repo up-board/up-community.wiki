@@ -44,6 +44,7 @@ This I/O is not available on Windows 10, only Linux is supported.
 
 Boards affected:
 * UP Core Plus
+* UP Squared Pro (E3950)
 
 #### USB OTG
 ![](https://github.com/up-board/up-community/blob/main/images/Missing_OTG_UPCP.jpg)
@@ -55,6 +56,16 @@ There is no driver available for Windows 10, the functionality is available only
 Boards affected:
 * UP Core Plus
 * UP Squared
+* UP Squared Pro
 
 
-* Resolution for Exclamation Yellow Mark after installing Windows driver
+#### Resolution for Exclamation Yellow Mark after installing Windows driver
+To “Multimedia Audio Controller”, please go to BIOS setting and revise the default as below:
+Chipset -> South Bridge -> HD-Audio Configuration -> HD-Audio DSP to “Disable”
+2. To the both unknown device "AANT0F01" and "AANT1280" are not supported with Windows 10, please go to BIOS setting and revise the default as below:
+BIOS -> OS Selection to "Windows"
+
+Boards affected:
+* UP Core Plus
+* UP Squared
+* UP Squared Pro
