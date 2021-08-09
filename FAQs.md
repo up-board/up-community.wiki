@@ -61,9 +61,9 @@ Boards affected:
 
 #### Resolution for Exclamation Yellow Mark after installing Windows driver
 To “Multimedia Audio Controller”, please go to BIOS setting and revise the default as below:
-Chipset -> South Bridge -> HD-Audio Configuration -> HD-Audio DSP to “Disable”
+<br />Chipset -> South Bridge -> HD-Audio Configuration -> HD-Audio DSP to “Disable”
 2. To the both unknown device "AANT0F01" and "AANT1280" are not supported with Windows 10, please go to BIOS setting and revise the default as below:
-BIOS -> OS Selection to "Windows"
+<br />BIOS -> OS Selection to "Windows"
 
 Boards affected:
 * UP Core Plus
