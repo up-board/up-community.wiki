@@ -64,7 +64,7 @@ Boards affected:
 <br />  Chipset -> South Bridge -> HD-Audio Configuration -> HD-Audio DSP to “Disable”<br />
 2. To the both unknown device "AANT0F01" and "AANT1280" are not supported with Windows 10, please go to BIOS setting and revise the default as below:
 <br />  BIOS -> OS Selection to "Windows"
-<br />
+
 Boards affected:
 * UP Core Plus
 * UP Squared
