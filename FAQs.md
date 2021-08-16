@@ -71,6 +71,7 @@ Boards affected:
 * UPX-ISH kit
 
 
+
 #### Resolution for Exclamation Yellow Mark after installing Windows driver
 1. To “Multimedia Audio Controller”, please go to BIOS setting and revise the default as below:
 <br />  Chipset -> South Bridge -> HD-Audio Configuration -> HD-Audio DSP to “Disable”<br />
