@@ -58,6 +58,18 @@ Boards affected:
 * UP Squared
 * UP Squared Pro
 
+#### PCI Serial Port
+![](https://github.com/up-board/up-community/blob/main/images/PCI_Serial_Port_9DFC.jpg)
+
+Device manager shows unknown device with hardware Ids "PCI\VEN_8086&DEV_9DFC". 
+This device ID is for Intel's Cannon Point-LP Integrated Sensor Hub, but Intel didn't provide a Windows driver for it. Therefore, if you want to control the Intel Sensor Hub board, please contact Intel directly for ISH support.
+
+https://devicehunt.com/view/type/pci/vendor/8086/device/9DFC
+
+Boards affected:
+* UP XTREME LITE
+* UPX-ISH kit
+
 
 #### Resolution for Exclamation Yellow Mark after installing Windows driver
 1. To “Multimedia Audio Controller”, please go to BIOS setting and revise the default as below:
