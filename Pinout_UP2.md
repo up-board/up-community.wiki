@@ -220,7 +220,9 @@ Before using ADC please check the items below
 These can be controlled via /sys/bus/iio/devices/iio\:device0/in_voltageX_raw, X is 0 ~ 3.
 
 Run 'cat' command with DevicePath to read the ADC value
-cat /sys/bus/iio/devices/iio\:device0/in_voltage0_raw
+```
+$ cat /sys/bus/iio/devices/iio\:device0/in_voltage0_raw
+```
 
 Please note that the path name may change, but you should be able to find the in_voltage0_raw under /sys/bus/iio/devices/iio\:device or device0
 
