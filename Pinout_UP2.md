@@ -215,7 +215,7 @@ UP squared has 4 channels ADC support for Analog input but this is only availabl
 Before using ADC please check the items below
 * Install UP kernel 5.4.0 from PPA, see https://github.com/up-board/up-community/wiki/Ubuntu
 * Enable ADC channels in BIOS (Advanced/HAT Configurations/set channel 0, 1, 2, 3 to [Enabled]
-* download the UP_APL01_ADC_workaround file and replace the adc kernel module, https://github.com/up-board/up-community/tree/main/images/up2/UP_APL01_ADC_workaround.zip
+* Download the UP_APL01_ADC_workaround file and replace the adc kernel module, https://github.com/up-board/up-community/tree/main/images/up2/UP_APL01_ADC_workaround.zip
 
 These can be controlled via /sys/bus/iio/devices/iio\:device0/in_voltageX_raw, X is 0 ~ 3.
 
