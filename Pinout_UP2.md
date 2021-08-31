@@ -218,9 +218,8 @@ Before using ADC please check the items below
 * download the UP_APL01_ADC_workaround file and replace the adc kernel module, https://github.com/up-board/up-community/tree/main/images/up2/UP_APL01_ADC_workaround.zip
 
 These can be controlled via /sys/bus/iio/devices/iio\:device0/in_voltageX_raw, X is 0 ~ 3.
-Please note that the path name may change, but you should be able to find the in_voltage0_raw under /sys/bus/iio/devices/iio\:device or device0
 
-https://github.com/up-board/up-community/tree/main/images/up2/UP_APL01_ADC_workaround.zip
+Please note that the path name may change, but you should be able to find the in_voltage0_raw under /sys/bus/iio/devices/iio\:device or device0
 
 | ADC channel | HAT PIN | DeviceName in Linux | SPI ADC124S101 in BIOS |
 |-|-|-|-|
