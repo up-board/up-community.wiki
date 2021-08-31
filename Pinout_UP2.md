@@ -208,6 +208,27 @@ To generate a 293 Hz square wave pulse on pin 32, with a duty cycle of approxima
  $ echo 1706667 > /sys/class/pwm/pwmchip0/pwm0/duty_cycle
  $ echo 1 > /sys/class/pwm/pwmchip0/pwm0/enable
 ```
+
+## ADC ports
+UP squared has 4 channels ADC support for Analog input but this is only available in E3940 / E3950 processor SKU.
+
+Before using ADC please check the items below
+* Install UP kernel 5.4.0 from PPA, see https://github.com/up-board/up-community/wiki/Ubuntu
+* Enable ADC channels in BIOS (Advanced/HAT Configurations/set channel 0, 1, 2, 3 to [Enabled]
+* download the UP_APL01_ADC_workaround file and replace the adc kernel module, https://github.com/up-board/up-community/tree/main/images/up2/UP_APL01_ADC_workaround.zip
+
+These can be controlled via /sys/bus/iio/devices/iio\:device0/in_voltageX_raw, X is 0 ~ 3.
+Please note that the path name may change, but you should be able to find the in_voltage0_raw under /sys/bus/iio/devices/iio\:device or device0
+
+https://github.com/up-board/up-community/tree/main/images/up2/UP_APL01_ADC_workaround.zip
+
+| ADC channel | HAT PIN | DeviceName in Linux | SPI ADC124S101 in BIOS |
+|-|-|-|-|
+| ADC_in1 | 7 | in_voltage0_raw | channel 0 |
+| ADC_in2 | 11 | in_voltage1_raw | channel 1 |
+| ADC_in3 | 13 | in_voltage2_raw | channel 2 |
+| ADC_in4 | 15 | in_voltage3_raw | channel 3 |
+
 ## I2S 
 # exHAT Pinout
 
