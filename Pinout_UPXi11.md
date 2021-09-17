@@ -83,18 +83,18 @@ To identify the TTY device node number in Linux corresponding to a particular ha
 ```
  $ ls /sys/bus/pci/devices/0000\:00\:*/dw-apb-uart*/tty/ | grep tty
  
- /sys/bus/pci/devices/0000:00:19.2/dw-apb-uart.4/tty/:
- ttyS5
- /sys/bus/pci/devices/0000:00:1e.0/dw-apb-uart.5/tty/:
- ttyS6
- /sys/bus/pci/devices/0000:00:1e.1/dw-apb-uart.6/tty/:
- ttyS7
+ 
+/sys/bus/pci/devices/0000:00:19.2/dw-apb-uart.5/tty/:
+ttyS4
+/sys/bus/pci/devices/0000:00:1e.0/dw-apb-uart.6/tty/:
+ttyS5
+
 ```
-The ttyS7 UART (associated to d**w-apb-uart.6<**) is the UART on the HAT connector. The UART ttyS5 associated with <b>dw-apb-uart.4</b> is a UART on CN16
+The ttyS5 UART (associated to d**w-apb-uart.6<**) is the UART on the HAT connector. The UART ttyS4 associated with <b>dw-apb-uart.5</b> is a UART on CN11
 
-So to access the UART on the HAT on ubilinux I have to open the device file '''/devttyS7'''
+So to access the UART on the HAT on ubilinux I have to open the device file '''/devttyS5'''
 
-` sudo screen /dev/ttyS7 115200`
+` sudo screen /dev/ttyS5 115200`
  
 To identify the tty device node for COM1 and COM2 execute the following command:
 ```
@@ -112,28 +112,30 @@ Similar to UART ports above, I2C device nodes in Linux can be identified as foll
 * i2c_designware.2 -> I2C channel on hat (pin 27,28 ID_SD ID_SCL)
 ```   
  ls /sys/bus/pci/devices/0000\:00\:15.3/i2c_designware*/ | grep i2c
- i2c-1
+ i2c-4
 ```
 * i2c_designware.3 -> I2C channel on hat (pin 3,5 on HAT)
 ```   
  ls /sys/bus/pci/devices/0000\:00\:19.0/i2c_designware*/ | grep i2c
- i2c-2
+ i2c-5
 ```
-So the Linux device node for the first i2c channel is /dev/i2c-1
+So the Linux device node for the first i2c channel is /dev/i2c-4
 
 To detect all the peripherals on the first i2c bus do the following
 ```
  $ sudo apt install i2c-tools
- $ sudo i2cdetect -y -r <b>1</b>
+ $ sudo i2cdetect -y -r 1
+
      0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
- 00:          -- -- -- -- -- -- -- -- -- -- -- -- -- 
- 10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
- 20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
- 30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
- 40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
- 50: 50 -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
- 60: -- 61 -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
- 70: -- -- -- -- -- -- -- --
+00:          -- -- -- -- -- -- -- -- -- -- -- -- --
+10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+50: -- -- -- -- 54 -- -- -- -- -- -- -- -- -- -- --
+60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+70: -- -- -- -- -- -- -- --
+
 ```
 
 ## SPI
@@ -157,7 +159,7 @@ now you should see the spi devices under /dev
 
 # LEDs
 
-The UP Xtreme includes 3 LEDs (yellow, green and red) on the underside of the board, which are controlled by the pin control CPLD on the board.  As root, you can use the following commands to control the LEDs:
+The UP Xtreme includes 3 LEDs (0, 1 and 2) on the underside of the board, which are controlled by the pin control CPLD on the board.  As root, you can use the following commands to control the LEDs:
 ```
  # Turn on the Green LED
  echo 1 > /sys/class/leds/upboard\:green\:/brightness
