@@ -168,11 +168,6 @@ The UP Xtreme includes 3 LEDs (0, 1 and 2) on the underside of the board, which 
 ```
 For other LEDs, replace "0" with "1" or "2" in the commands above.
 
-# Watchdog
-The watchdog was is implemented using f71808e_wdt and is identified as /dev/watchdog
-
-To check the device, follow the instructions in [Ubuntu guides](https://github.com/up-board/up-community/wiki/iTCO_Watchdog) section.
-
 # Advanced Audio Mode
 
 Under HAT configuration the user can select Advanced Audio Mode which will disable the standard 40pin functionalities and enable additional Audio features.
