@@ -161,12 +161,12 @@ now you should see the spi devices under /dev
 
 The UP Xtreme includes 3 LEDs (0, 1 and 2) on the underside of the board, which are controlled by the pin control CPLD on the board.  As root, you can use the following commands to control the LEDs:
 ```
- # Turn on the Green LED
- echo 1 > /sys/class/leds/upboard\:green\:/brightness
- # Turn off the Green LED
- echo 0 > /sys/class/leds/upboard\:green\:/brightness
+ # Turn on LED 0 (yellow)
+ echo 1 > /sys/class/leds/led\:0\:/brightness
+ # Turn off LED 0
+ echo 0 > /sys/class/leds/led\:0\:/brightness
 ```
-For other LEDs, replace "green" with "red" or "yellow" in the commands above.
+For other LEDs, replace "0" with "1" or "2" in the commands above.
 
 # Watchdog
 The watchdog was is implemented using f71808e_wdt and is identified as /dev/watchdog
