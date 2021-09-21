@@ -90,7 +90,7 @@ ttyS4
 ttyS5
 
 ```
-The ttyS5 UART (associated to d**w-apb-uart.6<**) is the UART on the HAT connector. The UART ttyS4 associated with <b>dw-apb-uart.5</b> is a UART on CN11
+The ttyS5 UART (associated to dw-apb-uart.6) is the UART on the HAT connector. The UART ttyS4 associated with <b>dw-apb-uart.5</b> is a UART on CN11
 
 So to access the UART on the HAT on linux I have to open the device file '''/devttyS5'''
 
