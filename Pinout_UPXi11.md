@@ -92,18 +92,14 @@ ttyS5
 ```
 The ttyS5 UART (associated to d**w-apb-uart.6<**) is the UART on the HAT connector. The UART ttyS4 associated with <b>dw-apb-uart.5</b> is a UART on CN11
 
-So to access the UART on the HAT on ubilinux I have to open the device file '''/devttyS5'''
+So to access the UART on the HAT on linux I have to open the device file '''/devttyS5'''
 
 ` sudo screen /dev/ttyS5 115200`
  
-To identify the tty device node for COM1 and COM2 execute the following command:
+The tty device nodes for COM1 and COM2 are:
 ```
- $ ls /sys/bus/pnp/devices/00\:0*/tty/ | grep tty
- 
- /sys/bus/pci/devices/00:02/tty/:
- ttyS0
- /sys/bus/pci/devices/00:03/tty/:
- ttyS1
+CN28 - 	/dev/ttyUSB0
+CN29 -  /dev/ttyUSB1
 ```
  
 ## I2C ports
