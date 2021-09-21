@@ -5,7 +5,7 @@
 
 ## UP Xtreme i11
 * [Hardware Specification](Hardware_Specification_UPX_i11)
-* `WIP `- [Pinout_UPXi11](https://github.com/up-board/up-community/wiki/Pinout_UPXi11)
+* [Pinout_UPXi11](https://github.com/up-board/up-community/wiki/Pinout_UPXi11)
 * Longevity:2035
 
 ## UP Squared Pro
