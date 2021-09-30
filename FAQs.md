@@ -105,8 +105,8 @@ cat /sys/devices/system/cpu/cpuidle/current_driver shows intel_idle as below
 <br />![](https://github.com/up-board/up-community/blob/main/images/grub_set_intel_idle_max_cstate.png) 
 
 Save & exit the grub, then try updating the system and reboot
-sudo update-grub
-sudo reboot
+<br />sudo update-grub
+<br />sudo reboot
 
 then check that cat /sys/devices/system/cpu/cpuidle/current_driver shows acpi_idle as below
 <br />![](https://github.com/up-board/up-community/blob/main/images/cat__acpi_idle.png) 
