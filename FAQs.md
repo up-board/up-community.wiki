@@ -91,8 +91,8 @@ Introduction from ubuntu Linux package
 <br />The intent is to make Linux more efficient on these processors, as intel_idle knows more than ACPI, as well as make Linux more immune to ACPI BIOS bugs.
 
 //======= Enable MWAIT in the BIOS ================ //
-With admin password: upassw0rd<br />
-CRB Setup -> CRB Advanced -> CPU Configuration -> Enable Monitor Mwait, as shown below
+<br />With admin password: upassw0rd
+<br />CRB Setup -> CRB Advanced -> CPU Configuration -> Enable Monitor Mwait, as shown below
 <br />![](https://github.com/up-board/up-community/blob/main/images/MonitorMwait.png)
 
 //======= For load Intel_idle driver under Linux =============== //
@@ -112,7 +112,7 @@ then check that cat /sys/devices/system/cpu/cpuidle/current_driver shows acpi_id
 <br />![](https://github.com/up-board/up-community/blob/main/images/cat__acpi_idle.png) 
 
 //======= Fully disable C-states ============================================= //
-Disable C-States on the BIOS, include intel_idle.max_cstate=0 kernel boot argument, check current_driver is none.
+<br />Disable C-States on the BIOS, include intel_idle.max_cstate=0 kernel boot argument, check current_driver is none.
 
 Boards affected:
 * UP board series
