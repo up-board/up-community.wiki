@@ -82,3 +82,37 @@ Boards affected:
 * UP Core Plus
 * UP Squared
 * UP Squared Pro
+
+# LINUX Issues
+## Drivers 
+### How to enable Intel Idle driver in Linux?
+Introduction from ubuntu Linux package
+The intel_idle is a cpuidle driver that loads on specific Intel processors in lieu of the legacy ACPI processor_idle driver. The intent is to make Linux more efficient on these processors, as intel_idle knows more than ACPI, as well as make Linux more immune to ACPI BIOS bugs.
+
+//======= Enable MWAIT in the BIOS ================ //
+With admin password: upassw0rd
+CRB Setup -> CRB Advanced -> CPU Configuration -> Enable Monitor Mwait, as shown below
+![](https://github.com/up-board/up-community/blob/main/images/MonitorMwait.png)
+
+//======= For load Intel_idle driver under Linux ================================= //
+Enable C-States on platform BIOS, and do not use any kernel boot argument, then check that 
+cat /sys/devices/system/cpu/cpuidle/current_driver shows intel_idle as below
+![](https://github.com/up-board/up-community/blob/main/images/Intel_idle.png)
+
+/======= For load acpi_idle driver under Linux, to disable the intel_idle driver ============ //
+With sudo edit (or vim) /etc/default/grub, and edit the GRUB_CMDLINE_LINUX_DEFAULT line adding
+intel_idle.max_cstate=0 to whatever might already be there, like the picture below
+![](https://github.com/up-board/up-community/blob/main/images/grub_set_intel_idle_max_cstate.png) 
+
+Save & exit the grub, then try updating the system and reboot
+sudo update-grub
+sudo reboot
+
+then check that cat /sys/devices/system/cpu/cpuidle/current_driver shows acpi_idle as below
+![](https://github.com/up-board/up-community/blob/main/images/cat__acpi_idle.png) 
+
+//======= Fully disable C-states ============================================= //
+Disable C-States on the BIOS, include intel_idle.max_cstate=0 kernel boot argument, check current_driver is none.
+
+Boards affected:
+* UP board series
