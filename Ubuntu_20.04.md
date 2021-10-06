@@ -278,3 +278,5 @@ edit /etc/modprobe.d/blacklist.conf and add lines to the bottom
 Then run this command before rebooting:
 
 ` sudo update-initramfs -u`
+
+The settings will take effect after the power has been restarted.
