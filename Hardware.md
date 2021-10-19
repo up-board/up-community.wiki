@@ -42,6 +42,7 @@
 ## UP Board
 * [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP)
 * [Pinout](https://github.com/up-board/up-community/wiki/Pinout)
+* [Pinout Windows]
 * Longevity:2024
 
 
