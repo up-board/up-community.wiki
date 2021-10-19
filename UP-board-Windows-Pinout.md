@@ -1,0 +1,1 @@
+![](https://github.com/up-board/up-community/blob/1e2299576a724db0a8b529152af4958e803c2c76/images/up/upboard%20windows%20pinout.JPG)
