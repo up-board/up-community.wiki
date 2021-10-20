@@ -6,7 +6,7 @@
 ## UP Xtreme i11
 * [Hardware Specification](Hardware_Specification_UPX_i11)
 * [Pinout Linux](https://github.com/up-board/up-community/wiki/Pinout_UPXi11)
-* [Pinout Windows]
+* [Pinout Windows](https://github.com/up-board/up-community/wiki/UP-Xtreme-i11-Windows-Pinout)
 * [Known Issues](https://github.com/up-board/up-community/wiki/UPXtreme-i11-Known-Issues)
 * Longevity:2035
 
