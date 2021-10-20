@@ -16,7 +16,8 @@
 
 ## UP Xtreme
 * [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP_Xtreme)
-* [Pinout](https://github.com/up-board/up-community/wiki/Pinout_Xtreme)
+* [Pinout Linux](https://github.com/up-board/up-community/wiki/Pinout_Xtreme)
+* [Pinout Windows]
 * [Pinout MCU](https://github.com/up-board/up-community/wiki/Pinout_Xtreme_MCU)
 * [UP Xtreme Carrier Boards](https://github.com/up-board/up-community/wiki/Carrier_boards)
 * Longevity:2034
