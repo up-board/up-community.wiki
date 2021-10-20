@@ -29,7 +29,8 @@
 
 ## UP Squared
 * [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP2)
-* [Pinout](https://github.com/up-board/up-community/wiki/Pinout_UP2)
+* [Pinout Linux](https://github.com/up-board/up-community/wiki/Pinout_UP2)
+* [Pinout Windows]
 * Longevity:2031
 
 ## UP Core
@@ -41,7 +42,7 @@
 
 ## UP Board
 * [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP)
-* [Pinout](https://github.com/up-board/up-community/wiki/Pinout)
+* [Pinout Linux](https://github.com/up-board/up-community/wiki/Pinout)
 * [Pinout Windows](https://github.com/up-board/up-community/wiki/UP-board-Windows-Pinout)
 * Longevity:2024
 
