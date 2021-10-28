@@ -143,7 +143,7 @@ Remove the options: quiet splash
 <br>
 `$ sudoedit /etc/default/grub.d/serial.cfg`
 
-Note: in the below configurations, use ttyS5 (instead of ttyS4) if using UP Xtreme
+Note: in the below configurations, use ttyS5 (instead of ttyS4) if using UP Xtreme, use ttyS0 (instead of ttyS4) if using upboard
 On that file, add the following config:
 <br><br>
 ` GRUB_CMDLINE_LINUX="$GRUB_CMDLINE_LINUX console=tty0 console=ttyS4,115200n8"`
