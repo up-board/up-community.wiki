@@ -32,12 +32,12 @@ Sign-on Message:
 		UP-APL01 R6.1 (UPA1AM61)(08/12/2021)
 
 Change:
-	1. Support Build-in Shell
-	2. Update CPU Microcode
-	3. Update GOP Bin to 1036
-	4. Patch system will hang BIOS logo when connect some 4K monitor
-	5. Prevent RTL8111G/H device loss when S3 resume
-	6. Set PMIC IC BUCK4 VID to 1.85V for improving eMMC compatibility
+ 1. Support Build-in Shell
+ 2. Update CPU Microcode
+ 3. Update GOP Bin to 1036
+ 4. Patch system will hang BIOS logo when connect some 4K monitor
+ 5. Prevent RTL8111G/H device loss when S3 resume
+ 6. Set PMIC IC BUCK4 VID to 1.85V for improving eMMC compatibility
 
 ## BIOS Name:	[UPA1AM60]	 	(based on [1ATJS061_M00])
 Checksum:	16MB:42BCh
