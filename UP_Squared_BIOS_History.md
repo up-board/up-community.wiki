@@ -26,6 +26,36 @@ Microcode:
 	1. SMBIOS(DMI) Information will be cleared after flash BIOS to [UPA1AM39]
 	2. FPGA F/W is different between A1.0 and A1.1 Motherboard
 
+BIOS Name:	UPA1AM61	 	(based on UPA1AM60)
+Checksum:	16MB:0552h
+Sign-on Message:
+		UP-APL01 R6.1 (UPA1AM61)(08/12/2021)
+
+Change:
+	1. Support Build-in Shell
+	2. Update CPU Microcode
+	3. Update GOP Bin to 1036
+	4. Patch system will hang BIOS logo when connect some 4K monitor
+	5. Prevent RTL8111G/H device loss when S3 resume
+	6. Set PMIC IC BUCK4 VID to 1.85V for improving eMMC compatibility
+
+BIOS Name:	UPA1AM60	 	(based on 1ATJS061_M00)
+Checksum:	16MB:42BCh
+Sign-on Message:
+		UP-APL01 R6.0 (UPA1AM60)(06/02/2021)
+
+Change:
+        1. Update code base to 5.12_1ATJS_RC1.5.2_061
+	2. Support modify Boot priority by BIOX
+
+BIOS Name:	UPA1AM53	 	(based on UPA1AM52)
+Checksum:	16MB:92EDh
+Sign-on Message:
+		UP-APL01 R5.3 (UPA1AM53)(03/31/2021)
+
+Change:
+	Fixed Memory Speed show unknown in SMBIOS Type 17
+
 ## BIOS Name:	[UPA1AM52]	 	(based on [UPA1AM51])
 Checksum:	[16]MB:[A6CD]h
 
