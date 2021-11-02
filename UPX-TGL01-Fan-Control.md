@@ -18,7 +18,9 @@ You will need to download and install the following files below:
 
 
 ## Linux
+
 **Pre-requisites:**
+
 You need to connect device to internet before installing to download needed files
 
 Download the file for Linux from the [downloads](https://downloads.up-community.org/download/upx-tgl01-fan-control-linux/) page
