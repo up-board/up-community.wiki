@@ -1,5 +1,3 @@
-# LDR + MCP3004 ADC + UP Device via SPI
-
 # Introduction
 In this tutorial, I will describe how to connect an [LDR](https://en.wikipedia.org/wiki/Photoresistor) to an [MCP3004](https://www.microchip.com/en-us/product/MCP3004) device which in turn connects to a an UP Device. For this tutorial I will use an **[UP Xtreme device](https://up-board.org/up-xtreme/)**.
 
