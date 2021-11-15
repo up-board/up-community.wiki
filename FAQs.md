@@ -93,8 +93,8 @@ Boards affected:
 * UP Core Plus
 * UP Squared
 * UP Squared Pro
-<br />
-<br />
+<br /><br />
+
 # LINUX Issues
 ## Drivers 
 ### How to enable Intel Idle driver in Linux?
