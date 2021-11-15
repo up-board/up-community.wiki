@@ -35,7 +35,7 @@ OS: N/A
 ### How to enable IGD Turbo in BIOS?
 <br />Due to some reasons, we disabled IGD Turbo in UPC1DM23 that would causes a significant reduction of performance on UP board. Therefore, if you want to boost the performance of your UP,  you just need to enable "IGD Turbo" back in BIOS. 
 <br />Here's how
-1. When starting up the UP, press <Del> during the POST to enter the UEFI BIOS setup
+1. When starting up the UP, press the Del key during the POST to enter the UEFI BIOS setup
 2. Press the Enter key when the process pauses and displays "Enter Password"
 3. At the BIOS menu, select "Chipset" and go "North Bridge", then you will find that IGD Turbo in the list, as shown in the picture below.
 <br />![](https://github.com/up-board/up-community/blob/main/images/IGD_Enable.JPG) 
