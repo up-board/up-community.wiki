@@ -49,8 +49,8 @@
 |            |Ground               |89   |90  | PMIC_IRQ_N         |467        |
 |309         |LPC_FRAME_R          |91   |92  | FPGA_CLR           |439        |
 |302         |LPC_R_CLKOUT0        |93   |94  | Ground             |           |
-|308         |LPC_CLKRU_N          |95   |96  | FPGA_RST           |505        |
-|301         |INT_SERIRQ_R         |97   |98  | FPGA_OE            |506        |
+|308         |LPC_CLKRU_N          |95   |96  | FPGA_OE           |505        |
+|301         |INT_SERIRQ_R         |97   |98  | FPGA_RST            |506        |
 |453         |CONFIG_SEL           |99   |100 | FPGA_fw_reload     |461        |
 
 
