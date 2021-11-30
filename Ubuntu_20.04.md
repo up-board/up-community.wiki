@@ -253,12 +253,6 @@ This section describes how to setup a udev rule for accessing pwm0, pwm1 device 
 - Simple PWM script writes to pwm0/pwm1's period, duty_cycle, enable and unexport
 - Accesses pwm0/pwm1/ in user space
 
-###  Version 
-0.3
-
-### Acknowledgments
-
-* Hat tip to anyone who's code was used
 
 # Hang on Shutdown or Reboot for UP Board
 
