@@ -119,7 +119,7 @@ So the Linux device node for the first i2c channel is /dev/i2c-4
 To detect all the peripherals on the first i2c bus do the following
 ```
  $ sudo apt install i2c-tools
- $ sudo i2cdetect -y -r 1
+ $ sudo i2cdetect -y -r 4
 
      0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
 00:          -- -- -- -- -- -- -- -- -- -- -- -- --
