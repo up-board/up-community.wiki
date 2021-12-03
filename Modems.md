@@ -16,22 +16,22 @@ Currently there is one 5G modem validated on our platforms. It is an M.2 3052 mo
 ### Compatibility with UP Squared Pro
 Due to the current available kernel for UP Squared Pro (5.4 for both Ubuntu and Yocto) it is necessary to add the Fibocom driver in order to enable the modem support.
 
-* Download the latest Fibocom driver from our [Downloads Section](https://downloads.up-community.org/)
+* Download the latest Fibocom driver from our [Downloads Section](https://downloads.up-community.org/download/fibocom-qmi_wwan_driver/)
 * Then follow the steps:
 
-sudo apt install minicom build-essentials dkms
+`sudo apt install minicom build-essentials dkms`
 
-unzip file FIBOCOM_QMI_WWAN_Driver_V1.0.2.zip
+`unzip file FIBOCOM_QMI_WWAN_Driver_V1.0.2.zip`
 
-cd Fibocom_QMI_WWAN_Driver_V1.0.2
+`cd Fibocom_QMI_WWAN_Driver_V1.0.2`
 
-sudo make
+`sudo make`
 
-sudo make install
+`sudo make install`
 
-sudo modprobe -r qmi_wwan
+`sudo modprobe -r qmi_wwan`
 
-sudo modprobe qmi_wwan_f
+`sudo modprobe qmi_wwan_f`
 
 
 ### Compatibility with UP Xtreme i11
