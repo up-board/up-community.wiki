@@ -60,6 +60,8 @@
 * [Intel RealSense cameras](https://github.com/up-board/up-community/wiki/RealSense)
 * [Serial console](https://github.com/up-board/up-community/wiki/Serial-Console)
 * [Wireless](https://github.com/up-board/up-community/wiki/Wireless)
+* [Modems](https://github.com/up-board/up-community/wiki/Modems) - LTE and 5G Modems for UP Series
+
 
 ## Hardware Attached on Top (HAT)
 
