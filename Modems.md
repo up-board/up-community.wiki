@@ -18,13 +18,21 @@ Due to the current available kernel for UP Squared Pro (5.4 for both Ubuntu and 
 
 * Download the latest Fibocom driver from our [Downloads Section](https://downloads.up-community.org/)
 * Then follow the steps:
+
 sudo apt install minicom build-essentials dkms
+
 unzip file FIBOCOM_QMI_WWAN_Driver_V1.0.2.zip
+
 cd Fibocom_QMI_WWAN_Driver_V1.0.2
+
 sudo make
+
 sudo make install
+
 sudo modprobe -r qmi_wwan
+
 sudo modprobe qmi_wwan_f
+
 
 ### Compatibility with UP Xtreme i11
 This new board is supported by Linux Kernels 5.11 or newer, which includes support for the Fibocom FM150 Modems.
