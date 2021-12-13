@@ -21,7 +21,7 @@ You can switch the function after booting accessing the gpio pin using linux sys
 ```
  $ sudo -i
  $ cd /sys/class/gpio
- $ echo 27> export
+ $ echo 27 > export
  $ cd gpio27
  $ echo "out" > direction
  $ watch -n 0.5 'echo 1 > value; sleep 0.5 ; echo 0 > value'
