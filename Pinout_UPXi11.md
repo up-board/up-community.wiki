@@ -21,8 +21,8 @@ You can switch the function after booting accessing the gpio pin using linux sys
 ```
  $ sudo -i
  $ cd /sys/class/gpio
- $ echo 432 > export
- $ cd gpio432
+ $ echo 27> export
+ $ cd gpio27
  $ echo "out" > direction
  $ watch -n 0.5 'echo 1 > value; sleep 0.5 ; echo 0 > value'
 ```
@@ -31,7 +31,7 @@ after finishing to use the GPIO we need to unexport it.
 ```
  $ echo "in" > direction
  $ cd ..
- $ echo 432 > unexport
+ $ echo 27 > unexport
 ```
 ***
 
