@@ -50,18 +50,26 @@
 * Longevity:2024
 
 
-## Peripherals
+## Peripherals and Expansion Modules
+
+### AI
+* [[Intel Movidius]]
+* [[Hailo]]
+ 
+### Communication
+
+* [Wireless](https://github.com/up-board/up-community/wiki/Wireless)
+* [[Bluetooth]]
+* [Modems](https://github.com/up-board/up-community/wiki/Modems) - LTE and 5G Modems for UP Series
+
+### Others
 
 * [Audio](https://github.com/up-board/up-community/wiki/Audio)
-* [[Bluetooth]]
+* [Intel RealSense cameras](https://github.com/up-board/up-community/wiki/RealSense)
+* [Serial console](https://github.com/up-board/up-community/wiki/Serial-Console)
 * FutureLabs touchscreens:
   * [10" DSI Kit](https://up-community.org/downloads/download/22-documentation/21-dsam-101jdhx30bp1u1_01) -_broken link_
   * [7" DSI Kit](https://up-community.org/downloads/download/22-documentation/30-dsam-07x0ettx30003u1_01) -_broken link_
-* [Intel RealSense cameras](https://github.com/up-board/up-community/wiki/RealSense)
-* [Serial console](https://github.com/up-board/up-community/wiki/Serial-Console)
-* [Wireless](https://github.com/up-board/up-community/wiki/Wireless)
-* [Modems](https://github.com/up-board/up-community/wiki/Modems) - LTE and 5G Modems for UP Series
-
 
 ## Hardware Attached on Top (HAT)
 
