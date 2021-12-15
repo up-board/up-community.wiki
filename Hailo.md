@@ -17,7 +17,7 @@ You can take advantage of this microprocessor on our boards and system using the
 
 After assembling the Hailo-8 M.2 module on our compatible boards/systems, you would need to setup your system with Ubuntu operating system as described in our [tutorial](https://github.com/up-board/up-community/wiki/Ubuntu_20.04).
 
-Boot into the newly setup Operating System, download the prerequisites_setup.sh and tappas_3.12_docker_builder from our [download section](https://downloads.up-community.org/) into your board.
+Boot into the newly setup Operating System, download the prerequisites_setup.sh and tappas_3.12_docker_builder from our [download section](https://downloads.up-community.org/download/hailo-8-setup/) into your board.
 
 From the terminal of your board, go to the folder where you download the setup file, you can now execute the following commands:
 
