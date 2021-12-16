@@ -21,6 +21,7 @@ Boot into the newly setup Operating System, download the prerequisites_setup.sh 
 
 From the terminal of your board, go to the folder where you download the setup file, you can now execute the following commands:
 
+`$ chmod +x prerequisites_setup.sh`
 `$ ./prerequisites_setup.sh`
 
 Now reboot and then go to the hailo folder
