@@ -36,11 +36,13 @@ and run the command
 Now reboot again and you can now use your Hailo-8 module, for example running a sample application
 
 `$ cd ~/hailo/3.12/docker`
+
 `$ ./run_docker.sh`
 
 Note: if you exit the container you can resume running: ./run_docker.sh –resume
 
 `$ cd apps/x86/detection/`
+
 `$ ./detection.sh`
 
 
