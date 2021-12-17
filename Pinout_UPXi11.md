@@ -1,5 +1,5 @@
 # Pinout
-![](https://github.com/up-board/up-community/blob/b6c0b6fce464ee0f253f486fdb84ffedfc467b3d/images/xtreme/UPX%20i11%20Pinout.JPG)
+![](https://github.com/up-board/up-community/blob/67adb572cffebaf4d5b3ab2817414e407dced374/images/xtreme/UPX%20i11%20pinout%20main.PNG)
 
 ***
 
