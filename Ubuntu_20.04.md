@@ -261,15 +261,16 @@ The HSUARTs can still be used in PIO mode even after disabling DMA support but w
 
 Source: http://www.reddit.com/r/Atomic_Pi/wiki/ubuntu
 
-edit /etc/modprobe.d/blacklist.conf and add lines to the bottom
+edit /etc/modprobe.d/blacklist.conf use a command line editor like vim or nano
+` sudo nano /etc/modprobe.d/blacklist.conf`
 
+and add lines to the bottom
 ```
  blacklist dw_dmac_core
  install dw_dmac /bin/true
  install dw_dmac_core /bin/true
 ```
-
-Then run this command before rebooting:
+Then Save back theblacklist.conf and run this command before rebooting:
 
 ` sudo update-initramfs -u`
 
