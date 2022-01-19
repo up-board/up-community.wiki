@@ -262,6 +262,7 @@ The HSUARTs can still be used in PIO mode even after disabling DMA support but w
 Source: http://www.reddit.com/r/Atomic_Pi/wiki/ubuntu
 
 edit /etc/modprobe.d/blacklist.conf use a command line editor like vim or nano
+
 ` sudo nano /etc/modprobe.d/blacklist.conf`
 
 and add lines to the bottom
