@@ -271,7 +271,7 @@ and add lines to the bottom
  install dw_dmac /bin/true
  install dw_dmac_core /bin/true
 ```
-Then Save back theblacklist.conf and run this command before rebooting:
+Then save back the blacklist.conf and run this command before rebooting:
 
 ` sudo update-initramfs -u`
 
