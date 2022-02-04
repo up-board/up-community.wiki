@@ -14,6 +14,11 @@
 
 * UP Xtreme (wide range 13+ to 60V): 19V3.42A PSU https://up-shop.org/up-peripherals/351-up-xtreme-power-supply.html (power cord sold separately)
 
+* UP Squared Pro (wide range 12V to 24V): 12V6A https://up-shop.org/up-squared-pro-i11-psu-72w.html (power cord sold separately)
+
+* UP Squared 6000 (12V only): 12V6A https://up-shop.org/up-squared-pro-i11-psu-72w.html (power cord sold separately)
+
+* UP Xtreme i11 (12V only): 12V6A https://up-shop.org/up-squared-pro-i11-psu-72w.html and 12V8A https://up-shop.org/up-squared-pro-psu.html (power cord sold separately)
 
 ## Other Hardware Requirements
 
