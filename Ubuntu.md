@@ -1,12 +1,17 @@
 
 # Setup instructions for Ubuntu
 
-Please refer to the following pages for setting up your board with Ubuntu:
+For **UP**, **UP Squared**, **UP Core**, **UP Core Plus**, **UP Xtreme**, and **UP Squared Pro**, please refer to the following pages for setting up your board with Ubuntu:
 
-* [Ubuntu 16.04 installation and configuration](Ubuntu_16.04)
+* [Ubuntu 16.04 installation and configuration](Ubuntu_16.04) (deprecated)
 * [Ubuntu 18.04 installation and configuration](Ubuntu_18.04)
 * [Ubuntu 20.04 installation and configuration](Ubuntu_20.04)
 
+For **UP Xtreme i11** (TGL-UP3) and **UP Squared 6000** (EHL), please follow the link to the official Ubuntu image from Canonical and install the desired image to your board: https://ubuntu.com/download/iot/intel-iotg
+
+Direct Link to:
+* [Ubuntu 20.04 Desktop for Intel IoT Platforms image](https://cdimage.ubuntu.com/releases/focal/release/inteliotg/ubuntu-20.04-desktop-amd64+intel-iot.iso)
+* [Installation instructions for Ubuntu 20.04 Desktop for Intel IoT Platform](https://assets.ubuntu.com/v1/840e465f-Installation+Instructions+Desktop+Image+Intel+IoTG+Platforms.pdf)
 
 # Compile your own Kernel for Ubuntu
 
