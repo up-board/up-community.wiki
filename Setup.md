@@ -44,14 +44,7 @@ To be able to set up the board, you'll need ''either'':
 ### Linux
 * [[Ubuntu]]
 
-* Yocto 
-  * [Yocto 2.7 (Warrior)](https://github.com/emutex/meta-up-board/blob/warrior/README.md)
-  * [Yocto 2.5 (Sumo)](https://github.com/emutex/meta-up-board/blob/sumo/README.md)
-  * [Yocto 2.3 (Pyro)](https://github.com/emutex/meta-up-board/blob/pyro/README.md)
-  * [Yocto 2.1 (Krogoth)](https://github.com/emutex/meta-up-board/blob/krogoth/README)
-  * [Yocto 2.0.1 (Jethro)](https://github.com/emutex/meta-up-board/blob/jethro/README)
-
-   [Yocto BSP layer](https://github.com/AAEONAEU-SW/meta-up-board/blob/sumo/README.md)
+* [[Yocto]]
 
 * Deprecated:
   * [[ubilinux]]™
@@ -62,10 +55,10 @@ This page will explain how to install Microsoft Windows 10 on any board from the
 
 It is assumed that the UP board is connected to a screen via HDMI cable and it has a mouse and keyboard also connected.
 
-* Visit the [download section](https://downloads.up-community.org/) to get a copy of the Microsoft Windows 10 Drivers package for UP Board (32 or 64bit depending on your installation).
+* Visit the [download section](https://downloads.up-community.org/) to get a copy of the Microsoft Windows 10 Drivers package for your board from the UP Series.
 * Then you can download the media creation tool from the official MS Windows website and follow the instructions provided by Microsoft to create a USB installer for Windows 10 to setup your system.
 
-#### Complete Windows Setup tutorial for UP Boards
+#### Complete Windows Setup tutorial for UP Series
 _**NOTE**_: _Section is WIP_
 
 *	[[Install Windows with Media creation tool]]
