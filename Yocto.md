@@ -2,56 +2,46 @@
 
 ## Supported Yocto versions 
 * Yocto 2.3 (Pyro) - deprecated
-* Yocto 2.5 (Sumo)
-* Yocto 2.7 (Warrior)
+* Yocto 2.5 (Sumo) - deprecated
+* Yocto 2.7 (Warrior) - deprecated
+* [Yocto 3.1 LTS](https://github.com/AaeonCM/meta-up-board) (Dunfell)
 
 ## Supported hardware versions
-* UP Board (Pyro and Sumo)
-* UP Squared (Sumo only)
-* UP Core (Sumo only)
-* UP Core Plus (Sumo only)
-* UP Xtreme (Warrior only)
+* UP Board (Dunfell)
+* UP Squared (Dunfell)
+* UP Core (Dunfell)
+* UP Core Plus (Dunfell)
+* UP Xtreme (Dunfell)
+* UP Squared Pro (Dunfell)
+* UP Xtreme i11 (Dunfell)
+* UP Squared 6000 (Dunfell)
 
-# Build Yocto 2.5 Sumo for UP family boards 
+# Build Yocto 3.1 Dunfell for UP for UP family boards 
 
 ## Prerequisites 
-* a UP, UP Squared, UP Core, or UP Core Plus board
+* a build server with at least 100GB of disk space, check the official [Yocto Project Quick Build Documentation](https://docs.yoctoproject.org/3.1.13/brief-yoctoprojectqs/brief-yoctoprojectqs.html) for more information
+* a supported board or gateways from the UP Series
 * a USB stick with at least 1Gb of space
 * Keyboard, mouse, a screen and an Internet connection
 
 ## Build Procedure 
 
-Refer to the relevant [GitHub project for further instructions](https://github.com/AaeonCM/meta-up-board/tree/sumo).
+Refer to the relevant [GitHub project for further instructions](https://github.com/AaeonCM/meta-up-board).
 
-# Build Yocto 2.7 Warrior for UP for UP family boards 
-
-## Prerequisites 
-* a UP, UP Squared, UP Core, UP Core Plus, or UP Xtreme board
-* a USB stick with at least 1Gb of space
-* Keyboard, mouse, a screen and an Internet connection
-
-## Build Procedure 
-
-Refer to the relevant [GitHub project for further instructions](https://github.com/AaeonCM/meta-up-board/tree/warrior).
-
-# Yocto based image for UP based systems and boards 
-
-## UP Squared 
-
-Linux OS Image based on Yocto 2.5 sumo and meta-layer support for UP Squared from:
+# Yocto Evaluation images for UP based systems and boards 
 
 Highlights:
 
-* Linux Kernel 4.14 for UP Squared
+* Linux Kernel 5.4 LTS
 * Sato image includes basic GUI
 * Container support, includes docker, docker-compose
 
-[Yocto 2.5 Sumo evaluation image for UP Squared](https://downloads.up-community.org/download/yocto-2-5-sumo-evaluation-image-for-up-squared/)
+Yocto 3.1 Dunfell evaluation images - TBD
 
 # Booting the live USB image
 This BSP creates bootable live images, which can be used to directly boot Yocto off of a USB flash drive. Upon completion of a successful build, described in the previous section, the images are created in a sub-folder named `./tmp/deploy/images/up-board/`
 
-Under Linux, insert a USB flash drive. Assuming the USB flash drive takes device /dev/sdf, use dd to copy the live image to it. For example:
+Under Linux, insert a USB flash drive. Assuming the USB flash drive takes device /dev/sdb, use dd to copy the live image to it. For example:
 ```
  dd if=upboard-image-sato-up-board.hddimg of=/dev/sdb
  sync
