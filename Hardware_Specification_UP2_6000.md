@@ -56,9 +56,7 @@ Each of the HAT pins has a dual function, a standard GPIO in/out mode, and a fun
 On the board start, all the pin are set in function mode by default but that can be changed within the bios menu
 see [40-pin multi-function I/O header]()
 
-* 28 GPIO-capable pins
-
-*I2C
+* I2C
   * 3 channels (1 of 3 is in the carrier board):
   * mode supported Standard, Fast, Fast Plus, High Speed)
   * Bus frequency can be selected in BIOS settings
