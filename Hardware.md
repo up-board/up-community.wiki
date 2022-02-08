@@ -37,7 +37,7 @@
 * Longevity:2031
 
 ## UP Squared 6000
-* [Hardware Specification]()
+* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP2_6000)
 * [Pinout Linux]()
 * [Pinout Carrier board]()
 * Longevity:2035
