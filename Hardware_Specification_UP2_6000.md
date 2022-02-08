@@ -2,7 +2,7 @@
 * [Quick reference](https://up-board.org/wp-content/uploads/2021/04/UP-Squared-6000-Datasheet-v4.pdf)
 * [Connector Specification]()
 * [2D/3D Drawings](https://downloads.up-community.org/download/up-squared-6000-board-drawing/)
-* [Block diagram]()
+* [Block diagram](https://up-board.org/wp-content/uploads/2021/04/UP-Squared-6000-Datasheet-v4.pdf)
 * [Power Tree]()
 
 # SoC
@@ -14,7 +14,7 @@
 
 
 # Memory
-* 2GB/4GB/8GB LPDDR4
+* 2GB/4GB/8GB (Max 8GB) LPDDR4/4X 3200MT/s
 
 # Graphics
 * Intel® UHD Graphics
@@ -70,16 +70,11 @@ see [40-pin multi-function I/O header]()
 * UART1
   * max baud rate 3Mbaud
   * hardware flow control
-* 3 PWM output (not currently supported due to limitation on Intel PWM driver for WHL-U SoC)
-* 1 i2s port (not currently supported due to lack of I2S drivers from Intel for WHL-U SoC)
 
 
 # RTC
 * Present
 
-# FPGA 
-Intel® MAX® 5 CPLD 
-* https://www.intel.com/content/www/us/en/products/programmable/cpld/max-v.html
 
 # Board Dimension
 * 101.6 mm × 101.6 mm
