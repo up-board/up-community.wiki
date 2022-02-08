@@ -10,6 +10,7 @@ You can take advantage of this microprocessor on our boards and system using the
 ## Compatible Boards/Systems
 
 * UP Squared Pro
+* UP Squared 6000
 * UP Xtreme i11
 
 ![](https://github.com/up-board/up-community/blob/01313e42025b3bfd19a5acb6c8a02f1eff87e55c/images/hailo%20compatible.PNG)
@@ -18,40 +19,51 @@ You can take advantage of this microprocessor on our boards and system using the
 
 After assembling the Hailo-8 M.2 module on our compatible boards/systems, you would need to setup your system with Ubuntu operating system as described in our [tutorial](https://github.com/up-board/up-community/wiki/Ubuntu_20.04).
 
-Boot into the newly setup Operating System, download the prerequisites_setup.sh and tappas_3.12_docker_builder from our [download section](https://downloads.up-community.org/download/hailo-8-setup/) into your board.
+Boot into the newly setup Operating System, download the prerequisites_setup.sh and TAPPAS_v3.14.0_withPCIeDriver.zip from our [download section](https://downloads.up-community.org/download/hailo-8-setup/) into your board.
 
-From the terminal of your board, go to the folder where you download the setup file, you can now execute the following commands:
+Before starting make sure you have installed DKMS and your board kernel headers, if not please proceed with the following command (headers version may be different depending on your platform):
+
+`$ sudo apt install dkms linux-headers-5.4.0-1-generic`
+
+Reboot the system before proceeding.
+After reboot, from the terminal, go to the folder where you download the setup file (e.g. /home/user/Downloads/), you can now execute the following commands:
 
 `$ chmod +x prerequisites_setup.sh`
 
 `$ ./prerequisites_setup.sh`
 
-Now reboot and then go to the hailo folder
+Now reboot the system and then open the terminal again, go to the hailo folder and run:
 
-`$ cd ~/hailo/3.12/`
+`$ cd ~/hailo/docker-image-v3.14.0/`
 
-and run the command
+and then run the command:
 
-`$ ./build_docker.sh`
+`$ ./run_tappas_docker.sh --tappas-image hailo-docker-tappas-v3.14.tar --container-name hailo_tappas_container`
 
-Now reboot again and you can now use your Hailo-8 module, for example running a sample application
+You will be prompted into the container terminal at the end of the setup process, you can exit anytime and for resuming an existing container (also after reboot) you can use the following commmand:
 
-`$ cd ~/hailo/3.12/docker`
-
-`$ ./run_docker.sh`
+`$ ./run_tappas_docker.sh --resume`
 
 Note: if you exit the container you can resume running: ./run_docker.sh –resume
 
-`$ cd apps/x86/detection/`
+`$ cd $TAPPAS_WORKSPACE/apps/gstreamer/x86/detection/`
 
 `$ ./detection.sh`
 
 
 ## Sample Application Documentation
 
-The TAPPAS Documentation is included in the tappas_3.12_docker_builder archive.
+The TAPPAS Documentation is included in the TAPPAS_v3.14.0_withPCIeDriver.zip archive.
+
+
+## Model Zoo
+
+If you need additional models to evaluate and develop your application, you can download precompiled models from this link.
 
 
 ## SDK and additional Documentation
 
 Please visit the [Hailo Developer Zone](https://hailo.ai/developer-zone/) and sign up to get access to the SDK and additional Documentation.
+
+
+
