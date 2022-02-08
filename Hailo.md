@@ -26,7 +26,7 @@ Before starting make sure you have installed DKMS and your board kernel headers,
 `$ sudo apt install dkms linux-headers-5.4.0-1-generic`
 
 Reboot the system before proceeding.
-After reboot, from the terminal, go to the folder where you download the setup file (e.g. /home/user/Downloads/), you can now execute the following commands:
+After reboot, from the terminal, go to the folder where you have downloaded the setup file (e.g. /home/user/Downloads/), you can now execute the following commands:
 
 `$ chmod +x prerequisites_setup.sh`
 
