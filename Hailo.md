@@ -58,7 +58,7 @@ The TAPPAS Documentation is included in the TAPPAS_v3.14.0_withPCIeDriver.zip ar
 
 ## Model Zoo
 
-If you need additional models to evaluate and develop your application, you can download precompiled models from this link.
+If you need additional models to evaluate and develop your application, you can download the precompiled [Model Zoo from this link](https://f.hubspotusercontent30.net/hubfs/3383687/ModelZoo_HEF_V1.4.zip) .
 
 
 ## SDK and additional Documentation
