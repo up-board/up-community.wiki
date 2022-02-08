@@ -13,7 +13,7 @@ You can take advantage of this microprocessor on our boards and system using the
 * UP Squared 6000
 * UP Xtreme i11
 
-![](https://github.com/up-board/up-community/blob/01313e42025b3bfd19a5acb6c8a02f1eff87e55c/images/hailo%20compatible.PNG)
+![](https://github.com/up-board/up-community/blob/main/images/hailo%20compatible.PNG)
 
 ## Getting Started Guide
 
