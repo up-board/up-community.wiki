@@ -39,7 +39,7 @@
 ## UP Squared 6000
 * [Hardware Specification]()
 * [Pinout Linux]()
-* [Pinout Windows]()
+* [Pinout Carrier board]()
 * Longevity:2035
 
 ## UP Core
