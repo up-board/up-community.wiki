@@ -40,7 +40,7 @@
 * [Hardware Specification]()
 * [Pinout Linux]()
 * [Pinout Windows]()
-* Longevity:2031
+* Longevity:2035
 
 ## UP Core
 * [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP_Core)
