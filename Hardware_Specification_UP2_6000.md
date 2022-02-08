@@ -57,19 +57,28 @@ On the board start, all the pin are set in function mode by default but that can
 see [40-pin multi-function I/O header]()
 
 * 28 GPIO-capable pins
-* 2 I2C ports:
+
+*I2C
+  * 3 channels (1 of 3 is in the carrier board):
   * mode supported Standard, Fast, Fast Plus, High Speed)
-* SPI0:
-  * max speed 25MHZ
-  * 2 Chip enable
-  *supported modes 0 and 2
-* SPI1:
-  * max speed 25MHZ
-  * 3 Chip enable
-  * supported modes 0 and 2
-* UART1
-  * max baud rate 3Mbaud
-  * hardware flow control
+  * Bus frequency can be selected in BIOS settings
+  * The default i2c channel is the one connected to the pin 3,5 of the hat
+  * On some OSes the i2c-dev kernel module may need to be loaded manually to export the i2c device nodes
+
+* SPI:
+  * Bus frequencies up to 10MHz are supported
+  * 3 Chip-selects
+  * To enable SPI device nodes the ACPI tables need to be overwritten as explained [here](https://wiki.up-community.org/Pinout_UP2#SPI_Ports)
+
+* UART
+  * 1 high-speed UART is available
+  * Supporting baud rates up to 3686400 baud
+  * Hardware flow-control signals are available on pins 11/36 (RTS/CTS)
+
+Please note that a kernel with UP board support is required to enable the I/O interfaces above.
+
+Refer to http://www.up-community.org for more information.
+  
 
 
 # RTC
