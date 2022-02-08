@@ -36,6 +36,12 @@
 * [Pinout Windows](https://github.com/up-board/up-community/wiki/UP-Squared-Windows-Pinout)
 * Longevity:2031
 
+## UP Squared 6000
+* [Hardware Specification]()
+* [Pinout Linux]()
+* [Pinout Windows]()
+* Longevity:2031
+
 ## UP Core
 * [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP_Core)
 * [Pinout](https://github.com/up-board/up-community/wiki/Pinout_UP_Core)
