@@ -7,4 +7,4 @@ Compatibility:
 * UP Xtreme i11 Edge
 * UP Xtreme i11 Board
 
-* Hardware Setup
+# Hardware Setup
