@@ -119,34 +119,6 @@ To detect all the peripherals on the first i2c bus do the following
 ```
 ### Change I2C clock speed 
 
-Reboot the board and enter the BIOS settings menu.
-* During boot, hit **Del** on the USB keyboard.
-* Enter the BIOS password at the prompt. [BIOS password]](https://github.com/up-board/up-community/wiki/Firmware#Engineering_BIOS_password)
-
-* Navigate through the following menus
-  * CRB Setup
-  * CRB Chipset
-  * South Cluster Configuration
-  * LPSS Configuration
-
-You should now see the I2C configuration menu.
-```
- LPSS I2C #1 refers to I2C0 on HAT pins 27,28
- LPSS I2C #2 refers to I2C1 on HAT pins 3,5
-```
-* To change the speed on I2C1, **select Set LPSS I2C #2 Speed** and press **Enter**.
-![](https://github.com/up-board/up-community/blob/main/images/up2/900px-I2C_Speeds_UP2.jpg)
-
-
-* The 4 speeds listed are:
-  * Standard Mode = 100kHz
-  * Fast Mode = 400kHz
-  * Fast Plus Mode = 1MHz
-  * High Speed Mode = 3MHz
-
-* Select the desired speed and press **Enter**.
-* Press **F4** to save changes and reboot.
-
 ## SPI Ports 
 SPI device nodes in Linux can be identified as follows:
 ```
@@ -170,6 +142,7 @@ Now you should see the SPI devices under /dev
  $ ls /dev/spi*
  /dev/spidev1.0  /dev/spidev1.1
 ```
+
 ## PWM ports 
 
 
