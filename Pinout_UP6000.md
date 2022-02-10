@@ -75,18 +75,19 @@ The most simple way to use interrupts from userspace is to use a userspace softw
 ## UART
 To identify the TTY device node number in Linux corresponding to a particular hardware UART open a terminal and execute the following command
 ```
- $ ls /sys/bus/pci/devices/0000\:00\:18.?/dw-apb-uart.*/tty/ | grep tty
+ $ ls /sys/bus/pci/devices/0000\:00\:*.?/dw-apb-uart.*/tty/ | grep tty
  
- /sys/bus/pci/devices/0000:00:18.0/dw-apb-uart.8/tty/:
- ttyS4
- /sys/bus/pci/devices/0000:00:18.1/dw-apb-uart.9/tty/:
- ttyS5
+ /sys/bus/pci/devices/0000:00:19.2/dw-apb-uart.7/tty/:
+ttyS4
+/sys/bus/pci/devices/0000:00:1e.1/dw-apb-uart.9/tty/:
+ttyS6
+
 ```
-The first UART (associated to <b>dw-apb-uart.8</b>) is the uart on the M10 connector, and the one associated with <b>dw-apb-uart.9</b> is the one on the HAT.
+The first UART (associated to <b>dw-apb-uart.7</b>) is the uart on the debug console port, and the one associated with <b>dw-apb-uart.9</b> is the one on the HAT.
 
-So to access the UART on the HAT you have to open the device file '''/dev/ttyS5'''
+So to access the UART on the HAT you have to open the device file '''/dev/ttyS6'''
 
-` sudo screen /dev/ttyS5 115200`
+` sudo screen /dev/ttyS6 115200`
 
 ## I2C ports
 Similar to UART ports above, I2C device nodes in Linux can be identified as follows:
