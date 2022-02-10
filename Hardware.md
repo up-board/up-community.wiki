@@ -39,7 +39,7 @@
 ## UP Squared 6000
 * [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP2_6000)
 * [Pinout Linux](https://github.com/up-board/up-community/wiki/Pinout_UP6000)
-* [Pinout Carrier board]()
+* [Pinout Carrier board](https://github.com/up-board/up-community/wiki/Pinout_UP6000_Carrier_Board)
 * Longevity:2035
 
 ## UP Core
