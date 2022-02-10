@@ -95,14 +95,14 @@ Similar to UART ports above, I2C device nodes in Linux can be identified as foll
 * i2c_designware.0 -> I2C channel 0 on hat (ID_SD ID_SCL)
 ```   
  ls /sys/bus/pci/devices/*/i2c_designware.0/ | grep i2c
- i2c-0
+ i2c-2
 ```
 * i2c_designware.1 -> I2C channel 0 on hat (pin 3,5 on HAT)
 ```  
  ls /sys/bus/pci/devices/*/i2c_designware.1/ | grep i2c
- i2c-1
+ i2c-4
 ```
-So the Linux device node for the first i2c channel is /dev/i2c-0
+So the Linux device node for the first i2c channel is /dev/i2c-2
 
 To detect all the peripherals on the first i2c bus do the following
 ```
