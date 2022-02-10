@@ -130,7 +130,7 @@ By default, no SPI device is created for user access by default.
 To enable access to SPI from userspace you should add an ACPI override on the kernel
 
 
-1. Download this [zip file](https://github.com/up-board/up-community/blob/main/driver/spi-enable_up_squared_up_core_plus.zip) and uncompress it.
+1. Download this [zip file](https://github.com/up-board/up-community/blob/76c09aa2c82f80856a46936a7b9b027c1ce7f3ed/driver/spi-enable_upn-ehl01.zip) and uncompress it.
 2. Enter in the extracted directory and type in a terminal:
 ```
 $ chmod +x acpi-add acpi-upgrades install_hooks
