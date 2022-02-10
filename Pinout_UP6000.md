@@ -53,7 +53,7 @@ The GPIO could also be accessed with RPi numbering so for example we can have do
 Of course, you cannot use a different numbering scheme on the same pin at the same time.
 
 ### Interrupts 
-Currently interrupts are only supported using the Linux GPIO numbering scheme (e.g. use 432 GPIO number instead of Rpi GPIO number 27).
+Currently interrupts are only supported using the Linux GPIO numbering scheme (e.g. use 216 GPIO number instead of Rpi GPIO number 27).
 
 The most simple way to use interrupts from userspace is to use a userspace software library like mraa
 
