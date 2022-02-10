@@ -159,8 +159,3 @@ The UP Squared includes 4 LEDs (0, 1, 2, and 3) on the underside of the board (u
  echo 0 > /sys/class/leds/led\:0\:/brightness
 ```
 For other LEDs, replace "0" with "1", "2" or "3" in the commands above.
-
-# Watchdog
-The iTCO Watchdog is implemented on UP Squared since [BIOS](https://github.com/up-board/up-community/wiki/Firmware) 4.6.
-
-To check the device, follow the instructions in [Ubuntu guides](https://github.com/up-board/up-community/wiki/iTCO_Watchdog) section.
