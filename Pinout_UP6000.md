@@ -141,7 +141,7 @@ $ sudo ./install_hooks && sudo acpi-add spidev*
 Now you should see the SPI devices under /dev
 ```
  $ ls /dev/spi*
- /dev/spidev1.0  /dev/spidev1.1
+ /dev/spidev2.0  /dev/spidev2.1
 ```
 
 ## PWM ports (_WIP_)
