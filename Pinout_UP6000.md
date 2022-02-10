@@ -118,7 +118,7 @@ To detect all the peripherals on the first i2c bus do the following
  60: -- 61 -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
  70: -- -- -- -- -- -- -- --
 ```
-### Change I2C clock speed 
+### Change I2C clock speed (_WIP_)
 
 ## SPI Ports 
 SPI device nodes in Linux can be identified as follows:
@@ -144,7 +144,7 @@ Now you should see the SPI devices under /dev
  /dev/spidev1.0  /dev/spidev1.1
 ```
 
-## PWM ports 
+## PWM ports (_WIP_)
 
 
 
