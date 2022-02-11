@@ -123,7 +123,13 @@ To detect all the peripherals on the first i2c bus do the following
 ## SPI Ports 
 SPI device nodes in Linux can be identified as follows:
 ```
- 
+ls /sys/bus/pci/devices/0000\:00\:*/pxa2xx-spi.*/spi_master/ | grep spi
+
+/sys/bus/pci/devices/0000:00:1e.2/pxa2xx-spi.10/spi_master/:
+spi1
+/sys/bus/pci/devices/0000:00:1e.3/pxa2xx-spi.11/spi_master/:
+spi2
+
 ```
 ### Installing ACPI overrides to enable SPI in userspace 
 By default, no SPI device is created for user access by default.
