@@ -157,7 +157,7 @@ Now you should see the SPI devices under /dev
 
 # LEDs
 
-The UP Squared includes 4 LEDs (0, 1, 2, and 3) on the underside of the board (underneath Ethernet dual port), which are controlled by the pin control FPGA on the board.  As root, you can use the following commands to control the LEDs:
+The UP Squared 6000 includes 4 LEDs (0, 1, 2, and 3) on the underside of the board (underneath Ethernet dual port), which are controlled by the pin control FPGA on the board.  As root, you can use the following commands to control the LEDs:
 ```
  # Turn on the LED 0
  echo 1 > /sys/class/leds/led\:0\:/brightness
