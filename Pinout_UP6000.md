@@ -150,11 +150,6 @@ Now you should see the SPI devices under /dev
  /dev/spidev2.0  /dev/spidev2.1
 ```
 
-## PWM ports (_WIP_)
-
-
-
-
 # LEDs
 
 The UP Squared 6000 includes 4 LEDs (0, 1, 2, and 3) on the underside of the board (underneath Ethernet dual port), which are controlled by the pin control FPGA on the board.  As root, you can use the following commands to control the LEDs:
