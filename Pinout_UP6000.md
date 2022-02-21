@@ -160,3 +160,16 @@ The UP Squared 6000 includes 4 LEDs (0, 1, 2, and 3) on the underside of the boa
  echo 0 > /sys/class/leds/led\:0\:/brightness
 ```
 For other LEDs, replace "0" with "1", "2" or "3" in the commands above.
+
+# Enable USB-dw3 feature
+
+![](https://github.com/up-board/up-community/blob/2505470ba7ee6024831972fdc3d8ddd84566920a/images/up6000/usb3-dw.jpg)
+
+1. Boot into BIOS and login as admin using password: upassw0rd
+2. Navigate to `CRB Setup -> CRB Chipset -> PCH-IO Configuration ->  USB Configuration`
+3. xDCI Support : "Enabled"
+4. USB Device/Host Mode Override : "Select Per-Pin"
+5. USB HS0 Operation Mode : "USB Device Mode"
+
+
+
