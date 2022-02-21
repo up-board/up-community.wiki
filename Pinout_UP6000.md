@@ -171,5 +171,14 @@ For other LEDs, replace "0" with "1", "2" or "3" in the commands above.
 4. USB Device/Host Mode Override : "Select Per-Pin"
 5. USB HS0 Operation Mode : "USB Device Mode"
 
+# Enable Secure Boot
+
+1. Boot into BIOS and login as admin using password: upassw0rd
+2. Enter BIOS setup menu
+3. Move to 4th sheet Security
+4. Select Secure Boot and Press ENTER
+5. Select Key Management and press ENTER
+6. Check your settings / required conditions in key management. For example change Factory Key Provision from [Disabled] to [Enabled]
+7. Go back to Secure Boot page, select [Disabled], ENTER, [Enabled], ENTER
 
 
