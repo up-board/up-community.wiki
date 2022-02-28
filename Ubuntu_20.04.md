@@ -9,9 +9,9 @@
 
 * Download **Ubuntu 20.04.3** ISO from the Ubuntu download page (works with desktop and server edition)
 
-https://releases.ubuntu.com/20.04/ubuntu-20.04.3-desktop-amd64.iso
+https://releases.ubuntu.com/20.04/ubuntu-20.04.4-desktop-amd64.iso
 
-https://releases.ubuntu.com/20.04/ubuntu-20.04.3-live-server-amd64.iso
+https://releases.ubuntu.com/20.04/ubuntu-20.04.4-live-server-amd64.iso
 
 * Burn the downloaded image on a USB stick. We suggest using etcher for doing that. You can download it from
 
