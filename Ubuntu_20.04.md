@@ -7,7 +7,7 @@
 
 ## Installation
 
-* Download **Ubuntu 20.04.3** ISO from the Ubuntu download page (works with desktop and server edition)
+* Download **Ubuntu 20.04.4** ISO from the Ubuntu download page (works with desktop and server edition)
 
 https://releases.ubuntu.com/20.04/ubuntu-20.04.4-desktop-amd64.iso
 
