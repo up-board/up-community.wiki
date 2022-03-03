@@ -44,7 +44,7 @@ You will be prompted into the container terminal at the end of the setup process
 
 `$ ./run_tappas_docker.sh --resume`
 
-Note: if you exit the container you can resume running: ./run_docker.sh –resume
+To run one of the many sample applications included, you can run the following commands in this case for the Detection app:
 
 `$ cd $TAPPAS_WORKSPACE/apps/gstreamer/x86/detection/`
 
