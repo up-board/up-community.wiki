@@ -3,16 +3,19 @@
 This Getting Started Guide is specifically written for [UP Xtreme i11 based products](https://up-board.org/up-xtreme-i11-edge-compute-enabling-kit/#KitDetails)
 
 Compatibility List:
-* UP Xtreme i11 Edge Compute Enabling Kit (0000 and 0001 versions) --> The system is pre-installed in this version
+* UP Xtreme i11 Edge Computing Kit (0000 and 0001 versions) --> The software is pre-installed in this product
 * UP Xtreme i11 Edge (0000 and 0001 versions)
 * UP Xtreme i11 Board (0000 and 0001 versions)
 
 # Hardware Setup
 
-* USB stick to flash the Operating System Installer
+Prepare the following to install the operating system for the UP Squared 6000 Edge and Board:
 
-To be able to set up the board, you'll need also:
-* Screen
+* USB flash drive
+
+To complete the setup, you will also need the following:
+
+* Monitor
 * HDMI cable (or another video cable with a HDMI adapter)
 * USB keyboard and mouse
 * PSU:
@@ -20,6 +23,10 @@ To be able to set up the board, you'll need also:
 ** or [12V8A PSU (power cord sold separately)](https://up-shop.org/up-squared-pro-psu.html)
 
 # Setup Guides
+
+The following procedures are for the UP Xtreme i11 Edge and Board, which do not come with software preinstalled.
+
+You may also follow these procedures when you need to reinstall the operating system.
 
 * Ubuntu
 * Yocto Project
@@ -29,15 +36,13 @@ To be able to set up the board, you'll need also:
 
 * Download Ubuntu Desktop 20.04 ISO from [Ubuntu for Intel IoT platforms](https://ubuntu.com/download/iot/intel-iotg) page.
 * * Direct link to ISO: [Ubuntu 20.04 Desktop for Intel IoT Platforms image](https://cdimage.ubuntu.com/releases/focal/release/inteliotg/ubuntu-20.04-desktop-amd64+intel-iot.iso)
-* * Direct link to Documentation: [Installation instructions for Ubuntu 20.04 Desktop for Intel IoT Platform](https://assets.ubuntu.com/v1/840e465f-Installation+Instructions+Desktop+Image+Intel+IoTG+Platforms.pdf)
-
-* Burn the downloaded image on a USB stick. We suggest using etcher for doing that. You can download it from: [https://etcher.io](https://etcher.io) 
-
-* Insert the newly created USB installer disk in an empty USB port on your board/system and proceed with a normal Ubuntu installation.
+* Burn the downloaded image on a USB flash drive. We suggest using Etcher, which you can download from: [https://etcher.io](https://etcher.io) 
+* Connect the USB flash drive to the UP Squared 6000 Edge or Board.
+* Turn on the system and proceed with the normal Ubuntu installation. For details, see [Installation Instructions for Ubuntu 20.04 Desktop for Intel IoT Platform ](https://assets.ubuntu.com/v1/840e465f-Installation+Instructions+Desktop+Image+Intel+IoTG+Platforms.pdf)
 
 ### Install MRAA Libraries (Optional)
 
-After Installing Ubuntu 20.04 Desktop for IoT Platforms, please follow these instructions to install an updated version of MRAA libraries with support for your board/system:
+After installing Ubuntu 20.04 Desktop for IoT Platforms, please follow these instructions to install an updated version of MRAA libraries:
 
 `sudo add-apt-repository ppa:aaeon-cm/mraa
  sudo apt-get update
@@ -46,9 +51,8 @@ After Installing Ubuntu 20.04 Desktop for IoT Platforms, please follow these ins
 
 ### Install Intel Edge Software Hub package
 
-Multiple Software packages from the Intel Edge Software Hub are compatible and being validated with our platform.
-Here you can find direct links to install the following Software configurations:
+Software packages from the Intel Edge Software Hub are compatible and validated with our platform. Here direct links to install the following software packages:
 
-* [Edge Insights for Vision](https://software.intel.com/iot/edgesoftwarehub/download/home/visioninsights)
+* [Edge Insights for Vision](https://www.intel.com/content/www/us/en/developer/topic-technology/edge-5g/edge-solutions/vision-recipes.html)
 
 * [Edge Insights for Autonomous Mobile Robots](https://www.intel.com/content/www/us/en/develop/documentation/edge-insights-amr-2021-3-doc/top/get-started-guide/install-edge-insights-for-amr.html) (You can start from step 2 as your operating system is already installed)
