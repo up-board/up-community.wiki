@@ -184,24 +184,39 @@ For other LEDs, replace "0" with "1", "2" or "3" in the commands above.
 
 # SF100 Programming for UP Squared 6000
 
-1.	Download and installed DediProg SF software here [https://www.dediprog.com/download/save/1216.msi]( https://www.dediprog.com/download/save/1216.msi), SF7.3.57.27.msi
-2.	Connect the SF100 programmer to your PC through USB port
-3.	Check whether the DediProg SF Programmer driver is displayed under Universal Serial Bus controllers in Device Manager. 
+1. Download and installed DediProg SF software here [https://www.dediprog.com/download/save/1216.msi]( https://www.dediprog.com/download/save/1216.msi), SF7.3.57.27.msi
+2. Connect the SF100 programmer to your PC through USB port
+3. Check whether the DediProg SF Programmer driver is displayed under Universal Serial Bus controllers in Device Manager. 
+
 ![](https://github.com/up-board/up-community/blob/35ba5e2d4e922da06db594e5cf4547fb46b268a0/images/up6000/1_dediprog_driver.png) 
+
 - If “DediProg SF Programmer driver” does not show up, please check your SF100 connection or driver installation.
-4.	If the driver is ready and no yellow exclamation mark on DediProg in device manager. Please use one of our BIOS cable (1701140271) to connect from the SF100 (ISP connect) to EHL board
+
+4. If the driver is ready and no yellow exclamation mark on DediProg in device manager. Please use one of our BIOS cable (1701140271) to connect from the SF100 (ISP connect) to EHL board
+
 ![](https://github.com/up-board/up-community/blob/35ba5e2d4e922da06db594e5cf4547fb46b268a0/images/up6000/2_sf100_cable.png)
-5.	Double click the “DediProg Engineering” icon on your desktop. 
+
+5. Double click the “DediProg Engineering” icon on your desktop
+
 ![](https://github.com/up-board/up-community/blob/35ba5e2d4e922da06db594e5cf4547fb46b268a0/images/up6000/3_dediprog_desktop.png)
-6.	If the connecting EHL board is correct, you will see the message below on the DediProg software, so please choose the memory type to W25Q256JW. If you don't see the Memory Type Ambiguity message, please check connection for BIOS cable in both side.
+
+6. If the connecting EHL board is correct, you will see the message below on the DediProg software, so please choose the memory type to W25Q256JW. If you don't see the Memory Type Ambiguity message, please check connection for BIOS cable in both side.
+
 ![](https://github.com/up-board/up-community/blob/35ba5e2d4e922da06db594e5cf4547fb46b268a0/images/up6000/4_bioschip_id.png)
 - The message below will display after setting the memory type.
+
 ![](https://github.com/up-board/up-community/blob/35ba5e2d4e922da06db594e5cf4547fb46b268a0/images/up6000/5_bios_id_set.png)
-7.	To load BIOS bin file, click on the "File" icon in the top of the window, and click on “find” then select and upload the bin file.
+
+7. To load BIOS bin file, click on the "File" icon in the top of the window, and click on “find” then select and upload the bin file.
+
 ![](https://github.com/up-board/up-community/blob/35ba5e2d4e922da06db594e5cf4547fb46b268a0/images/up6000/6_load_bin_bios.png)
+
 - The message below will display after loading the BIOS bin file.
+
 ![](https://github.com/up-board/up-community/blob/35ba5e2d4e922da06db594e5cf4547fb46b268a0/images/up6000/7_after_binload.png)
-8.	To flash BIOS, just click on the "Batch" icon in the top of the window and wait for its processing to be finished as shown in the message below.
+
+8. To flash BIOS, just click on the "Batch" icon in the top of the window and wait for its processing to be finished as shown in the message below.
+
 ![](https://github.com/up-board/up-community/blob/35ba5e2d4e922da06db594e5cf4547fb46b268a0/images/up6000/8_flash_bios.png)
 
 
