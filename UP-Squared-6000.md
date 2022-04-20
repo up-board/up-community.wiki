@@ -1,6 +1,6 @@
 # Introduction
 
-This Getting Started Guide is specifically written for [UP Squared 6000 based products](https://up-board.org/up-squared-6000/#KitDetails)
+This Getting Started Guide is for [UP Squared 6000 based products](https://up-board.org/up-squared-6000/#KitDetails)
 
 Compatibility List:
 * UP Squared 6000 Edge Computing Kit --> The software is pre-installed in this product
@@ -46,14 +46,15 @@ You may also follow these procedures when you need to reinstall the operating sy
 After installing Ubuntu 20.04 Desktop for IoT Platforms, please follow these instructions to install an updated version of MRAA libraries:
 
 `sudo add-apt-repository ppa:aaeon-cm/mraa
+
  sudo apt-get update
- sudo apt-get install mraa-tools mraa-examples libmraa2 libmraa2-dev libupm-dev libupm1 upm-examples
- sudo apt-get install python3-mraa libmraa-java`
+
+ sudo apt-get install mraa-tools mraa-examples libmraa2 libmraa2-dev libupm-dev libupm1 upm-examples python3-mraa libmraa-java`
 
 ### Install Intel Edge Software Hub package
 
 Software packages from the Intel Edge Software Hub are compatible and validated with our platform.
-Here direct links to install the following software packages:
+Here are direct links to install the following software packages:
 
 * [Edge Insights for Vision](https://www.intel.com/content/www/us/en/developer/topic-technology/edge-5g/edge-solutions/vision-recipes.html)
 
