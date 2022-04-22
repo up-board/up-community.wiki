@@ -16,7 +16,7 @@ To complete the setup, you will also need the following:
 * Monitor
 * HDMI cable (or another video cable with a HDMI adapter)
 * USB keyboard and mouse (use a USB hub should you need to connect more than 2 USB devices)
-* PSU:[12V6A PSU (power cord sold separately)](https://up-shop.org/up-squared-pro-i11-psu-72w.html) or [12V8A PSU (power cord sold separately)](https://up-shop.org/up-squared-pro-psu.html)
+* PSU: [12V6A PSU (power cord sold separately)](https://up-shop.org/up-squared-pro-i11-psu-72w.html) or [12V8A PSU (power cord sold separately)](https://up-shop.org/up-squared-pro-psu.html)
 
 # Setup Guides
 
