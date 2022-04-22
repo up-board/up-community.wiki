@@ -31,7 +31,7 @@ You may also follow these procedures when you need to reinstall the operating sy
 ## Ubuntu 20.04 LTS
 
 * Download Ubuntu Desktop 20.04 ISO from [Ubuntu for Intel IoT platforms](https://ubuntu.com/download/iot/intel-iotg) page.
-* * Direct link to ISO: [Ubuntu 20.04 Desktop for Intel IoT Platforms image](https://cdimage.ubuntu.com/releases/focal/release/inteliotg/ubuntu-20.04-desktop-amd64+intel-iot.iso)
+ Direct link to ISO: [Ubuntu 20.04 Desktop for Intel IoT Platforms image](https://cdimage.ubuntu.com/releases/focal/release/inteliotg/ubuntu-20.04-desktop-amd64+intel-iot.iso)
 
 * Burn the downloaded image on a USB flash drive. We suggest using Etcher, which you can download from: [https://etcher.io](https://etcher.io) 
 
@@ -44,10 +44,8 @@ You may also follow these procedures when you need to reinstall the operating sy
 After installing Ubuntu 20.04 Desktop for Intel IoT Platforms, please follow these instructions to install an updated version of MRAA libraries:
 
 _sudo add-apt-repository ppa:aaeon-cm/mraa_
-
-_ sudo apt-get update_
-
-_ sudo apt-get install mraa-tools mraa-examples libmraa2 libmraa2-dev libupm-dev libupm1 upm-examples python3-mraa libmraa-java_
+_sudo apt-get update_
+_sudo apt-get install mraa-tools mraa-examples libmraa2 libmraa2-dev libupm-dev libupm1 upm-examples python3-mraa libmraa-java_
 
 
 ### Install Intel Edge Software Hub package
