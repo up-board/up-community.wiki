@@ -17,8 +17,8 @@ To complete the setup, you will also need the following:
 * HDMI cable (or another video cable with a HDMI adapter)
 * USB keyboard and mouse (use a USB hub should you need to connect more than 2 USB devices)
 * PSU:
-** [12V6A PSU (power cord sold separately)](https://up-shop.org/up-squared-pro-i11-psu-72w.html)
-** or [12V8A PSU (power cord sold separately)](https://up-shop.org/up-squared-pro-psu.html)
+> * [12V6A PSU (power cord sold separately)](https://up-shop.org/up-squared-pro-i11-psu-72w.html)
+> * or [12V8A PSU (power cord sold separately)](https://up-shop.org/up-squared-pro-psu.html)
 
 # Setup Guides
 
@@ -26,9 +26,9 @@ The following procedures are for the UP Squared 6000 Edge and Board, which do no
 
 You may also follow these procedures when you need to reinstall the operating system.
 
-* Ubuntu
-* Yocto Project
-* Windows
+* [Ubuntu](https://github.com/up-board/up-community/wiki/UP-Squared-6000#ubuntu-2004-lts)
+* [Yocto Project](https://github.com/up-board/up-community/wiki/UP-Squared-6000-Yocto-GSG)
+* [Windows](https://github.com/up-board/up-community/wiki/UP-Squared-6000-Windows-GSG)
 
 ## Ubuntu 20.04 LTS
 
@@ -43,13 +43,15 @@ You may also follow these procedures when you need to reinstall the operating sy
 
 ### Install MRAA Libraries (Optional)
 
-After installing Ubuntu 20.04 Desktop for IoT Platforms, please follow these instructions to install an updated version of MRAA libraries:
+After installing Ubuntu 20.04 Desktop for Intel IoT Platforms, please follow these instructions to install an updated version of MRAA libraries:
 
-`sudo add-apt-repository ppa:aaeon-cm/mraa
+`
+sudo add-apt-repository ppa:aaeon-cm/mraa
 
  sudo apt-get update
 
- sudo apt-get install mraa-tools mraa-examples libmraa2 libmraa2-dev libupm-dev libupm1 upm-examples python3-mraa libmraa-java`
+ sudo apt-get install mraa-tools mraa-examples libmraa2 libmraa2-dev libupm-dev libupm1 upm-examples python3-mraa libmraa-java
+`
 
 ### Install Intel Edge Software Hub package
 
