@@ -45,11 +45,11 @@ You may also follow these procedures when you need to reinstall the operating sy
 
 After installing Ubuntu 20.04 Desktop for Intel IoT Platforms, please follow these instructions to install an updated version of MRAA libraries:
 
-sudo add-apt-repository ppa:aaeon-cm/mraa
+_sudo add-apt-repository ppa:aaeon-cm/mraa_
 
- sudo apt-get update
+_ sudo apt-get update_
 
- sudo apt-get install mraa-tools mraa-examples libmraa2 libmraa2-dev libupm-dev libupm1 upm-examples python3-mraa libmraa-java
+_ sudo apt-get install mraa-tools mraa-examples libmraa2 libmraa2-dev libupm-dev libupm1 upm-examples python3-mraa libmraa-java_
 
 
 ### Install Intel Edge Software Hub package
