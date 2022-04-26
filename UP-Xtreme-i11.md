@@ -46,7 +46,7 @@ After installing Ubuntu 20.04 Desktop for IoT Platforms, please follow these ins
 
 `sudo add-apt-repository ppa:aaeon-cm/mraa
  sudo apt-get update
- sudo apt-get install mraa-tools mraa-examples libmraa2 libmraa2-dev libupm-dev libupm1 upm-examples
+ sudo apt-get install mraa-tools mraa-examples libmraa2 libmraa-dev libupm-dev libupm2 upm-examples
  sudo apt-get install python3-mraa libmraa-java`
 
 ### Install Intel Edge Software Hub package
