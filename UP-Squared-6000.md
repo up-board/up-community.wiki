@@ -47,7 +47,7 @@ _sudo add-apt-repository ppa:aaeon-cm/mraa_
 
 _sudo apt-get update_
 
-_sudo apt-get install mraa-tools mraa-examples libmraa2 libmraa2-dev libupm-dev libupm1 upm-examples python3-mraa libmraa-java_
+_sudo apt-get install mraa-tools mraa-examples libmraa2 libmraa-dev libupm-dev libupm2 upm-examples python3-mraa libmraa-java_
 
 
 ### Install Intel Edge Software Hub package
