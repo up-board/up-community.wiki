@@ -1,6 +1,6 @@
 # Datasheet
 * [Quick reference](https://up-board.org/wp-content/uploads/2021/04/UP-Squared-6000-Datasheet-v4.pdf)
-* [Connector Specification]()
+* [Connector Specification](https://downloads.up-community.org/download/up-squared-6000-user-manual/)
 * [2D/3D Drawings](https://downloads.up-community.org/download/up-squared-6000-board-drawing/)
 * [Block diagram](https://up-board.org/wp-content/uploads/2021/04/UP-Squared-6000-Datasheet-v4.pdf)
 * [Power Tree]()
