@@ -90,7 +90,8 @@ Refer to http://www.up-community.org for more information.
 * 12V wide range with lockable connector, validated PSU: [https://up-shop.org/up-squared-pro-psu-72w.html]
 
 ## Related links
-* [UP2 6000 Pinout]()
+* [UP2 6000 Pinout Linux](https://github.com/up-board/up-community/blob/5e060db828f69a319bc8c90b34ee4d38f654fa0f/images/up6000/up%206000%20pinout%20linux.PNG)
+* [UP2 6000 Pinout Carrier board](https://github.com/up-board/up-community/blob/9dbfb7dce0d5ceacc36e405773934104643b4b2d/images/up6000/up%206000%20pinout%20carrier%20board.PNG)
 * [UP2 6000 Main page](https://up-board.org/up-squared-6000/)
 * [UP2 6000 Shop page](https://up-shop.org/ups6000series.html)
 
