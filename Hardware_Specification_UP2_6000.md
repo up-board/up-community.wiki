@@ -87,7 +87,7 @@ Refer to http://www.up-community.org for more information.
 * 101.6 mm × 101.6 mm
 
 # Power Supply Specifications
-* 12V wide range with lockable connector, validated PSU: [https://up-shop.org/up-squared-pro-psu-72w.html]
+* 12V wide range with lockable connector, validated PSU: (https://up-shop.org/up-squared-pro-psu-72w.html)
 
 ## Related links
 * [UP2 6000 Pinout Linux](https://github.com/up-board/up-community/blob/5e060db828f69a319bc8c90b34ee4d38f654fa0f/images/up6000/up%206000%20pinout%20linux.PNG)
