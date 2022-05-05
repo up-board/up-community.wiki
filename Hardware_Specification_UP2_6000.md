@@ -54,7 +54,7 @@ The UP Squared 6000 has connectors for GPIO/peripherals:
 Each of the HAT pins has a dual function, a standard GPIO in/out mode, and a function mode.
 
 On the board start, all the pin are set in function mode by default but that can be changed within the bios menu
-see [40-pin multi-function I/O header]()
+see 40-pin multi-function I/O header pinouts in Related Links below.
 
 * I2C
   * 3 channels (1 of 3 is in the carrier board):
