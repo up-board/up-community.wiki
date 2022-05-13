@@ -58,7 +58,7 @@ In order to configure your project correctly, the platform.ini file included in 
  lib_ldf_mode = deep+
  board_build.f_cpu = 48000000L
  build_flags =
-     -D HSE_VALUE=12000000
+     -D HSE_VALUE=8000000
      -D HAL_PCD_MODULE_ENABLED
      -D PIO_FRAMEWORK_ARDUINO_ENABLE_CDC
      -D USBCON
