@@ -59,7 +59,7 @@ After the reboot, you can verify that the kernel is indeed installed by typing
 
 Download the next debian packages from our Launchpad site listing the archives inside **linux-hwe-edge - 5.4.0-1.2~upboard2**: 
 
-https://launchpad.net/~aaeon-cm/+archive/ubuntu/5.4-upboard/+packages
+https://launchpad.net/~up-division/+archive/ubuntu/5.4-upboard/+packages
 ```
  linux-hwe-5.4-headers-5.4.0-1_5.4.0-1.0~upboard2_all.deb
  linux-headers-5.4.0-1-generic_5.4.0-1.0~upboard2_amd64.deb
@@ -91,7 +91,7 @@ This is a legacy kernel to enable support for UP, UP Squared, UP Core, and UP Co
 
 After the reboot you need to add our repository:
 
-` sudo add-apt-repository ppa:aaeon-cm/up`
+` sudo add-apt-repository ppa:up-division/up`
 
 Update the repository list
 
@@ -126,7 +126,7 @@ The following steps are to install the Legacy 4.15 kernel valid for UP, UP Squar
 
 Download the next Debian packages from our Launchpad site listing the archives inside **linux-hwe - 4.15.0-37.40~upboard04**: 
 
-https://launchpad.net/~aaeon-cm/+archive/ubuntu/up/+packages
+https://launchpad.net/~up-division/+archive/ubuntu/up/+packages
 ```
  linux-headers-4.15.0-37_4.15.0-37.40_upboard07_all.deb
  linux-headers-4.15.0-37-generic_4.15.0-37.40_upboard07_amd64.deb
@@ -185,7 +185,7 @@ Check your Bluetooth devices in your area:
 
 Download the next Debian package from our Launchpad site listing the archives inside **firmware-ampak - 1.2.1-0**: 
 
-https://launchpad.net/~aaeon-cm/+archive/ubuntu/upboard/+packages
+https://launchpad.net/~up-division/+archive/ubuntu/upboard/+packages
 
 ` firmware-ampak_1.2.1-0_all.deb`
 
