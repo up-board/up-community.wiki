@@ -26,7 +26,7 @@ This is the latest Kernel available for the UP Series. It has been validated on 
 
 After the reboot you need to add our repository:
 
-` sudo add-apt-repository ppa:aaeon-cm/5.4-upboard`
+` sudo add-apt-repository ppa:up-division/5.4-upboard`
 
 Update the repository list
 
