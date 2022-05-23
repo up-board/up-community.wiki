@@ -38,7 +38,7 @@ Now reboot the system and then open the terminal again, go to the hailo folder a
 
 and then run the command:
 
-`$ ./run_tappas_docker.sh --tappas-image hailo-docker-tappas-v3.17.tar --container-name hailo_tappas_container`
+`$ ./run_tappas_docker.sh --tappas-image hailo-docker-tappas-v3.17.0.tar --container-name hailo_tappas_container`
 
 You will be prompted into the container terminal at the end of the setup process, you can exit anytime and for resuming an existing container (also after reboot) you can use the following commmand:
 
