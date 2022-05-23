@@ -26,7 +26,7 @@ This is the latest Kernel available for the UP Series. It has been validated on 
 
 After the reboot you need to add our repository:
 
-` sudo add-apt-repository ppa:aaeon-cm/5.4-upboard`
+` sudo add-apt-repository ppa:up-division/5.4-upboard`
 
 Update the repository list
 
@@ -59,7 +59,7 @@ After the reboot, you can verify that the kernel is indeed installed by typing
 
 Download the next debian packages from our Launchpad site listing the archives inside **linux-hwe-edge - 5.4.0-1.2~upboard2**: 
 
-https://launchpad.net/~aaeon-cm/+archive/ubuntu/5.4-upboard/+packages
+https://launchpad.net/~up-division/+archive/ubuntu/5.4-upboard/+packages
 ```
  linux-hwe-5.4-headers-5.4.0-1_5.4.0-1.0~upboard2_all.deb
  linux-headers-5.4.0-1-generic_5.4.0-1.0~upboard2_amd64.deb
@@ -88,7 +88,7 @@ Finally, reboot your machine and check your new kernel installed:
 
 # Ubuntu kernel 5.4.0 Source Code on Ubuntu 20.04
 
-Linux Kernel Source: [linux-hwe-5.4](https://launchpad.net/~aaeon-cm/+archive/ubuntu/5.4-upboard/+sourcefiles/linux-hwe-5.4/5.4.0-1.0~upboard2/linux-hwe-5.4_5.4.0-1.0~upboard2.tar.gz)
+Linux Kernel Source: [linux-hwe-5.4](https://launchpad.net/~up-division/+archive/ubuntu/5.4-upboard/+sourcefiles/linux-hwe-5.4/5.4.0-1.0~upboard2/linux-hwe-5.4_5.4.0-1.0~upboard2.tar.gz)
 
 # Configure WiFi/BT for UP Core and UP Core Plus
 
@@ -122,7 +122,7 @@ Check your Bluetooth devices in your area:
 
 Download the next Debian package from our Launchpad site listing the archives inside **firmware-ampak - 1.2.1-0**: 
 
-https://launchpad.net/~aaeon-cm/+archive/ubuntu/5.4-upboard/+packages
+https://launchpad.net/~up-division/+archive/ubuntu/5.4-upboard/+packages
 
 ` firmware-ampak_1.2.1-0_all.deb`
 
