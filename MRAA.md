@@ -26,7 +26,7 @@ For javascript/nodejs support, it is recommended to install mraa using npm inste
 After Installing Ubuntu 20.04 Desktop for IoT Platforms, please follow these instructions to install an updated version of MRAA libraries with support for UP Xtreme i11 and UP Squared 6000:
 
 ```
- sudo add-apt-repository ppa:aaeon-cm/mraa
+ sudo add-apt-repository ppa:up-division/mraa
  sudo apt-get update
  sudo apt-get install mraa-tools mraa-examples libmraa2 libmraa-dev libupm-dev libupm2 upm-examples
  sudo apt-get install python3-mraa libmraa-java
