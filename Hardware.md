@@ -1,8 +1,7 @@
-# Intro
+# Intro UP Products
 ## [I/O Matrix Overview](https://github.com/up-board/up-community/wiki/IO_Matrix_Overview)
 
-# UP Products
-
+# Intel Core-i 11th Gen (TGL-UP3)
 ## UP Xtreme i11
 * [Hardware Specification](Hardware_Specification_UPX_i11)
 * [Pinout Linux](https://github.com/up-board/up-community/wiki/Pinout_UPXi11)
@@ -11,23 +10,22 @@
 * [Known Issues](https://github.com/up-board/up-community/wiki/UPXtreme-i11-Known-Issues)
 * Longevity:2035
 
+# Intel Celeron/Pentium/Atom 6th Gen (EHL)
+## UP Squared 6000
+* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP2_6000)
+* [Pinout Linux](https://github.com/up-board/up-community/wiki/Pinout_UP6000)
+* [Pinout Carrier board](https://github.com/up-board/up-community/wiki/Pinout_UP6000_Carrier_Board)
+* Longevity:2035
+
+# Intel Celeron/Pentium/Atom 4th Gen (APL)
+## UP 4000
+* [Hardware Specification](Hardware_Specification_UP4000)
+* [Pinout_UPSPro](https://github.com/up-board/up-community/wiki/Pinout_UP4000)
+* Longevity:2031
+
 ## UP Squared Pro
 * [Hardware Specification](Hardware_Specification_UPS_Pro)
 * [Pinout_UPSPro](https://github.com/up-board/up-community/wiki/Pinout_UPSPro)
-* Longevity:2031
-
-## UP Xtreme
-* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP_Xtreme)
-* [Pinout Linux](https://github.com/up-board/up-community/wiki/Pinout_Xtreme)
-* [Pinout Windows](https://github.com/up-board/up-community/wiki/UP-Xtreme-WHL-Windows-Pinout)
-* [Pinout MCU](https://github.com/up-board/up-community/wiki/Pinout_Xtreme_MCU)
-* [UP Xtreme Carrier Boards](https://github.com/up-board/up-community/wiki/Carrier_boards)
-* Longevity:2034
-
-## UP Core Plus
-* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP_Core_Plus)
-* [Pinout](https://github.com/up-board/up-community/wiki/Pinout_UP_Core_Plus)
-* [UP Core Plus Carrier Boards](https://github.com/up-board/up-community/wiki/Carrier_boards)
 * Longevity:2031
 
 ## UP Squared
@@ -36,11 +34,27 @@
 * [Pinout Windows](https://github.com/up-board/up-community/wiki/UP-Squared-Windows-Pinout)
 * Longevity:2031
 
-## UP Squared 6000
-* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP2_6000)
-* [Pinout Linux](https://github.com/up-board/up-community/wiki/Pinout_UP6000)
-* [Pinout Carrier board](https://github.com/up-board/up-community/wiki/Pinout_UP6000_Carrier_Board)
-* Longevity:2035
+## UP Core Plus
+* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP_Core_Plus)
+* [Pinout](https://github.com/up-board/up-community/wiki/Pinout_UP_Core_Plus)
+* [UP Core Plus Carrier Boards](https://github.com/up-board/up-community/wiki/Carrier_boards)
+* Longevity:2031
+
+# Intel Core-i 8th Gen (WHL-U)
+## UP Xtreme
+* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP_Xtreme)
+* [Pinout Linux](https://github.com/up-board/up-community/wiki/Pinout_Xtreme)
+* [Pinout Windows](https://github.com/up-board/up-community/wiki/UP-Xtreme-WHL-Windows-Pinout)
+* [Pinout MCU](https://github.com/up-board/up-community/wiki/Pinout_Xtreme_MCU)
+* [UP Xtreme Carrier Boards](https://github.com/up-board/up-community/wiki/Carrier_boards)
+* Longevity:2034
+
+# Intel Atom 3rd Gen (CHT)
+## UP Board
+* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP)
+* [Pinout Linux](https://github.com/up-board/up-community/wiki/Pinout)
+* [Pinout Windows](https://github.com/up-board/up-community/wiki/UP-board-Windows-Pinout)
+* Longevity:2024
 
 ## UP Core
 * [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP_Core)
@@ -48,13 +62,6 @@
 * [UP Core Carrier Boards](https://github.com/up-board/up-community/wiki/Carrier_boards_UP_Core)
 * [How to remove heatsink?](https://github.com/up-board/up-community/wiki/Remove_Heatsink_UP_Core)
 * Longevity:2024
-
-## UP Board
-* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP)
-* [Pinout Linux](https://github.com/up-board/up-community/wiki/Pinout)
-* [Pinout Windows](https://github.com/up-board/up-community/wiki/UP-board-Windows-Pinout)
-* Longevity:2024
-
 
 ## Peripherals and Expansion Modules
 
