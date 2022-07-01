@@ -1,5 +1,5 @@
 
-# Install Ubuntu for UP, UP 4000, UP Squared, UP Core, UP Core Plus, UP Xtreme, and UP Squared Pro
+# Install Ubuntu on UP, UP 4000, UP Squared, UP Core, UP Core Plus, UP Xtreme, and UP Squared Pro
 ## Prerequisites
 * a UP, UP 4000, UP Squared, UP Core, UP Core Plus, UP Xtreme board or UP Squared Pro board
 * a USB stick with at least 8Gb of space
