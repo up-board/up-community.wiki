@@ -13,9 +13,11 @@ https://releases.ubuntu.com/20.04/ubuntu-20.04.4-desktop-amd64.iso
 
 https://releases.ubuntu.com/20.04/ubuntu-20.04.4-live-server-amd64.iso
 
-* Burn the downloaded image on a USB stick. We suggest using etcher for doing that. You can download it from
+* Burn the downloaded image on a USB stick. We suggest using etcher or rufus for doing that. You can download the suggested software from
 
  https://etcher.io
+
+ https://rufus.ie
 
 * Insert the USB installer disk in an empty USB port and proceed with a normal Ubuntu installation.
   * While installing, do not select the option "automatic updates"
