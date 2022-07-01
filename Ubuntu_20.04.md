@@ -1,7 +1,7 @@
 
-# Install Ubuntu for UP, UP Squared, UP Core, UP Core Plus, UP Xtreme, and UP Squared Pro
+# Install Ubuntu for UP, UP 4000, UP Squared, UP Core, UP Core Plus, UP Xtreme, and UP Squared Pro
 ## Prerequisites
-* a UP, UP Squared, UP Core, UP Core Plus, UP Xtreme board or UP Squared Pro board
+* a UP, UP 4000, UP Squared, UP Core, UP Core Plus, UP Xtreme board or UP Squared Pro board
 * a USB stick with at least 8Gb of space
 * Keyboard, mouse, a screen and an internet connection
 
@@ -158,7 +158,7 @@ To enable support on Ubuntu for WiFi when using our [UP WiFi Kit 5M02.B module](
 
 # Additional Audio configuration
 
-## Fixing HDMI Audio not working on UP Board and UP Core on Ubuntu 18.04
+## Fixing HDMI Audio not working on UP Board and UP Core on Ubuntu 20.04
 
 On Recent Ubuntu images the HDMI Audio configuration is broken. Once the installation of Ubuntu is complete from the terminal you can run this command to fix it:
 ```
