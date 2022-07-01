@@ -20,7 +20,7 @@ https://releases.ubuntu.com/20.04/ubuntu-20.04.4-live-server-amd64.iso
  https://rufus.ie
 
 * Insert the USB installer disk in an empty USB port and proceed with a normal Ubuntu installation.
-  * While installing, do not select the option "automatic updates"
+
 
 # Install Ubuntu kernel 5.4.0 from PPA on Ubuntu 20.04
 
