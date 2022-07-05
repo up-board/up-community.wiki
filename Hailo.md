@@ -23,7 +23,7 @@ Boot into the newly setup Operating System, download the prerequisites_setup.sh 
 
 Before starting make sure you have installed DKMS and your board kernel headers, if not please proceed with the following command (headers version may be different depending on your platform):
 
-`$ sudo apt install dkms linux-headers-5.4.0-1-generic`
+`$ sudo apt install dkms linux-headers-$(uname -r)`
 
 Reboot the system before proceeding.
 After reboot, from the terminal, go to the folder where you have downloaded the setup file (e.g. /home/user/Downloads/), you can now execute the following commands:
