@@ -19,7 +19,7 @@ You can take advantage of this microprocessor on our boards and system using the
 
 After assembling the Hailo-8 M.2 module on our compatible boards/systems, you would need to setup your system with Ubuntu operating system as described in our [tutorial](https://github.com/up-board/up-community/wiki/Ubuntu_20.04).
 
-Boot into the newly setup Operating System, download the prerequisites_setup.sh and TAPPAS_v3.17.0_withPCIeDriver.zip from our [download section](https://downloads.up-community.org/download/hailo-8-setup/) into your board.
+Boot into the newly setup Operating System, download the prerequisites_setup.sh and TAPPAS_vX.XX.X_withPCIeDriver.zip from our [download section](https://downloads.up-community.org/download/hailo-8-setup/) into your board.
 
 Before starting make sure you have installed DKMS and your board kernel headers, if not please proceed with the following command (headers version may be different depending on your platform):
 
@@ -38,7 +38,7 @@ Now reboot the system and then open the terminal again, go to the hailo folder a
 
 and then run the command:
 
-`$ ./run_tappas_docker.sh --tappas-image hailo-docker-tappas-v3.17.0.tar --container-name hailo_tappas_container`
+`$ ./run_tappas_docker.sh --tappas-image hailo-docker-tappas.tar --container-name hailo_tappas_container`
 
 You will be prompted into the container terminal at the end of the setup process, you can exit anytime and for resuming an existing container (also after reboot) you can use the following commmand:
 
