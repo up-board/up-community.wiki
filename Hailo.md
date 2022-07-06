@@ -38,7 +38,7 @@ Now reboot the system and then open the terminal again, go to the hailo folder a
 
 and then run the command:
 
-`$ ./run_tappas_docker.sh --tappas-image hailo-docker-tappas.tar --container-name hailo_tappas_container`
+`$ ./run_tappas_docker.sh --tappas-image hailo-docker-tappas-v3.19.0.tar --container-name hailo_tappas_container`
 
 You will be prompted into the container terminal at the end of the setup process, you can exit anytime and for resuming an existing container (also after reboot) you can use the following commmand:
 
@@ -46,14 +46,14 @@ You will be prompted into the container terminal at the end of the setup process
 
 To run one of the many sample applications included, you can run the following commands in this case for the Detection app:
 
-`$ cd $TAPPAS_WORKSPACE/apps/gstreamer/x86/detection/`
+`$ cd apps/gstreamer/general/detection/`
 
 `$ ./detection.sh`
 
 
 ## Sample Application Documentation
 
-The TAPPAS Documentation is available on Github: [v3.17.0 Documentation](https://github.com/hailo-ai/tappas/tree/v3.17.0)
+The TAPPAS Documentation is available on Github: [v3.19.0 Documentation](https://github.com/hailo-ai/tappas/tree/v3.19.0)
 
 
 ## Model Zoo
