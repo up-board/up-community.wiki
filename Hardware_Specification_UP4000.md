@@ -25,7 +25,7 @@
 
 
 # Storage
-* 32 GB / 64 GB / 128GB HS400 eMMC 
+* 16GB / 32GB / 64GB / 128GB HS400 eMMC 
 
 # Network 
 * 1 x GbE GbE (Realtek RTL8111G-CG)
