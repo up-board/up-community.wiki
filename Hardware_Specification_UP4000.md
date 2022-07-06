@@ -82,8 +82,8 @@ On the board start, all the pin are set in function mode by default but that can
 * 85.60 mm × 56.50 mm (with passive heatsink installed) 
 
 # Power Supply Specifications(WIP)
-* Without SATA hard drive/Celeron boards<br/>[12VDC @4A 5.5/2.1 mm jack]()
-* With SATA hard drive/Pentium boards and for full USB current capability <br/> [12VDC @6A 5.5/2.1 mm jack]()
+* Celeron boards<br/>[12VDC @4A 5.5/2.1 mm jack]()
+* Pentium boards and for full USB current capability <br/> [12VDC @6A 5.5/2.1 mm jack]()
 
 ## Related links
 * [UP 4000 Pinout]()
