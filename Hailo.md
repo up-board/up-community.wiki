@@ -61,9 +61,9 @@ The TAPPAS Documentation is available on Github: [v3.19.0 Documentation](https:/
 If you need additional models to evaluate and develop your application, you can download the precompiled directly from Github: [Model Zoo from this link](https://github.com/hailo-ai/hailo_model_zoo/blob/master/docs/PUBLIC_MODELS.md) .
 You can also use a simple script, available from [here](https://aaeon365-my.sharepoint.com/:u:/g/personal/software_aaeon_eu/EYnXOlSqFs5GhOehusaOhOEBsToLskSNImrpdDsmtZMxpA?e=eOo1q1), to download directly all the models and then run the following commands from the terminal:
 
- chmod +x download_Hailo_Model_Zoo_HEF.sh
+`$ chmod +x download_Hailo_Model_Zoo_HEF.sh`
 
- ./download_Hailo_Model_Zoo_HEF.sh
+`$ ./download_Hailo_Model_Zoo_HEF.sh`
 
 
 ## SDK and additional Documentation
