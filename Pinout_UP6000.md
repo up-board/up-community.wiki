@@ -1,6 +1,6 @@
 # Pinout
 
-> ![](https://github.com/up-board/up-community/blob/5e060db828f69a319bc8c90b34ee4d38f654fa0f/images/up6000/up%206000%20pinout%20linux.PNG)
+> ![](https://github.com/up-board/up-community/blob/b887725f2842b376cd4e5d346dc16bd21295d8d5/images/up6000/up%206000%20pinout%20linux.PNG)
 
 ***
 
