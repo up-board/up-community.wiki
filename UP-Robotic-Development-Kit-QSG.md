@@ -1,6 +1,6 @@
 # Introduction
 
-This Getting Started Guide is for [UP Robotic Development Kits](https://up-board.org/)
+This Getting Started Guide is for [UP Robotic Development Kits](https://up-board.org/up-xtreme-i11-up-squared-6000-robotic-development-kits/)
 
 Compatibility List:
 * UP Squared 6000 Robotic Development Kit --> The software is pre-installed in this product
