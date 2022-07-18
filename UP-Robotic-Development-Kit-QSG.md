@@ -24,7 +24,7 @@ The kit comes with two Power Supply included.
 
 * 12V8A PSU for UP Xtreme i11
 * 12V6A PSU for UP Squared 6000
-* 12V3A PSU for Motor Control board
+* 12V5A PSU for Motor Control board
 
 Alternatively you can refer to the [UP Robotic Development Kit Power Management Guide](https://github.com/up-board/up-community/wiki/UP-Robotic-Development-Kit-Power-Management-Guide) to power your UP Robotic Evaluation kit via battery.
 
