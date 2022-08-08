@@ -2,7 +2,7 @@
 * [Quick reference](https://downloads.up-community.org/download/up-4000-datasheet/)
 * 2D/3D Drawings with/without heatsink (WIP)
 * [Manual](https://downloads.up-community.org/download/up-4000-user-manual/)
-* Connector Specification (WIP)
+* [Connector Specification](https://downloads.up-community.org/download/up-4000-user-manual/)
 
 # SoC
 * [Intel® Celeron N3350](https://ark.intel.com/content/www/us/en/ark/products/95598/intel-celeron-processor-n3350-2m-cache-up-to-2-40-ghz.html)
