@@ -1,6 +1,6 @@
 # Datasheet 
 * [Quick reference](https://downloads.up-community.org/download/up-4000-datasheet/)
-* 2D/3D Drawings with/without heatsink (WIP)
+* [2D/3D Drawings with/without heatsink](https://downloads.up-community.org/download/up-4000-2d3d-drawings/)
 * [Manual](https://downloads.up-community.org/download/up-4000-user-manual/)
 * [Connector Specification](https://downloads.up-community.org/download/up-4000-user-manual/)
 
