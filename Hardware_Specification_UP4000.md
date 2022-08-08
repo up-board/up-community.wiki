@@ -1,7 +1,7 @@
 # Datasheet 
 * [Quick reference](https://downloads.up-community.org/download/up-4000-datasheet/)
 * 2D/3D Drawings with/without heatsink (WIP)
-* [Manual] (https://downloads.up-community.org/download/up-4000-user-manual/)
+* [Manual](https://downloads.up-community.org/download/up-4000-user-manual/)
 * Connector Specification (WIP)
 
 # SoC
