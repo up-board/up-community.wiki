@@ -1,5 +1,5 @@
 # Datasheet 
-* [Quick reference](https://up-board.org/images/UP-4000/UP-4000-Preliminary.pdf)
+* [Quick reference](https://downloads.up-community.org/download/up-4000-datasheet/)
 * 2D/3D Drawings with/without heatsink (WIP)
 * Manual (WIP)
 * Connector Specification (WIP)
