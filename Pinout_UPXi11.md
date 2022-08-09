@@ -177,15 +177,15 @@ Only the Soundwire protocol pins (4 Soundwire interfaces) are enabled and config
 
 | Pin Mode | Pin Direction/Option available | HAT Pin Number |
 |--|--|--|
-| SNDW4_DATA | bidirectional | 8
-| SNDW2_CLK | output | 10
-| N/A | disabled | 16
-| SNDW1_DATA | bidirectional | 18
-| SNDW3_DATA | bidirectional | 22
-| SNDW2_DATA | bidirectional | 24
-| SNDW4_CLK | output | 26
-| SNDW3_CLK | output | 28
-| SNDW1_CLK | output | 32
+| SNDW3_DATA | bidirectional | 8
+| SNDW1_CLK | output | 10
+| I2S_MCLK | or disabled if possible | 16
+| SNDW0_DATA | bidirectional | 18
+| SNDW2_DATA | bidirectional | 22
+| SNDW1_DATA | bidirectional | 24
+| SNDW3_CLK | output | 26
+| SNDW2_CLK | output | 28
+| SNDW0_CLK | output | 32
 
 ## AAM Config 2
 
@@ -194,14 +194,14 @@ Soundwire and DMIC pins are enabled: 2 Soundwire and 2 DMIC
 | Pin Mode | Pin Direction/Option available | HAT Pin Number |
 |--|--|--|
 | DMIC_DATA0 | input | 8
-| SNDW2_CLK | output | 10
-| N/A | disabled | 16
-| SNDW1_DATA | bidirectional | 18
+| SNDW1_CLK | output | 10
+| I2S_MCLK | or disabled if possible| 16
+| SNDW0_DATA | bidirectional | 18
 | DMIC_DATA1 | input | 22
-| SNDW2_DATA | bidirectional | 24
+| SNDW1_DATA | bidirectional | 24
 | DMIC_CLK0 | output | 26
 | DMIC_CLK1 | output | 28
-| SNDW1_CLK | output | 32
+| SNDW0_CLK | output | 32
 
 ## AAM Config 3
 
@@ -210,11 +210,11 @@ Soundwire, DMIC and I2S are enabled: 1 Soundwire, 1 DMIC and 1 I2S
 | Pin Mode | Pin Direction/Option available | HAT Pin Number |
 |--|--|--|
 | DMIC_DATA0 | input | 8
-| I2S1_SFRM | input(defaul)/output | 10
-| I2S_MCLK | output| 16
-| I2S1_RXD | input | 18
-| SNDW3_DATA | bidirectional | 22
-| I2S1_TXD | output | 24
+| | | 10
+|  | | 16
+|  | | 18
+| SNDW2_DATA | bidirectional | 22
+| | | 24
 | DMIC_CLK0 | output | 26
-| SNDW3_CLK | output | 28
-| I2S1_SCLK | input(defaul)/output | 32
+| SNDW2_CLK | output | 28
+| | | 32
