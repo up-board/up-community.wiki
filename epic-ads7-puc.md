@@ -1,0 +1,1 @@
+AAEON Intel ADL-S Edge Computing Kit - WIP -
