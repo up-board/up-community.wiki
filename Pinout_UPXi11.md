@@ -203,18 +203,18 @@ Soundwire and DMIC pins are enabled: 2 Soundwire and 2 DMIC
 | DMIC_CLK1 | output | 28
 | SNDW0_CLK | output | 32
 
-## AAM Config 3
+## AAM Config 3 (Not Available)
 
 Soundwire, DMIC and I2S are enabled: 1 Soundwire, 1 DMIC and 1 I2S
 
 | Pin Mode | Pin Direction/Option available | HAT Pin Number |
 |--|--|--|
-| DMIC_DATA0 | input | 8
+|  | | 8
 | | | 10
 |  | | 16
 |  | | 18
-| SNDW2_DATA | bidirectional | 22
+| | | 22
 | | | 24
-| DMIC_CLK0 | output | 26
-| SNDW2_CLK | output | 28
+| | | 26
+| | | 28
 | | | 32
