@@ -20,7 +20,7 @@
 # Intel Celeron/Pentium/Atom 4th Gen (APL)
 ## UP 4000
 * [Hardware Specification](Hardware_Specification_UP4000)
-* [Pinout_UPSPro](https://github.com/up-board/up-community/wiki/Pinout_UP4000)
+* [Pinout_UP4000](https://github.com/up-board/up-community/wiki/Pinout_UP4000)
 * Longevity:2031
 
 ## UP Squared Pro
