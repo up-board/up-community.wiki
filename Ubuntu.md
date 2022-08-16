@@ -2,7 +2,7 @@
 # Setup instructions for Ubuntu
 
 
-## Ubuntu for UP, UP Squared, UP Core, UP Core Plus, UP Xtreme, UP Squared Pro
+## Ubuntu for UP, UP 4000, UP Squared, UP Squared V2, UP Core, UP Core Plus, UP Xtreme, UP Squared Pro
 
 For **UP**, **UP Squared**, **UP Core**, **UP Core Plus**, **UP Xtreme**, and **UP Squared Pro**, please refer to the following pages for setting up your board with Ubuntu:
 
