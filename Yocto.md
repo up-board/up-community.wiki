@@ -8,7 +8,9 @@
 
 ## Supported hardware versions
 * UP Board (Dunfell)
+* UP Board 4000 (Dunfell)
 * UP Squared (Dunfell)
+* UP Squared V2 (Dunfell)
 * UP Core (Dunfell)
 * UP Core Plus (Dunfell)
 * UP Xtreme (Dunfell)
