@@ -11,9 +11,9 @@
 ***
 
 
-# Accessing the peripherals on the UP Squared
+# Accessing the peripherals on the UP 4000
 ## GPIO 
-On UP Squared at the system start, all the pins in the hat connector are configured in function mode.
+On UP 4000 at the system start, all the pins in the hat connector are configured in function mode.
 
 So for example the hat pin 3 associated with I2C_SDA function at the start is configured as an I2C channel
 
@@ -115,8 +115,8 @@ To detect all the peripherals on the first i2c bus do the following
  20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
  30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
  40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
- 50: 50 -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
- 60: -- 61 -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+ 50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+ 60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
  70: -- -- -- -- -- -- -- --
 ```
 ### Change I2C clock speed 
@@ -153,10 +153,13 @@ You should now see the I2C configuration menu.
 SPI device nodes in Linux can be identified as follows:
 ```
  $ ls /sys/bus/pci/devices/0000\:00\:19.*/pxa2xx-spi.*/spi_master/ | grep spi
- /sys/bus/pci/devices/0000:00:19.0/pxa2xx-spi.10/spi_master/:
- spi1
- /sys/bus/pci/devices/0000:00:19.2/pxa2xx-spi.11/spi_master/:
- spi3
+/sys/bus/pci/devices/0000:00:19.0/pxa2xx-spi.4/spi_master/:
+spi1
+/sys/bus/pci/devices/0000:00:19.1/pxa2xx-spi.5/spi_master/:
+spi2
+/sys/bus/pci/devices/0000:00:19.2/pxa2xx-spi.6/spi_master/:
+spi3
+
 ```
 ### Installing ACPI overrides to enable SPI in userspace 
 By default, no SPI device is created for user access by default.
