@@ -1,5 +1,3 @@
-*WIP
-
 # Pinout
 
 > ![](https://github.com/up-board/up-community/blob/main/images/up2/up2pinout_04092021.jpg)![](https://github.com/up-board/up-community/blob/main/images/up2/up2pinout_legends.JPG)
