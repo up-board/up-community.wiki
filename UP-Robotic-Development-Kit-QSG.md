@@ -33,6 +33,7 @@ Alternatively you can refer to the [UP Robotic Development Kit Power Management 
 Once the system is booted, you can login with the following credentials
 
  username: devkit
+
  password: devkit
 
 You can then refer to the tutorial for [Getting Started with your UP Robotic Development Kit with the Wandering Sample Application](https://www.intel.com/content/www/us/en/develop/documentation/ei4amr-2022-2-developer-guide/top/tutorials/tutorials-amr/wandering-with-aaeon-robotkit.html)
