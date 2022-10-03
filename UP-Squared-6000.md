@@ -43,7 +43,7 @@ You may also follow these procedures when you need to reinstall the operating sy
 
 After installing Ubuntu Desktop 20.04 for Intel IoT Platforms, please follow these instructions to install an updated version of MRAA libraries:
 
-_sudo add-apt-repository ppa:aaeon-cm/mraa_
+_sudo add-apt-repository ppa:up-division/mraa_
 
 _sudo apt-get update_
 
