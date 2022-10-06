@@ -139,7 +139,7 @@ To detect all the peripherals on the first i2c bus do the following
 By default, no SPI device is created for user access by default.
 To enable access to SPI from userspace you should add an ACPI override on the kernel
 
-1. Download this zip [file](https://github.com/up-board/up-community/blob/main/driver/spi-enable_upxtreme.zip) and uncompress it: </li>
+1. Download this zip [file](https://github.com/up-board/up-community/blob/5f1c8692fcb2a6d02e694f285472aaffb2837836/driver/spi-enable_upxtreme_i11.zip) and uncompress it: </li>
 2. Enter in the extracted directory and type in a terminal:
 ```
    $ chmod +x acpi-add acpi-upgrades install_hooks
