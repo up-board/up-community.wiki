@@ -68,7 +68,10 @@
 ### AI
 * [[Intel Movidius]]
 * [[Hailo]]
- 
+
+### Robotics
+* [[UP Squared V2 Educational Robotic Development Kit]]
+
 ### Communication
 
 * [Wireless](https://github.com/up-board/up-community/wiki/Wireless)
