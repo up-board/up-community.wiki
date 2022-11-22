@@ -41,14 +41,32 @@ Step 1 : Please download Ubuntu 20.04 IoT from the linkage as below : https://ub
 Step 2 : Update kernel version to the latest mainline.
 ```  
 $ sudo apt update
+``` 
+``` 
 $ mkdir ~/Download/kernel
+``` 
+``` 
 $ cd ~/Download/kernel
+``` 
+``` 
 $ wget https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.16.14/amd64/linux-headers-5.16.14-051614-generic_5.16.14-051614.202203111231_amd64.deb 
+``` 
+``` 
 $ wget https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.16.14/amd64/linux-image-unsigned-5.16.14-051614-generic_5.16.14-051614.202203111231_amd64.deb 
+``` 
+``` 
 $ wget https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.16.14/amd64/linux-modules-5.16.14-051614-generic_5.16.14-051614.202203111231_amd64.deb 
+``` 
+``` 
 $ wget https://kernel.ubuntu.com/~kernel-ppa/mainline/v5.16.14/amd64/linux-headers-5.16.14-051614_5.16.14-051614.202203111231_all.deb
+``` 
+``` 
 $ sudo chmod +x *.deb 
+``` 
+``` 
 $ sudo dpkg -i *.deb 
+``` 
+``` 
 $ sudo reboot
 ```  
 
