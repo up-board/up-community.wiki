@@ -70,7 +70,9 @@
 * [[Hailo]]
 
 ### Robotics
-* [[UP Squared V2 Educational Robotic Development Kit]]
+* [[UP Squared V2 Robotic Starter Kit]]
+* [[UP Robotic Development Kit QSG]]
+
 
 ### Communication
 
