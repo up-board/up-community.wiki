@@ -53,7 +53,7 @@ To run one of the many sample applications included, you can run the following c
 
 ## Sample Application Documentation
 
-The TAPPAS Documentation is available on Github: [v3.19.0 Documentation](https://github.com/hailo-ai/tappas/tree/v3.19.0)
+The TAPPAS Documentation is available on Github: [v3.21.0 Documentation](https://github.com/hailo-ai/tappas/tree/v3.21.0)
 
 
 ## Model Zoo
