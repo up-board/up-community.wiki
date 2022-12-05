@@ -17,6 +17,12 @@
 * [Pinout Carrier board](https://github.com/up-board/up-community/wiki/Pinout_UP6000_Carrier_Board)
 * Longevity:2035
 
+## UP Squared V2
+* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UP2_V2)
+* [Pinout Linux](https://github.com/up-board/up-community/wiki/Pinout_UP2_V2)
+* [Pinout Windows](https://github.com/up-board/up-community/wiki/UP2_V2-Windows-Pinout)
+* Longevity:2035
+
 # Intel Celeron/Pentium/Atom 4th Gen (APL)
 ## UP 4000
 * [Hardware Specification](Hardware_Specification_UP4000)
