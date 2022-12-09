@@ -39,10 +39,8 @@
 * HDMI Audio x 1, DP Audio x 1, Audio 6 pin wafer (Line out + MIC in) x 1
 
 # Expansion Slot 
-* 1x M.2 2242/2280 M Key (supports NMVe SSD)
-* 1x M.2 2230 E Key
-* 1x M.2 3042/3052 B Key
-* 1x micro-SIM slot
+* 1x M.2 2230 E-Key x 1 (PCIe x2, USB2.0 x1)
+* 1x M.2 2280 M-key x 1 (PCIe x2)
 
 # Digital I/O
 The UP Squared V2 has connectors for GPIO/peripherals:
@@ -56,7 +54,6 @@ On the board start, all the pin are set in function mode by default but that can
 see 40-pin multi-function I/O header pinouts in Related Links below.
 
 * I2C
-  * 3 channels (1 of 3 is in the carrier board):
   * mode supported Standard, Fast, Fast Plus, High Speed)
   * Bus frequency can be selected in BIOS settings
   * The default i2c channel is the one connected to the pin 3,5 of the hat
@@ -87,8 +84,7 @@ Refer to http://www.up-community.org for more information.
 * 12V wide range with lockable connector, validated PSU: (https://up-shop.org/up-core-plus-power-supply-12vat5a.html)
 
 ## Related links
-* [UP Squared V2 Pinout Linux](https://github.com/up-board/up-community/blob/5e060db828f69a319bc8c90b34ee4d38f654fa0f/images/up6000/up%206000%20pinout%20linux.PNG)
-* [UP Squared V2 Pinout Carrier board](https://github.com/up-board/up-community/blob/9dbfb7dce0d5ceacc36e405773934104643b4b2d/images/up6000/up%206000%20pinout%20carrier%20board.PNG)
+* [UP Squared V2 Pinout Linux](https://github.com/up-board/up-community/wiki/Pinout_UP2_V2)
 * [UP Squared V2 Main page](https://up-board.org/up-squared-v2/)
 * [UP Squared V2 Shop page](https://up-shop.org/up-squared-v2-series.html)
 
