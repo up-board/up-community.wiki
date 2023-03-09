@@ -11,6 +11,7 @@ You can take advantage of this microprocessor on our boards and system using the
 
 * UP Squared Pro
 * UP Squared 6000
+* UP Squared v2
 * UP Xtreme i11
 * UP Xtreme i12
 
