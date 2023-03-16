@@ -4,7 +4,7 @@
 # Intel Core-i 12th Gen (ADL-P)
 ## UP Xtreme i12
 * [Hardware Specification](Hardware_Specification_UPX_i12)
-* Longevity:2035
+* Longevity:2037
 
 # Intel Core-i 11th Gen (TGL-UP3)
 ## UP Xtreme i11
@@ -18,8 +18,7 @@
 # Intel Processor/Core-i3/Atom 7th Gen (ADL-N)
 ## UP Squared Pro 7000
 * [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UPS_PRO_7000)
-
-* Longevity:
+* Longevity:2038
 
 # Intel Celeron/Pentium/Atom 6th Gen (EHL)
 ## UP Squared 6000
