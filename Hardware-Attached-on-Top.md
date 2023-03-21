@@ -1,4 +1,3 @@
-## Hardware Attached on Top (HAT)
 
 A list of HATs which have been verified on UP can be found here:
 
