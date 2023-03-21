@@ -5,10 +5,9 @@ For previous Hardware Page please visit the following link:
 
 ### Embedded I/O
 * [[I/O Matrix Overview]]
-* [[Linux Pinout]]
-* [[Windows Pinout]]
+* [[40Pin Header]]
+* [[Hardware Attached on Top]] Expansions
 * [Serial console](https://github.com/up-board/up-community/wiki/Serial-Console)
-* [[Hardware Attached on Top]]
 
 ## Peripherals and Expansion Modules
 
