@@ -3,6 +3,10 @@ For previous Hardware Page please visit the following link:
 
 ## UP Series Features
 
+### Specifications
+* [[Spec Matrix Overview Core-i]]
+* [[Spec Matrix Overview Atom]] Celeron Pentium and Processor N
+
 ### Embedded I/O
 * [[I/O Matrix Overview]]
 * [[40Pin Header]]
