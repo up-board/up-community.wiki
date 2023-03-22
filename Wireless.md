@@ -34,3 +34,12 @@ If the unpatched Debian <code>hostapd</code> package was installed before, this 
 hostapd should now work, after (re)starting the service.
 
 
+# Intel® Wireless-AC 9260
+If you use AC9260 on APL platform, you need to adjust the BIOS settings to be recognized.
+Please adjust the following two points to be recognized:
+
+<tt>BIOS -> CRB Setup -> CRB Chipset -> South Closter Configuration -> PCI Express Configuration -> PCI Express Root Port 1 -> PCIe Speed</tt> => Change to Gen2.
+
+<tt>BIOS -> CRB Setup -> CRB Chipset -> South Closter Configuration -> PCI Express Configuration -> PCI Express Root Port 1 -> PCIe Selectable De-em</tt> => Change to Disable.
+
+For UP Squared, please select <tt>PCI Express Root Port 6</tt>
