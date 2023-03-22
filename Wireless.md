@@ -43,4 +43,5 @@ Please adjust the following two points to be recognized:
 <tt>BIOS -> CRB Setup -> CRB Chipset -> South Closter Configuration -> PCI Express Configuration -> PCI Express Root Port 1 -> PCIe Selectable De-em</tt> => Change to Disable.
 
 For UP Squared, please select <tt>PCI Express Root Port 6</tt>
+
 For UP 4000, please select <tt>PCI Express Root Port 1</tt>
