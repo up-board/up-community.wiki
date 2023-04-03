@@ -17,7 +17,7 @@
 
 # Intel Processor/Core-i3/Atom 7th Gen (ADL-N)
 ## UP Squared Pro 7000
-* [Hardware Specification](https://github.com/up-board/up-community/wiki/Hardware_Specification_UPS_PRO_7000)
+* [Hardware Specificatios](https://github.com/up-board/up-community/wiki/UPS_PRO_7000#Hardware_Specifications)
 * Longevity:2038
 
 # Intel Celeron/Pentium/Atom 6th Gen (EHL)
