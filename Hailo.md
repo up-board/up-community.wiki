@@ -9,13 +9,21 @@ You can take advantage of this microprocessor on our boards and system using the
 
 ## Compatible Boards/Systems
 
+Celeron/Pentium/Atom/Processor Platforms
+
 * UP Squared Pro
 * UP Squared 6000
 * UP Squared v2
+* UP Squared Pro 7000
+
+![](https://github.com/up-board/up-community/blob/main/images/hailo_compatibility_atom.jpg)
+
+Core-i Platforms
+
 * UP Xtreme i11
 * UP Xtreme i12
 
-![](https://github.com/up-board/up-community/blob/main/images/hailo%20compatible.PNG)
+![](https://github.com/up-board/up-community/blob/main/images/hailo_compatibility_corei.jpg)
 
 ## Getting Started Guide
 
