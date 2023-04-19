@@ -236,50 +236,14 @@ Please note that the path name may change, but you should be able to find the in
 | ADC_in3 | 13 | in_voltage2_raw | channel 2 |
 | ADC_in4 | 15 | in_voltage3_raw | channel 3 |
 
-## I2S 
-# exHAT Pinout
 
-| Group | Function | Pin | Pin | Function | Group|
-|-|-|-|-|-|-|
-| MAX10-GPIO/LVDS | GPIO | 1 | 2 | GPIO | MAX10-GPIO/LVDS 
-| MAX10-GPIO/LVDS | GPIO | 3 | 4 | GPIO | MAX10-GPIO/LVDS 
-| MAX10-GPIO/LVDS | GND | 5 | 6 | GND | MAX10-GPIO/LVDS 
-| MAX10-GPIO/LVDS | GPIO | 7 | 8 | GPIO | MAX10-GPIO/LVDS 
-| MAX10-GPIO/LVDS | GPIO | 9 | 10 | GPIO | MAX10-GPIO/LVDS 
-| MAX10-GPIO/LVDS | GND | 11 | 12 | GND | MAX10-GPIO/LVDS 
-| MAX10-GPIO/LVDS | GPIO | 13 | 14 | GPIO | MAX10-GPIO/LVDS 
-| MAX10-GPIO/LVDS | GPIO | 15 | 16 | GPIO | MAX10-GPIO/LVDS 
-| MAX10-GPIO/LVDS | GND | 17 | 18 | GND | MAX10-GPIO/LVDS 
-| MAX10-GPIO/LVDS | GPIO | 19 | 20 | GPIO | MAX10-GPIO/LVDS 
-| MAX10-GPIO/LVDS | GPIO | 21 | 22 | GPIO | MAX10-GPIO/LVDS 
-| MAX10-GPIO/LVDS | GND | 23 | 24 | GND | MAX10-GPIO/LVDS 
-| MAX10-GPIO/LVDS | GPIO | 25 | 26 | GPIO | MAX10-GPIO/LVDS 
-| MAX10-GPIO/LVDS | GPIO | 27 | 28 | GPIO | MAX10-GPIO/LVDS 
-| | GND | 29 | 30 | GND | 
-| LPC | INT_SERIRQ_R | 31 | 32 | LPC_R_CLKOUT0 | LPC 
-| LPC | LPC_CLKRUN_N | 33 | 34 | GND | LPC 
-| | GND | 35 | 36 | LPC_R_AD3 | LPC 
-| SPI | SIO_SPI_1_TXD | 37 | 38 | LPC_R_AD2 | LPC 
-| SPI | SIO_SPI_1_RXD | 39 | 40 | LPC_R_AD1 | LPC 
-| SPI | SIO_SPI_1_FS0 | 41 | 42 | LPC_R_AD0 | LPC 
-| SPI | SIO_SPI_1_FS1 | 43 | 44 | GND | LPC 
-| SPI | SIO_SPI_1_CLK | 45 | 46 | LPC_FRAME_R | LPC 
-| | GND | 47 | 48 | GND | 
-| I2C | I2C_SCL6_3V3 | 49 | 50 | AVS_DMIC_CLK_A1 | DMIC
-| I2C | I2C_SDA6_3V3 | 51 | 52 | AVS_DMIC_CLK_B1 | DMIC
-| I2C | GND | 53 | 54 | AVS_DMIC_CLK_AB2 | DMIC
-| I2C | I2C_SCL5_3V3 | 55 | 56 | GND | DMIC
-| I2C | I2C_SDA5_3V3 | 57 | 58 | AVS_DMIC_DATA_1 | DMIC
-| | GND | 59 | 60 | AVS_DMIC_DATA_2 | DMIC
-
-## exHAT connector 
 
 # FPGA 
-The Intel FPGA MAX10 10M02 FPGA act as a level shifter between the Intel Soc and the Hat/exHAT interfaces.
+The Lattice LCMXO2-640HC-6MG132C act as a level shifter between the Intel Soc and the HAT interfaces.
 
 The Emutex pinctrl driver reconfigures the pin direction (input/output/highz) between the external connector and the soc.
 
-Because almost every connection to hat/exHAT passes through the FPGA is also possible to provide customized firmware to expose other peripherals/pin mapping on hat/exHAT or to implement custom devices in the FPGA fabric.
+Because almost every connection to HAT passes through the FPGA is also possible to provide customized firmware to expose other peripherals/pin mapping on HAT or to implement custom devices in the FPGA fabric.
 
 # LEDs
 
