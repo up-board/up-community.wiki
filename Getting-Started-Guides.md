@@ -1,5 +1,5 @@
-| | **Board** | **System** | **Compute Enabling Kit** |
+| | **1** | **2** | **3** |
 |:--:|:--:|:--:|:--:|
-| Intel Atom 6th Gen (EHL) | [UP Squared 6000](https://github.com/up-board/up-community/wiki/UP-Squared-6000)![](https://github.com/up-board/up-community/blob/main/images/ups600.png) | [UP Squared 6000 Edge](https://github.com/up-board/up-community/wiki/UP-Squared-6000)![](https://github.com/up-board/up-community/blob/main/images/ups6000edge.png) | [UP Squared 6000 Edge Compute Enabling Kit](https://github.com/up-board/up-community/wiki/UP-Squared-6000)![](https://github.com/up-board/up-community/blob/main/images/ups6000edgecek.png) |
+| Intel Atom 6th Gen (EHL) | [UP Squared 6000]\[UP Squared 6000 Edge]\[UP Squared 6000 Edge Compute Enabling Kit] | [UP Squared V2]\[UP Squared V2 Edge] |  |
 |:--:|:--:|:--:|:--:|
-| Intel Core-i 11th Gen (TGL) | [UP Xtreme i11](https://github.com/up-board/up-community/wiki/UP-Xtreme-i11)![](https://github.com/up-board/up-community/blob/main/images/upxi11.png) | [UP Xtreme i11 Edge](https://github.com/up-board/up-community/wiki/UP-Xtreme-i11)![](https://github.com/up-board/up-community/blob/main/images/upxi11edge.png) | [UP Xtreme i11 Edge Compute Enabling Kit](https://github.com/up-board/up-community/wiki/UP-Xtreme-i11)![](https://github.com/up-board/up-community/blob/main/images/upxi11edgecek.png) |
+| Intel Core-i 11th Gen (TGL) | [UP Xtreme i11]\[UP Xtreme i11 Edge]\[UP Xtreme i11 Edge Compute Enabling Kit]|  |  |
