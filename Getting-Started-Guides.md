@@ -8,8 +8,8 @@
 |:--:|:--:|:--:|:--:|:--:|
 | Intel Atom 3rd Gen (BYT/CHT) |   |   |   |  [[UP Board]] |
 |:--:|:--:|:--:|:--:|:--:|
-| Intel Core-i 12th Gen (ADL) | [[UP Xtreme i12]]<br /> [UP Xtreme i12 Edge](https://github.com/up-board/up-community/wiki/UP-Xtreme-i12)|  |   |   |
+| Intel Core-i 12th Gen (ADL-P) | [[UP Xtreme i12]]<br /> [UP Xtreme i12 Edge](https://github.com/up-board/up-community/wiki/UP-Xtreme-i12)|  |   |   |
 |:--:|:--:|:--:|:--:|:--:|
-| Intel Core-i 11th Gen (TGL) | [[UP Xtreme i11]]<br /> [UP Xtreme i11 Edge](https://github.com/up-board/up-community/wiki/UP-Xtreme-i11)<br /> [UP Xtreme i11 Edge Compute Enabling Kit](https://github.com/up-board/up-community/wiki/UP-Xtreme-i11)|  |   |   |
+| Intel Core-i 11th Gen (TGL-UP) | [[UP Xtreme i11]]<br /> [UP Xtreme i11 Edge](https://github.com/up-board/up-community/wiki/UP-Xtreme-i11)<br /> [UP Xtreme i11 Edge Compute Enabling Kit](https://github.com/up-board/up-community/wiki/UP-Xtreme-i11)|  |   |   |
 |:--:|:--:|:--:|:--:|:--:|
-| Intel Core-i 8th Gen (WHL) | [[UP Xtreme]]<br /> [UP Xtreme Edge](https://github.com/up-board/up-community/wiki/UP-Xtreme)<br /> [UP Xtreme Edge Compute Enabling Kit](https://github.com/up-board/up-community/wiki/UP-Xtreme)|  |   |   |
+| Intel Core-i 8th Gen (WHL-U) | [[UP Xtreme]]<br /> [UP Xtreme Edge](https://github.com/up-board/up-community/wiki/UP-Xtreme)<br /> [UP Xtreme Edge Compute Enabling Kit](https://github.com/up-board/up-community/wiki/UP-Xtreme)|  |   |   |
