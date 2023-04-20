@@ -1,4 +1,4 @@
-| **Form Factors ->** | **12x12** | **10.6x10.6 (NUC)** | **8.5x9 (Squared)** | **8.5x5.6 (RPi)** |
+| **Form Factors ->** | **12x12cm (Xtreme)** | **10.6x10.6cm (NUC)** | **8.5x9cm (Squared)** | **8.5x5.6cm (RPi)** |
 |:--:|:--:|:--:|:--:|:--:|
 | Intel Atom 7th Gen (ADL-N) |   | [[UP Squared Pro 7000]]<br /> [UP Squared 7000 Edge](https://github.com/up-board/up-community/wiki/UP-Squared-Pro-7000)|   |   |
 |:--:|:--:|:--:|:--:|:--:|
