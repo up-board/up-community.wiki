@@ -8,6 +8,11 @@ Most boards from the UP Series include a 40pin header for Embedded I/O interface
 * ADC
 * I2S
 
+The Lattice LCMXO2-640HC-6MG132C act as a level shifter between the Intel Soc and the HAT interfaces.
+
+Because almost every connection to HAT passes through the FPGA is also possible to provide customized firmware to expose other peripherals/pin mapping on HAT or to implement custom devices in the FPGA fabric.
+
+
 This is the generic table that describe the 40pin header:
 
 ![](https://github.com/up-board/up-community/blob/main/images/UP_pinout_all.jpg)
@@ -20,6 +25,12 @@ The 40pin functionalities are enabled with a custom DKMS driver which can be ins
 
 The driver has been tested with Ubuntu 20.04 and 22.04 LTS kernel 5.15, but it can be leveraged also with newer Kernels and other Linux Distributions and Yocto (see [UP Board BSP](https://github.com/up-division/meta-up-board) as reference).
 
+Once the driver is properly installed you can follow the examples on 
+
+[[How to use the peripherals on 40 Pin Header]]
+
+
+ 
 ## Windows Compatibility
 
 The 40pin functionalities are enabled with a custom SDK that leverages Windows EAPI.
