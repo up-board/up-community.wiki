@@ -1,4 +1,5 @@
 
+![](https://github.com/up-board/up-community/blob/main/images/UP_pinout_all.jpg)
 
 # LEDs
 The UP Platforms includes 3 or 4 LEDs, depending on the board (yellow, green, red, and blue), which are controlled by the pin control FPGA on the board.  
