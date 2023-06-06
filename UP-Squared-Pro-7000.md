@@ -41,7 +41,7 @@ The following setup procedures are for the UP Squared Pro 7000 based products, w
 
 You may also follow these procedures when you need to reinstall the operating system.
 
-* [Ubuntu](https://github.com/up-board/up-community/wiki/Ubuntu-2004-LTS-GSG)
+* [Ubuntu 20.04](https://github.com/up-board/up-community/wiki/Ubuntu-2004-LTS-GSG)
 * [Yocto Project](https://github.com/up-board/up-community/wiki/Yocto-GSG)
 * [Windows](https://github.com/up-board/up-community/wiki/Windows-GSG)
 
