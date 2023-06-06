@@ -3,10 +3,10 @@
 
 * [[UP Squared Pro 7000]]
 * [[UP Squared 6000]]
-* UP Squared v2
-* UP Squared Pro
-* UP Squared
-* UP 4000
-* UP Board
+* [[UP Squared V2]]
+* [[UP Squared Pro]]
+* [[UP Squared]]
+* [[UP 4000]]
+* [[UP Board]]
 
 ## SoC Matrix Overview
