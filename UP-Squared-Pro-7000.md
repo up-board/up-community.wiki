@@ -33,7 +33,7 @@ Also, if you need to install/reinstall the operating system, please prepare the 
 * USB flash drive at least 8GB
 
 
-## Setup Guides
+## Operating System Setup Guides
 
 The following procedures are for the UP Squared Pro 7000 based products, which do not come with software preinstalled.
 
