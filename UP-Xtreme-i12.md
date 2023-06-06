@@ -15,7 +15,7 @@ More information can be found here: [40Pin Header](https://github.com/up-board/u
 
 ## Extra Features
 
-To check a summary of the I/O features for this board this is a [https://github.com/up-board/up-community/wiki/I-O-Matrix-Overview](I/O Matrix Overview)
+To check a summary of the I/O features for this board this is a [I/O Matrix Overview](https://github.com/up-board/up-community/wiki/I-O-Matrix-Overview)
 
 ### MIPI CSI-2
 
