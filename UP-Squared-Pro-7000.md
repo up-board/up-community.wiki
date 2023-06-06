@@ -21,7 +21,7 @@ To check a summary of the I/O features for this board this is a [I/O Matrix Over
 
 ### MIPI CSI-2
 
-# Hardware Setup
+## Hardware Setup
 
 To get started with the UP Squared Pro 7000, you will need the following:
 * Monitor
@@ -33,7 +33,7 @@ Also, if you need to install/reinstall the operating system, please prepare the 
 * USB flash drive at least 8GB
 
 
-# Setup Guides
+## Setup Guides
 
 The following procedures are for the UP Squared Pro 7000 based products, which do not come with software preinstalled.
 
