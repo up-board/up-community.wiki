@@ -5,7 +5,6 @@
 * Up to 8GB LPDDR3
 * Up to 64GB eMMC
 * 40Pin Header
-* MIPI-CSI via 61Pin FPC connector
 
 [Full Specifications](https://up-board.org/up-squared-pro/#TechSpecs) are available on up-board.org website.
 
@@ -18,8 +17,6 @@ More information can be found here: [40Pin Header](https://github.com/up-board/u
 ## Extra Features
 
 To check a summary of the I/O features for this board this is a [I/O Matrix Overview](https://github.com/up-board/up-community/wiki/I-O-Matrix-Overview)
-
-### MIPI CSI-2
 
 ## Hardware Setup
 
