@@ -9,6 +9,9 @@
 
 ## Install DKMS pinctrl Driver (40pin)
 
+To enable the control of the 40pin header we provide an easy to install DKMS driver.
+
+The tutorials for setting up the drivers are [available on Github](https://github.com/up-division/pinctrl-upboard).
 
 ## Install MRAA Libraries (Optional)
 
