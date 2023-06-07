@@ -1,3 +1,11 @@
+# Introduction
+
+This page is for [UP Squared Pro 7000 based products](https://up-board.org/up-squared-pro-7000/#KitDetails)
+
+Compatibility List:
+* UP Squared Pro 7000 Edge
+* UP Squared Pro 7000 Board
+
 ## Hardware Specifications
 
 * Intel® Core™ i3-N305 / Intel Atom® x7425E / Intel® Processor N97 / Intel® Processor N50 (formerly Alder Lake N)
