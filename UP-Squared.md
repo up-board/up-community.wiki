@@ -1,6 +1,6 @@
 # Introduction
 
-This page is for [UP Squared based products](https://up-board.org/up-squared/#KitDetails)
+This page is for [UP Squared based products](https://up-board.org/upsquared/specifications/)
 
 Compatibility List:
 * UP Squared Edge
