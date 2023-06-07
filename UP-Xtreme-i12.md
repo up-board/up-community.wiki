@@ -3,9 +3,9 @@
 This page is for [UP Xtreme i12 based products](https://up-board.org/up-xtreme-i12/#KitDetails)
 
 Compatibility List:
-* UP Squared 6000 Edge Computing Kit --> The software is pre-installed in this product
-* UP Squared 6000 Edge
-* UP Squared 6000 Board
+* UP Xtreme i12 Edge
+* UP Xtreme i12 Board
+
 ## Hardware Specifications
 
 * Intel® Core™ i7 / i5 / i3 / Celeron® Processor (formerly Alder Lake P)
