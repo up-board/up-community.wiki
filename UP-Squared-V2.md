@@ -1,3 +1,11 @@
+# Introduction
+
+This page is for [UP Squared V2 based products](https://up-board.org/up-squared-v2/#KitDetails)
+
+Compatibility List:
+* UP Squared V2 Edge
+* UP Squared V2 Board
+
 ## Hardware Specifications
 
 * Intel® Pentium® Processor J6426 and Intel® Celeron® Processor N6210 (formerly Elkhart Lake)
