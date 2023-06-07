@@ -1,6 +1,6 @@
 ## Hardware Specifications
 
-* UP Squared Pro with the powerful Intel® Apollo Lake, up to 2.5GHz (Celeron® N3350 / Pentium® N4200 / Atom® x7-E3950)
+* Intel Atom® processor E3950, Intel® Celeron® processor N3350, and Intel® Pentium® processor N4200 platform (formerly Apollo Lake)
 * Intel® UHD Graphics
 * Up to 8GB LPDDR3
 * Up to 64GB eMMC
