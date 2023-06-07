@@ -1,3 +1,11 @@
+# Introduction
+
+This page is for [UP Squared based products](https://up-board.org/up-squared/#KitDetails)
+
+Compatibility List:
+* UP Squared Edge
+* UP Squared Board
+
 ## Hardware Specifications
 
 * Intel Atom® processor E3950, Intel® Celeron® processor N3350, and Intel® Pentium® processor N4200 platform (formerly Apollo Lake)
