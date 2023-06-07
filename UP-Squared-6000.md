@@ -9,7 +9,7 @@ Compatibility List:
 
 ## Hardware Specifications
 
-* 
+* Intel Atom® x6000E Series, Intel® Pentium®, and Intel® Celeron® N and J Series processors (formerly Elkhart Lake)
 * Intel® UHD Graphics
 * Up to 16GB LPDDR4
 * Up to 64GB eMMC
