@@ -62,4 +62,4 @@ Here are direct links to install the following software packages:
 * [Edge Insights for Autonomous Mobile Robots](https://www.intel.com/content/www/us/en/develop/documentation/edge-insights-amr-2021-3-doc/top/get-started-guide/install-edge-insights-for-amr.html) (You can start from step 2 since you have already installed the operating system earlier)
 
 
-Back to [[Spec-Matrix-Overview-Atom]] Page
+Back to [[Spec-Matrix-Overview-Core-i]] Page
