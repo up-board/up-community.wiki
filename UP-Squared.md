@@ -1,6 +1,6 @@
 ## Hardware Specifications
 
-* UP Squared Pro with the powerful Intel® Apollo Lake, up to 2.5GHz (Celeron® N3350 / Pentium® N4200 / Atom® x7-E3950)
+* Intel Atom® processor E3950, Intel® Celeron® processor N3350, and Intel® Pentium® processor N4200 platform (formerly Apollo Lake)
 * Intel® UHD Graphics
 * Up to 8GB LPDDR3
 * Up to 64GB eMMC
@@ -20,7 +20,7 @@ To check a summary of the I/O features for this board this is a [I/O Matrix Over
 
 ## Hardware Setup
 
-To get started with the UP Squared Pro, you will need the following:
+To get started with the UP Squared, you will need the following:
 * Monitor
 * HDMI cable (or another video cable with a HDMI adapter)
 * USB keyboard and mouse (use a USB hub should you need to connect more than 2 USB devices)
@@ -34,7 +34,7 @@ Also, if you need to install/reinstall the operating system, please prepare the 
 
 ### Operating System 
 
-The following setup procedures are for the UP Squared Pro based products, which do not come with operating system preinstalled.
+The following setup procedures are for the UP Squared based products, which do not come with operating system preinstalled.
 
 You may also follow these procedures when you need to reinstall the operating system.
 
