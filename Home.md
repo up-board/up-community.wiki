@@ -38,3 +38,21 @@ Feel free to contribute content and corrections which may be useful to others!
 ***
 
 # SOFTWARE
+
+### Linux
+
+* [Ubuntu 20.04](Ubuntu-2004-LTS-GSG)
+* [Yocto](Yocto-GSG)
+* Deprecated:
+  * [[ubilinux]]™
+
+
+### Windows
+
+* [Windows](Windows-GSG)
+
+
+# [[FAQs]]
+
+* [#Not_Booting_or_Powering_up Not-Booting or Powering-Up](https://github.com/up-board/up-community/wiki/FAQs)
+* [Windows FAQs](https://github.com/up-board/up-community/wiki/FAQs#windows-issues)
