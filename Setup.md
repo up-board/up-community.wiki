@@ -1,5 +1,25 @@
-# Basic requirements
-## Power Requirements
+# Setup Requirements
+
+To get started with the UP Single Board Computers, you will need the following:
+
+* PSU: Check Power Requirements below
+* USB flash drive: at least 8GB
+
+
+**And**
+
+* Monitor
+* HDMI cable (or another video cable with a HDMI adapter)
+* USB keyboard and mouse (use a USB hub should you need to connect more than 2 USB devices)
+
+
+**Or**, to use the board through [[serial console]]:
+
+* 10-pin connector adapter
+* Serial cable
+
+
+## PSU (Power Requirements)
 
 > Please make sure you are using the correct PSU adapter with your board. Certified PSU are available from our [shop](www.up-shop.org)
 <br><br>
@@ -20,37 +40,19 @@
 
 * UP Xtreme i11 (12V only): 12V6A https://up-shop.org/up-squared-pro-i11-psu-72w.html and 12V8A https://up-shop.org/up-squared-pro-psu.html (power cord sold separately)
 
-## Other Hardware Requirements
 
-* USB stick to flash the Operating System Installer
-
-To be able to set up the board, you'll need ''either'':
-
-* Screen
-* HDMI cable (or another video cable with a HDMI adapter)
-* USB keyboard
-
-''or'', to use the board through [[serial console]]:
-
-* 10-pin connector adapter
-* Serial cable
-
-### Alternative Power sources
-* If your application doesn't require a lot of power, the UP board and UP Squared could also be powered through the 5V HAT pins
-* (Early innovators only) pre-production revisions of the boards should **only** be powered through the DC jack.
-
-## Setup guides
+## Software Setup
 
 ### Linux
+
 * [[Ubuntu]]
-
 * [[Yocto]]
-
 * Deprecated:
   * [[ubilinux]]™
 
 
 ### Windows
+
 This page will explain how to install Microsoft Windows 10 on any board from the UP Series.
 
 It is assumed that the UP board is connected to a screen via HDMI cable and it has a mouse and keyboard also connected.
