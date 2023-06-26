@@ -4,7 +4,7 @@
 * Yocto 2.3 (Pyro) - deprecated
 * Yocto 2.5 (Sumo) - deprecated
 * Yocto 2.7 (Warrior) - deprecated
-* [Yocto 3.1 LTS](https://github.com/AaeonCM/meta-up-board) (Dunfell)
+* [Yocto 3.1 LTS](https://github.com/up-division/meta-up-board) (Dunfell)
 
 ## Supported hardware versions
 * UP Board (Dunfell)
@@ -18,7 +18,7 @@
 * UP Xtreme i11 (Dunfell)
 * UP Squared 6000 (Dunfell)
 
-# Build Yocto 3.1 Dunfell for UP for UP family boards 
+# Build Yocto based images for UP for UP family boards 
 
 ## Prerequisites 
 * a build server with at least 100GB of disk space, check the official [Yocto Project Quick Build Documentation](https://docs.yoctoproject.org/3.1.13/brief-yoctoprojectqs/brief-yoctoprojectqs.html) for more information
@@ -28,13 +28,13 @@
 
 ## Build Procedure 
 
-Refer to the relevant [GitHub project for further instructions](https://github.com/AaeonCM/meta-up-board).
+Refer to the relevant [GitHub project for further instructions](https://github.com/up-division/meta-up-board).
 
 # Yocto Evaluation images for UP based systems and boards 
 
 Highlights:
 
-* Linux Kernel 5.4 LTS
+* Linux Kernel 5.15 LTS
 * Sato image includes basic GUI
 * Container support, includes docker, docker-compose
 
