@@ -45,8 +45,8 @@ To get started with the UP Single Board Computers, you will need the following:
 
 ### Linux
 
-* [[Ubuntu]]
-* [[Yocto]]
+* [Ubuntu 20.04](Ubuntu-2004-LTS-GSG)
+* [Yocto](Yocto-GSG)
 * Deprecated:
   * [[ubilinux]]™
 
@@ -56,6 +56,3 @@ To get started with the UP Single Board Computers, you will need the following:
 * [Windows](Windows-GSG)
 
 
-## [[FAQs]]
-* [#Not_Booting_or_Powering_up Not-Booting or Powering-Up](https://github.com/up-board/up-community/wiki/FAQs)
-* [Windows FAQs](https://github.com/up-board/up-community/wiki/FAQs#windows-issues)
