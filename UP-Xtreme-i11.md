@@ -26,8 +26,6 @@ More information can be found here: [40Pin Header](https://github.com/up-board/u
 
 To check a summary of the I/O features for this board this is a [I/O Matrix Overview](https://github.com/up-board/up-community/wiki/I-O-Matrix-Overview)
 
-### MIPI CSI-2
-
 ## Hardware Setup
 
 To get started with the UP Xtreme i11, you will need the following:
