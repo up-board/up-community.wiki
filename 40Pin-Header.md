@@ -39,4 +39,7 @@ The driver can be installed on Windows IoT Enterprise 2021, Windows 10 and Windo
 
 [UP SDK for Windows](https://downloads.up-community.org/download/up-sdk-for-windows-10-and-windows-iot/)
 
+## 40 Pin header electrical characteristics
+
+![](https://github.com/up-board/up-community/blob/main/HAT40_EC.JPG)
 
