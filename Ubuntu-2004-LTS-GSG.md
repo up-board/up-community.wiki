@@ -1,9 +1,9 @@
-* Download latest Ubuntu Desktop 20.04 ISO from [Ubuntu for Intel IoT platforms](https://ubuntu.com/download/iot/intel-iotg) page.
- Direct link to ISO: [Ubuntu Desktop 20.04 for Intel IoT Platforms image](https://cdimage.ubuntu.com/releases/focal/release/inteliotg/ubuntu-20.04-desktop-amd64+intel-iot.iso)
+* Download latest Ubuntu Desktop 20.04 ISO from [Ubuntu](https://releases.ubuntu.com/focal/) page.
+ Direct link to ISO: [Ubuntu Desktop 20.04 Desktop image](https://releases.ubuntu.com/focal/ubuntu-20.04.6-desktop-amd64.iso)
 
 * Burn the downloaded image on a USB flash drive. We suggest using Etcher, which you can download from: [https://etcher.io](https://etcher.io) 
 
-* Connect the USB flash drive to the UP Squared 6000 Edge or Board.
+* Connect the USB flash drive to the UP Board or System.
 
 * Turn on the system and proceed with the normal Ubuntu installation. 
 
