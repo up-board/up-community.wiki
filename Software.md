@@ -17,9 +17,8 @@ Here there are the pages dedicated to the Officially Supported OSs:
 
 **Linux**
 
-* [Ubuntu](https://github.com/up-board/up-community/wiki/Ubuntu)
-* [Yocto-based](https://github.com/up-board/up-community/wiki/Yocto)
-* [ubilinux™](https://github.com/up-board/up-community/wiki/ubilinux) (not supported for newer releases/versions)
+* [Ubuntu 20.04](https://github.com/up-board/up-community/wiki/Ubuntu-2004-LTS-GSG)
+* [Yocto-based](https://github.com/up-board/up-community/wiki/Yocto-GSG)
 
 **Windows**
 * [Microsoft Windows](https://github.com/up-board/up-community/wiki/Setup#Windows)
