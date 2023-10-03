@@ -13,7 +13,6 @@ Compatibility List:
 * Up to 16GB LPDDR5
 * Up to 64GB eMMC
 * 40Pin Header
-* MIPI-CSI via 61Pin FPC connector
 
 [Full Specifications](https://up-board.org/up-squared-pro-7000/#TechSpecs) are available on up-board.org website.
 
@@ -26,10 +25,6 @@ More information can be found here: [40Pin Header](https://github.com/up-board/u
 ## Extra Features
 
 To check a summary of the I/O features for this board this is a [I/O Matrix Overview](https://github.com/up-board/up-community/wiki/I-O-Matrix-Overview)
-
-### MIPI CSI-2
-
-In order to facilitate the evaluation and use of the MIPI CSI-2 interface available onboard we provide a Camera Kit, which is available from our shop and a [Tutorial (from our Downloads section)](https://downloads.up-community.org/download/user-manual-for-mipi-csi-2-camera-kit/) to help with the hardware and software setup.
 
 
 ## Hardware Setup
