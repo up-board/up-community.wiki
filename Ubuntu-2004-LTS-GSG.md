@@ -13,13 +13,4 @@ To enable the control of the 40pin header we provide an easy to install DKMS dri
 
 The tutorials for setting up the drivers are [available on Github](https://github.com/up-division/pinctrl-upboard).
 
-## Install MRAA Libraries (Optional)
-
-After installing Ubuntu, please follow these instructions to install an updated version of MRAA libraries:
-
-_sudo add-apt-repository ppa:up-division/mraa_
-
-_sudo apt-get update_
-
-_sudo apt-get install mraa-tools mraa-examples libmraa2 libmraa-dev libupm-dev libupm2 upm-examples python3-mraa libmraa-java_
-
+## Install MRAA Libraries (Optional) - Deprecated
