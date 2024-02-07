@@ -1,5 +1,5 @@
-* Download latest Ubuntu Desktop 20.04 ISO from [Ubuntu](https://releases.ubuntu.com/focal/) page.
- Direct link to ISO: [Ubuntu Desktop 20.04 Desktop image](https://releases.ubuntu.com/focal/ubuntu-20.04.6-desktop-amd64.iso)
+* Download latest Ubuntu Desktop 22.04 ISO from [Ubuntu](https://releases.ubuntu.com/jammy/) page.
+ Direct link to ISO: [Ubuntu Desktop 22.04 Desktop image](https://releases.ubuntu.com/jammy/ubuntu-22.04.3-desktop-amd64.iso)
 
 * Burn the downloaded image on a USB flash drive. We suggest using Etcher, which you can download from: [https://etcher.io](https://etcher.io) 
 
