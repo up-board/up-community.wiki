@@ -47,7 +47,7 @@ The following setup procedures are for the UP Xtreme i12 based products, which d
 
 You may also follow these procedures when you need to reinstall the operating system.
 
-* [Ubuntu 20.04](https://github.com/up-board/up-community/wiki/Ubuntu-2004-LTS-GSG)
+* [Ubuntu 22.04](https://github.com/up-board/up-community/wiki/Ubuntu-2204-LTS-GSG)
 * [Yocto Project](https://github.com/up-board/up-community/wiki/Yocto-GSG)
 * [Windows](https://github.com/up-board/up-community/wiki/Windows-GSG)
 
