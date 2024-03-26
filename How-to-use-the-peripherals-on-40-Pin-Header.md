@@ -180,10 +180,13 @@ is set to: **Intel Linux**
 ***
 
 ### Example: Generate PWM signal on PWM0
-To generate a 293 Hz square wave pulse on pin 32, with a duty cycle of approximately 50% on PWM0 pin, execute the following commands as root:
-```
- $ echo 0 > /sys/class/pwm/pwmchip0/export
- $ echo 3413333 > /sys/class/pwm/pwmchip0/pwm0/period
- $ echo 1706667 > /sys/class/pwm/pwmchip0/pwm0/duty_cycle
- $ echo 1 > /sys/class/pwm/pwmchip0/pwm0/enable
-```
+
+Download the PWM Test script from here.
+Extract and from the terminal, run the following command:
+
+ $ sudo ./pwmset.sh 0 1000 50
+
+Usage:
+* The first argument is channel
+* The second argument is frequency
+* The 3rd argument is duty_cycle
