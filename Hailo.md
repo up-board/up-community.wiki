@@ -22,6 +22,8 @@ Core-i Platforms
 
 * UP Xtreme i11
 * UP Xtreme i12
+* UP Squared i12
+* UP Xtreme i14
 
 ![](https://github.com/up-board/up-community/blob/main/images/hailo_compatibility_corei.jpg)
 
@@ -29,7 +31,7 @@ Core-i Platforms
 
 After assembling the Hailo-8 M.2 module on our compatible boards/systems, you would need to setup your system with Ubuntu operating system as described in our [tutorial](https://github.com/up-board/up-community/wiki/Ubuntu_20.04).
 
-Boot into the newly setup Operating System, download the prerequisites_setup.sh and TAPPAS_vX.XX.X_withPCIeDriver.zip from our [download section](https://downloads.up-community.org/download/hailo-8-setup/) into your board.
+Boot into the newly setup Operating System, download the hailo.tar.gz from our [download section](https://downloads.up-community.org/download/hailo-8-setup/) into your board.
 
 Before starting make sure you have installed DKMS and your board kernel headers, if not please proceed with the following command (headers version may be different depending on your platform):
 
@@ -37,6 +39,12 @@ Before starting make sure you have installed DKMS and your board kernel headers,
 
 Reboot the system before proceeding.
 After reboot, from the terminal, go to the folder where you have downloaded the setup file (e.g. /home/user/Downloads/), you can now execute the following commands:
+
+`$ mkdir ~/hailo/`
+
+`$ tar -zxf file.tar --directory ~/hailo/`
+
+`$ cd ~/hailo/`
 
 `$ chmod +x prerequisites_setup.sh`
 
@@ -48,11 +56,17 @@ Now reboot the system and then open the terminal again, go to the hailo folder a
 
 and then run the command:
 
-`$ ./run_tappas_docker.sh --tappas-image hailo-docker-tappas-v3.25.0.tar --container-name hailo_tappas_container`
+`$ ./hailo_ai_sw_suite_docker_run.sh`
 
-You will be prompted into the container terminal at the end of the setup process, you can exit anytime and for resuming an existing container (also after reboot) you can use the following commmand:
+You will be prompted into the container terminal at the end of the setup process, you can exit anytime.
 
-`$ ./run_tappas_docker.sh --resume`
+RESUME: for resuming an existing container (also after reboot) you can use the following commmand:
+
+`$ ./hailo_ai_sw_suite_docker_run.sh --resume`
+
+OVERRIDE: for overriding an existing container (deleting and starting from a clean container)  you can use the following commmand:
+
+`$ ./hailo_ai_sw_suite_docker_run.sh --override`
 
 To run one of the many sample applications included, you can run the following commands in this case for the Detection app:
 
@@ -63,17 +77,12 @@ To run one of the many sample applications included, you can run the following c
 
 ## Sample Application Documentation
 
-The TAPPAS Documentation is available on Github: [v3.25.0 Documentation](https://github.com/hailo-ai/tappas/tree/v3.25.0)
+The TAPPAS Documentation is available on Github: [Latest Documentation](https://github.com/hailo-ai/tappas)
 
 
 ## Model Zoo
 
-If you need additional models to evaluate and develop your application, you can download the precompiled directly from Github: [Model Zoo from this link](https://github.com/hailo-ai/hailo_model_zoo/blob/master/docs/PUBLIC_MODELS.md) .
-You can also use a simple script, available from [here](https://aaeon365-my.sharepoint.com/:u:/g/personal/software_aaeon_eu/EYnXOlSqFs5GhOehusaOhOEBsToLskSNImrpdDsmtZMxpA?e=eOo1q1), to download directly all the models and then run the following commands from the terminal:
-
-`$ chmod +x download_Hailo_Model_Zoo_HEF.sh`
-
-`$ ./download_Hailo_Model_Zoo_HEF.sh`
+If you need additional models to evaluate and develop your application, they are included in the Hailo SW Suite.
 
 
 ## SDK and additional Documentation
