@@ -40,12 +40,6 @@ Before starting make sure you have installed DKMS and your board kernel headers,
 Reboot the system before proceeding.
 After reboot, from the terminal, go to the folder where you have downloaded the setup file (e.g. /home/user/Downloads/), you can now execute the following commands:
 
-`$ mkdir ~/hailo/`
-
-`$ tar -zxf file.tar --directory ~/hailo/`
-
-`$ cd ~/hailo/`
-
 `$ chmod +x prerequisites_setup.sh`
 
 `$ ./prerequisites_setup.sh`
@@ -56,17 +50,15 @@ Now reboot the system and then open the terminal again, go to the hailo folder a
 
 and then run the command:
 
-`$ ./hailo_ai_sw_suite_docker_run.sh`
+`$ ./run_tappas_docker.sh --tappas-image hailo-docker-tappas-v3.28.0.tar --container-name hailo_tappas_container
+
+`
 
 You will be prompted into the container terminal at the end of the setup process, you can exit anytime.
 
 RESUME: for resuming an existing container (also after reboot) you can use the following commmand:
 
-`$ ./hailo_ai_sw_suite_docker_run.sh --resume`
-
-OVERRIDE: for overriding an existing container (deleting and starting from a clean container)  you can use the following commmand:
-
-`$ ./hailo_ai_sw_suite_docker_run.sh --override`
+`$ ./run_tappas_docker.sh --resume`
 
 To run one of the many sample applications included, you can run the following commands in this case for the Detection app:
 
@@ -82,7 +74,7 @@ The TAPPAS Documentation is available on Github: [Latest Documentation](https://
 
 ## Model Zoo
 
-If you need additional models to evaluate and develop your application, they are included in the Hailo SW Suite.
+If you need additional models to evaluate and develop your application, you can find them on Github: [Hailo Model Zoo](https://github.com/hailo-ai/hailo_model_zoo)
 
 
 ## SDK and additional Documentation
