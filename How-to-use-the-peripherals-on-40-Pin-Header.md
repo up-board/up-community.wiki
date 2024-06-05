@@ -59,6 +59,45 @@ The most simple way to use interrupts from userspace is to use a userspace softw
 
 ` sudo python3 irqtest.py`
 
+## PWM ports 
+
+
+The PWM output can be controlled via /sys/class/pwm/pwmchip0
+
+(/sys/class/pwm/pwmchip1 on some platfortms)
+
+| PWM channel | HAT PIN
+|- | - |
+|pwm0 | 32: PWM0
+|pwm1 | 33: PWM1
+|pwm2 | Not Available
+|pwm3 | 16: PWM3
+
+If you don't see the above directory double-check that in the bios the option
+ 
+`Main > CRB Setup > CRB Chipset > South Bridge > OS Selection`
+
+is set to: **Intel Linux**
+
+***
+
+> **Warning:** Add information about maximum pwm frequency/duty cycle
+
+***
+
+### Example: Generate PWM signal on PWM0
+
+Download the PWM Test script from [here](https://aaeon365-my.sharepoint.com/:u:/g/personal/software_aaeon_eu/EbbCRTlaiTlOoi_ydmER304BKWbdEGrBTj-rBqHqV_MDwQ?e=3Y0dir).
+
+Extract and from the terminal, run the following command:
+
+ $ sudo ./pwmset.sh 0 1000 50
+
+Usage:
+* The first argument is channel
+* The second argument is frequency
+* The 3rd argument is duty_cycle
+
 ## UART
 To identify the TTY device node number in Linux corresponding to a particular hardware UART open a terminal and execute the following command
 ```
@@ -154,39 +193,3 @@ You should see the SPI devices under /dev
  $ ls /dev/spi*
  /dev/spidev1.0  /dev/spidev1.1
 ```
-## PWM ports 
-
-
-The PWM output can be controlled via /sys/class/pwm/pwmchip0
-
-
-| PWM channel | HAT PIN
-|- | - |
-|pwm0 | 32: PWM0
-|pwm1 | 33: PWM1
-|pwm2 | Not Available
-|pwm3 | 16: PWM3
-
-If you don't see the above directory double-check that in the bios the option
- 
-`Main > CRB Setup > CRB Chipset > South Bridge > OS Selection`
-
-is set to: **Intel Linux**
-
-***
-
-> **Warning:** Add information about maximum pwm frequency/duty cycle
-
-***
-
-### Example: Generate PWM signal on PWM0
-
-Download the PWM Test script from here.
-Extract and from the terminal, run the following command:
-
- $ sudo ./pwmset.sh 0 1000 50
-
-Usage:
-* The first argument is channel
-* The second argument is frequency
-* The 3rd argument is duty_cycle
