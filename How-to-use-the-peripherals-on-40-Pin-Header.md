@@ -59,7 +59,7 @@ The most simple way to use interrupts from userspace is to use a userspace softw
 
 ` sudo python3 irqtest.py`
 
-## PWM ports 
+## PWM
 
 
 The PWM output can be controlled via /sys/class/pwm/pwmchip0
