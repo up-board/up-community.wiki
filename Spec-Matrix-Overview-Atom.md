@@ -2,6 +2,8 @@
 ## List of Celeron/Pentium/Processor/Atom boards:
 
 * [[UP Squared Pro 7000]]
+* [[UP Squared 7100]]
+* [[UP 7000]]
 * [[UP Squared 6000]]
 * [[UP Squared V2]]
 * [[UP Squared Pro]]
