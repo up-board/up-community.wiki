@@ -1,6 +1,6 @@
 # Introduction
 
-This page is for [UP Squared Pro 7000 based products](https://up-board.org/up-squared-pro-710H/#KitDetails)
+This page is for [UP Squared Pro 710H based products](https://up-board.org/up-squared-pro-710H/#KitDetails)
 
 Compatibility List:
 * UP Squared Pro 710H Edge
