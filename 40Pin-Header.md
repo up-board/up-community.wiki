@@ -17,6 +17,8 @@ This is the generic table that describe the 40pin header:
 
 ![](https://github.com/up-board/up-community/blob/main/images/UP_pinout_all.jpg)
 
+A more detailed table with details of the I/O specifications for each board, is available here for download: [UP40pin_BoardsMapping.xlsx](https://github.com/up-board/up-community/blob/main/UP40pin_BoardsMapping.xlsx)
+
 ## Linux Compatibility 
 
 The 40pin functionalities are enabled with a custom DKMS driver which can be installed following the instructions on the dedicated Github Repository:
