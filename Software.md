@@ -1,17 +1,4 @@
-# Intro 
-
-* [Software Support Overview](https://github.com/up-board/up-community/wiki/software_support_overview)
-
-* [Software Support Roadmap](https://github.com/up-board/up-community/wiki/software_support_roadmap)
-
 # Operating Systems 
-
-* [BIOS Operating Systems and Software Summary Matrix](https://github.com/up-board/up-community/wiki/software_support_overview)
-
-* [List of Operating Systems: Officially Supported and Community](https://github.com/up-board/up-community/wiki/Operating_Systems)
-
-
-***
 Here there are the pages dedicated to the Officially Supported OSs:
 
 
@@ -26,10 +13,10 @@ Here there are the pages dedicated to the Officially Supported OSs:
 **RTOS**
 * [Zephyr](https://docs.zephyrproject.org/latest/boards/x86/up_squared/doc/up_squared.html)
 
-# Operating System Support 
+# Community Support 
 The support for the UP board family is done through the [forum](http://forum.up-community.org).
 
-For professional clients, customer support and development is also available. For more information please see the [professional services](https://emutex.com/services) page.
+For professional clients, customer support and development is also available. For more information please contac us via the [UP Shop](https://up-shop.org) page.
 
 ## Requesting support for Linux OS 
 Before requesting support on the [forum](http://forum.up-community.org) please be sure to be running an updated supported OS and BIOS.
@@ -114,3 +101,11 @@ Projects that officially support UP SBCs:
 ## IoT Examples
 
 * [OPC-UA example with Up Squared and Groove Kit](https://github.com/up-board/up-community/wiki/OPC-UA_example_with_Up_Squared_and_Groove_Kit)
+
+# OLD/Deprecated Links
+
+* [Software Support Overview](https://github.com/up-board/up-community/wiki/software_support_overview)
+* [Software Support Roadmap](https://github.com/up-board/up-community/wiki/software_support_roadmap)
+* [BIOS Operating Systems and Software Summary Matrix](https://github.com/up-board/up-community/wiki/software_support_overview)
+* [List of Operating Systems: Officially Supported and Community](https://github.com/up-board/up-community/wiki/Operating_Systems)
+
