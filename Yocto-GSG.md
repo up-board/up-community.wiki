@@ -5,20 +5,28 @@
 * Yocto 2.5 (Sumo) - deprecated
 * Yocto 2.7 (Warrior) - deprecated
 * Yocto 3.1 LTS (Dunfell) - deprecated
-* [Yocto 4.0 LTS](https://github.com/up-division/meta-up-board) (Kirkstone)
+* Yocto 4.0 (Kirkstone) - deprecated
+* [Yocto 5.0 LTS](https://github.com/up-division/meta-up-board/tree/scarthgap) (Scarthgap) - Stable
+* [Yocto Next](https://github.com/up-division/meta-up-board) - Development
 
 ## Supported hardware versions
-* UP Board (Dunfell)
-* UP Board 4000 (Kirkstone)
-* UP Squared (Kirkstone)
-* UP Squared V2 (Kirkstone)
-* UP Core (Kirkstone)
-* UP Core Plus (Kirkstone)
-* UP Xtreme (Kirkstone)
-* UP Squared Pro (Kirkstone)
-* UP Xtreme i11 (Kirkstone)
-* UP Squared 6000 (Kirkstone)
-* UP Xtreme i12 (Kirkstone)
+* UP Board (up to Dunfell)
+* UP Squared
+* UP Squared Pro
+* UP Squared V2
+* UP Core
+* UP Core Plus
+* UP Xtreme
+* UP Xtreme i11
+* UP Xtreme i12
+* UP Xtreme i14
+* UP Squared 6000
+* UP 4000
+* UP 7000
+* UP 7100
+* UP Element i12
+* UP Squared Pro 7000
+* UP Squared i12
 
 
 # Build Yocto based images for UP for UP family boards 
@@ -37,8 +45,8 @@ Refer to the relevant [GitHub project for further instructions](https://github.c
 
 Highlights:
 
-* Linux Kernel 5.15 LTS
+* Linux Kernel 6.6 LTS
 * Sato image includes basic GUI
 * Container support, includes docker, docker-compose
 
-Yocto 4.0 Kirkstone evaluation images - TBD
+
