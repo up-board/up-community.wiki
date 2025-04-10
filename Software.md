@@ -34,9 +34,7 @@ For professional clients, customer support and development is also available. Fo
 ## Requesting support for Linux OS 
 Before requesting support on the [forum](http://forum.up-community.org) please be sure to be running an updated supported OS and BIOS.
 
-On Ubilinux/Debian-based distribution we provide a script to collect debug information from the system.
-
-Please download it [here](https://github.com/up-board/up-community/blob/main/scripts/sysinfo.zip) extract and copy on the target machine.
+Please download the following [script](https://github.com/up-board/up-community/blob/main/scripts/sysinfo.zip) extract and copy on the target machine.
 
 After that you need to run it like
 
@@ -65,19 +63,23 @@ Projects that officially support UP SBCs:
 
 ## Linux Kernel 
 
-* [Compile upboard-4.9 kernel from source](https://github.com/up-board/up-community/wiki/Compile_ubilinux_kernel_from_source)
-
-* [List of Linux Kernels: Officially Supported and Community](https://github.com/up-board/up-community/wiki/Linux_Kernels)
+* **UP Pinctrl driver is currenlty being upstreamed. Additional information will be provided once Linux Mainline will include a working driver for the UP Series.**
 
 ## Toolkits
 
 * [Intel oneAPI](https://github.com/up-board/up-community/wiki/oneAPI)
 
-## IoT Frameworks 
+## Device Management 
 
 * [Balena.io - formerly Resin.io](https://www.balena.io/docs/learn/getting-started/up-board/nodejs/)
 * [Mender.io](https://hub.mender.io/t/up-squared-up2/126)
-* [ubiworx](https://github.com/up-board/up-community/wiki/Ubiworx)
+* [Foundries.io](https://foundries.io)
+
+## IoT Frameworks
+
+* [EdgeX Foundry](https://www.edgexfoundry.org/start/get-started/)
+* [Edge Central](https://www.iotechsys.com/products/edge-central/edge-central-installer-download/)
+* [KaaIoT](https://www.kaaiot.com/docs/tutorials/device-integration/hardware-guides/connect-up-squared-series-to-kaa-platform)
 
 ## AI Frameworks 
 
@@ -85,35 +87,16 @@ Projects that officially support UP SBCs:
 
 ## Robotics Frameworks
 
-* [ROS](https://github.com/up-board/up-community/wiki/ROS)
-
-## Python Libraries 
-
-* [RPi.GPIO](https://github.com/up-board/up-community/wiki/RPi.GPIO)
-* [MRAA/UPM](https://github.com/up-board/up-community/wiki/MRAA/UPM)
-* [Adafruit](https://github.com/up-board/up-community/wiki/Adafruit)
-* [GrovePi](https://github.com/up-board/up-community/wiki/GrovePi)
-
-## Javascript / Node.js Libraries
-
-* [MRAA/UPM](https://github.com/up-board/up-community/wiki/MRAA/UPM)
+* [ROS2](https://www.ros.org/blog/getting-started/)
 
 ## Industrial Protocols
 
 * [Getting Started with OPC UA Open62541 and TSN](https://github.com/up-board/up-community/wiki/OPC_UA_Open62541)
 
-# Media Center 
-
-* [Kodi](https://github.com/up-board/up-community/wiki/Kodi)
-
 # Tutorials 
 ## Linux 
 * [Cloning UP Board disk](https://github.com/up-board/up-community/wiki/Cloning_UP_Board_disk)
 * [Enable intel_idle driver](https://github.com/up-board/up-community/wiki/Enable_intel_idle)
-
-## ubilinux 
-
-* [Enable Swap on ubilinux](https://github.com/up-board/up-community/wiki/Enable_Swap_on_ubilinux)
 
 ## Community Tutorial
 
