@@ -17,7 +17,7 @@ Here there are the pages dedicated to the Officially Supported OSs:
 
 **Linux**
 
-* [Ubuntu 20.04](https://github.com/up-board/up-community/wiki/Ubuntu-2004-LTS-GSG)
+* [Ubuntu 24.04](https://github.com/up-board/up-community/wiki/Ubuntu-2404-LTS-GSG)
 * [Yocto-based](https://github.com/up-board/up-community/wiki/Yocto-GSG)
 
 **Windows**
