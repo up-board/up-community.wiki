@@ -1,4 +1,4 @@
-# iTCO Watchdog
+# iTCO/TCO Watchdog
 Watchdog module is enabled by default for UP Squared with [BIOS](https://github.com/up-board/up-community/wiki/Firmware) 4.6 or newer and UP Core Plus with BIOS 1.5 or newer.
 
 the other boards you have to check BIOS "CRB setup" -> "CRB Advanced" -> "PCH-IO Configuration" -> "Enable TCO Timer" -> [Enabled]
@@ -10,11 +10,12 @@ First, load the WDAT module to enable the watchdog device:
 ` sudo modprobe wdat_wdt`
 
 or add auto load module when OS boot
+
 ` sudo sh -c 'echo wdat_wdt >> /etc/modules'`
 
 Then, you can define your timeout for halting the system. Otherwise, 30 seconds will be set by default:
 
-` sudo wdctl -s 60`
+` sudo wdctl -s 10`
 
 you will see which device number has been set
 ![](https://github.com/up-board/up-community/blob/main/images/tco-watchdog.png)
