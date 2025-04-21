@@ -1,3 +1,27 @@
+# Windows Watchdog
+1. Need to install UpFrameworkSetup.msi
+2. Refer to the link below to build the program  
+   https://github.com/aaeonaeu/win-demo-apps/tree/master/UPEapiTool/WDT
+3. Open cmd, the usage can be referred to below  
+
+` WDT.exe start <timeout>`  
+   * Set the watchdog timeout and Start Watchdog   
+![](https://github.com/up-board/up-community/blob/main/images/watchdog/wdt_2.png)  
+
+   ` WDT.exe stop`  
+   * Stop the Watchdog  
+![](https://github.com/up-board/up-community/blob/main/images/watchdog/wdt_3.png)  
+
+   ` WDT.exe reload`  
+   * Reload Watchdog Timer  
+![](https://github.com/up-board/up-community/blob/main/images/watchdog/wdt_4.png)  
+
+   ` WDT.exe gettimeout`  
+   * Get the current timeout  
+![](https://github.com/up-board/up-community/blob/main/images/watchdog/wdt_5.png)  
+
+
+
 # iTCO/TCO Watchdog
 Watchdog module is enabled by default for UP Squared with [BIOS](https://github.com/up-board/up-community/wiki/Firmware) 4.6 or newer and UP Core Plus with BIOS 1.5 or newer.
 
@@ -17,7 +41,7 @@ Then, you can define your timeout for halting the system. Otherwise, 30 seconds 
 
 ` sudo wdctl -s 10`
 
-you will see which device number has been set
+you will see which device number has been set  
 ![](https://github.com/up-board/up-community/blob/main/images/tco-watchdog.png)
 
 Finally, write to the watchdog device and wait until the board reboot:
