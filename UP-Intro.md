@@ -2,7 +2,7 @@
 # <img src="https://github.com/up-board/up-community/blob/main/images/logo_frontpage_up-300x225.png" height = "40"  ></img> Welcome to the UP Community wiki 
 
 
-The purpose of these wiki pages is to collect and share all useful technical information related to our UP Development Kits and supported boards and systems.
+The purpose of these wiki pages is to collect and share all useful technical information related to our UP Development Kits, supported boards and systems.
 
 ***
 
