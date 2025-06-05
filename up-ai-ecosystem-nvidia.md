@@ -24,4 +24,5 @@ Additionally you can re-flash the operating system using the steps from:
 
 ### Getting Started Guide
 
-...
+You can immediately start using your Dev Kit for your AI project.
+To support you in the development we included 
