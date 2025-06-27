@@ -25,4 +25,8 @@ Additionally you can re-flash the operating system using the steps from:
 ### Getting Started Guide
 
 You can immediately start using your Dev Kit for your AI project.
-To support you in the development we included 
+To support you in the development we preinstalled Network Optix Meta with its NX AI Manager Plugin.
+
+You can follow the dedicated documentation for how to use the software: [https://nx.docs.scailable.net/nx-ai-manager/1.-install-network-optix]
+
+As everything is already installed, please follow the steps from "Next, set up the server by accessing the NX Meta Server..."
