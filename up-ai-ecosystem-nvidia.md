@@ -35,4 +35,4 @@ With the provided USB camera you would need to follow few additional steps which
 
 Now that the USB camera is enabled, follow the steps to [configure the new Camera device to use the AI Manager](https://nx.docs.scailable.net/nx-ai-manager/3.-configure-the-nx-ai-manager-plugin).
 
-Additional documentation on how to use leverage Network Optix AI Manager for your AI development can be found here: [[https://nx.docs.scailable.net/]]
+Additional documentation on how to leverage Network Optix AI Manager for your AI development can be found here: [[https://nx.docs.scailable.net/]]
