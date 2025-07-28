@@ -45,3 +45,19 @@ Confirm the new settings and connect the USB camera, which will show up under th
 Now that the USB camera is enabled, follow the steps to [configure the new Camera device to use the AI Manager](https://nx.docs.scailable.net/nx-ai-manager/3.-configure-the-nx-ai-manager-plugin).
 
 Additional documentation on how to leverage Network Optix AI Manager for your AI development can be found here: [[https://nx.docs.scailable.net/]]
+
+
+### How to use the MIPI-CSI2 camera provided
+
+To use the MIPI-CSI2 camera provided, make sure the PSU is disconnected and the board is completely powered off.
+
+Now connect the camera on the first MIPI socket as shown in the picture
+
+Then connect the PSU and power on the board.
+
+Once the System is booted from the terminal type the following:
+`nvgstcapture-1.0`
+
+press enter and a video stream from the camera will appear.
+
+For additional options on how to use MIPI-CSI2 and USB camera on NVIDIA Jetson devices, please refer to the dedicated [NVIDIA Camera Tutorials](https://developer.nvidia.com/embedded/learn/tutorials/first-picture-csi-usb-camera)
