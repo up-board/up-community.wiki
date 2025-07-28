@@ -30,3 +30,7 @@ To support you in the development we preinstalled Network Optix Meta with its NX
 You can follow the dedicated documentation for how to use the software: [https://nx.docs.scailable.net/nx-ai-manager/1.-install-network-optix](https://nx.docs.scailable.net/nx-ai-manager/1.-install-network-optix)
 
 As everything is already installed, please follow the steps from "Next, set up the server by accessing the NX Meta Server..."
+
+With the provided USB camera you would need to follow few additional steps which will allow NX Meta to discover and use the device.
+
+Now that the USB camera is enabled, follow the steps to [https://nx.docs.scailable.net/nx-ai-manager/3.-configure-the-nx-ai-manager-plugin | configure the new Camera device to use the AI Manager].
