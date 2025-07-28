@@ -17,10 +17,14 @@ To get started with the NV8600-Nano AI developer Kit, you will need the followin
 
 The NV8600-Nano AI developer Kit comes with the Operating System and additional software preinstall to kickstart and enable the development of your project.
 
+
+
 ### Linux
 
 Additionally you can re-flash the operating system using the steps from: 
 * [Ubuntu 22.04 GSG](NVIDIA-Ubuntu-2204-LTS-GSG)
+
+
 
 ### Getting Started Guide
 
@@ -45,6 +49,7 @@ Confirm the new settings and connect the USB camera, which will show up under th
 Now that the USB camera is enabled, follow the steps to [configure the new Camera device to use the AI Manager](https://nx.docs.scailable.net/nx-ai-manager/3.-configure-the-nx-ai-manager-plugin).
 
 Additional documentation on how to leverage Network Optix AI Manager for your AI development can be found here: [[https://nx.docs.scailable.net/]]
+
 
 
 ### How to use the MIPI-CSI2 camera provided
