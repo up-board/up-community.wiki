@@ -33,6 +33,15 @@ As everything is already installed, please follow the steps from "Next, set up t
 
 With the provided USB camera you would need to follow few additional steps which will allow NX Meta to discover and use the device.
 
+From NX Meta Client, login to the NX Meta Server and select the unit to open the settings page
+![](https://github.com/up-board/up-community/blob/main/images/nxmeta_usb1.png)
+
+Enable the USB Camera detection
+![](https://github.com/up-board/up-community/blob/main/images/nxmeta_usb2.png)
+
+Confirm the new settings and connect the USB camera, which will show up under the Dev Kit unit as shown on the following image
+![](https://github.com/up-board/up-community/blob/main/images/nxmeta_usb3.png)
+
 Now that the USB camera is enabled, follow the steps to [configure the new Camera device to use the AI Manager](https://nx.docs.scailable.net/nx-ai-manager/3.-configure-the-nx-ai-manager-plugin).
 
 Additional documentation on how to leverage Network Optix AI Manager for your AI development can be found here: [[https://nx.docs.scailable.net/]]
