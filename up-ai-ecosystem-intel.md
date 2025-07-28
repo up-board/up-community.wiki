@@ -1,8 +1,6 @@
 
-# <img src="https://github.com/up-board/up-community/blob/main/images/logo_frontpage_up-300x225.png" height = "40"  ></img> Welcome to the UP Community wiki 
 
-
-The purpose of these wiki pages is to collect and share all useful technical information related to UP Board’s products, its hardware, software, and usage.
+The purpose of these wiki pages is to collect and share all useful technical information related to UP Board’s products based on Intel technology, its hardware, software, and usage.
 
 Feel free to contribute content and corrections which may be useful to others!
 
