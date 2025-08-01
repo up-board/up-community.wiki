@@ -18,7 +18,9 @@ To get started with the NV8600-Nano AI developer Kit, you will need the followin
 
 The NV8600-Nano AI developer Kit comes with the Operating System and additional software preinstall to kickstart and enable the development of your project.
 
+Once the system is booted, you can login with the following username/password:
 
+* devkit/devkit
 
 
 ### Linux
