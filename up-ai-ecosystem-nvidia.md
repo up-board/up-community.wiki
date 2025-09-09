@@ -68,4 +68,4 @@ Additional documentation on how to leverage Network Optix AI Manager for your AI
 
 ### How to use the MIPI-CSI2 camera provided
 
-[Setup and usage of MIPI-CSI2 camera]
+[Setup and usage of MIPI-CSI2 camera](up-nvidia-dev-kit-mipi-csi2)
