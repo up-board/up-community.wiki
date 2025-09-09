@@ -68,6 +68,7 @@ Additional documentation on how to leverage Network Optix AI Manager for your AI
 
 ### How to use the MIPI-CSI2 camera provided
 
+[Setup and usage of MIPI-CSI2 camera](up-nvidia-dev-kit-mipi-csi2)
 To use the MIPI-CSI2 camera provided, make sure the PSU is disconnected and the board is completely powered off.
 
 Now connect the camera on the first MIPI socket as shown in the picture
