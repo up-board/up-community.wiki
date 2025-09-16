@@ -62,4 +62,8 @@ Now that the USB camera is enabled, follow the steps to [configure the new Camer
 
 Additional documentation on how to leverage Network Optix AI Manager for your AI development can be found here: [[https://nx.docs.scailable.net/]]
 
+### AAEON UP AI Toolkit
 
+It is a comprehensive software solution designed to accelerate AI development and deployment on AAEON edge computing platforms.
+
+[Check out the AAEON UP AI Toolkit](https://github.com/up-division/up-ai/wiki)
