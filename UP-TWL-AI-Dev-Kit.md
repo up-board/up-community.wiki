@@ -62,8 +62,21 @@ Now that the USB camera is enabled, follow the steps to [configure the new Camer
 
 Additional documentation on how to leverage Network Optix AI Manager for your AI development can be found here: [[https://nx.docs.scailable.net/]]
 
-### AAEON UP AI Toolkit
+
+
+
+### Other AI Software tools
+
+
+#### AAEON UP AI Toolkit
 
 It is a comprehensive software solution designed to accelerate AI development and deployment on AAEON edge computing platforms.
 
 [Check out the AAEON UP AI Toolkit](https://github.com/up-division/up-ai/wiki)
+
+
+#### Intel® Distribution of OpenVINO™ Toolkit
+
+OpenVINO™ toolkit is an open source toolkit that accelerates AI inference with lower latency and higher throughput while maintaining accuracy, reducing model footprint, and optimizing hardware use.
+
+[Check out the Intel® Distribution of OpenVINO™ Toolkit](https://www.intel.com/content/www/us/en/developer/tools/openvino-toolkit/overview.html)
