@@ -4,7 +4,7 @@ The purpose of these wiki pages is to collect and share all useful technical inf
 
 ***
 
-# DEVELOPER KITS
+# AI DEVELOPER KITS
 
 * [UP TWL AI Dev Kit](UP TWL AI Dev Kit)
 
