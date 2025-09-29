@@ -1,6 +1,6 @@
 # Introduction
 
-This page is for [UP TWL based products](https://up-board.org/up-twl/#KitDetails)
+This page is for [UP TWL based products](https://up-board.org/up-ai-dev-kit/#BoardDetails)
 
 Compatibility List:
 * UP TWL Board
@@ -13,7 +13,7 @@ Compatibility List:
 * Up to 64GB eMMC
 * 40Pin Header
 
-[Full Specifications](https://up-board.org/up-twl/#TechSpecs) are available on up-board.org website.
+[Full Specifications](https://up-board.org/up-ai-dev-kit/#TechSpecs) are available on up-board.org website.
 
 ## Pinout
 
@@ -47,7 +47,7 @@ The following setup procedures are for the UP TWL based products, which do not c
 
 You may also follow these procedures when you need to reinstall the operating system.
 
-* [Ubuntu 22.04](https://github.com/up-board/up-community/wiki/Ubuntu-2404-LTS-GSG)
+* [Ubuntu 24.04](https://github.com/up-board/up-community/wiki/Ubuntu-2404-LTS-GSG)
 * [Yocto Project](https://github.com/up-board/up-community/wiki/Yocto-GSG)
 * [Windows](https://github.com/up-board/up-community/wiki/Windows-GSG)
 
