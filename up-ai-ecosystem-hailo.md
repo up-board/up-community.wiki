@@ -1,6 +1,6 @@
 # Setup Requirements
 
-To get started with the UP Xtreme ARL AI Dev Kit, you will need the following:
+To get started with the UP Squared Pro TWL AI Dev Kit with Hailo 8L, you will need the following:
 
 * PSU: included in the box
 
@@ -16,7 +16,7 @@ To get started with the UP Xtreme ARL AI Dev Kit, you will need the following:
 
 ## Software Setup
 
-The UP Xtreme ARL AI Dev Kit comes with the Operating System and additional software preinstall to kickstart and enable the development of your project.
+The UP Squared Pro TWL AI Dev Kit with Hailo 8L comes with the Operating System and additional software preinstall to kickstart and enable the development of your project.
 
 Once the system is booted, you can login with the following username/password:
 
