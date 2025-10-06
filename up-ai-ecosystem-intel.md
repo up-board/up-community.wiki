@@ -7,7 +7,9 @@ The purpose of these wiki pages is to collect and share all useful technical inf
 # AI DEVELOPER KITS
 
 * [[UP TWL AI Dev Kit]]
-
+* [[UP Xtreme ARL AI Dev Kit]]
+* UP Squared Pro TWL AI Dev Kit Series:
+** [UP Squared Pro TWL AI Dev Kit with Hailo](https://github.com/up-board/up-community/wiki/up-ai-ecosystem-hailo)
 
 ***
 
