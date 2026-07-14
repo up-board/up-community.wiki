@@ -1,18 +1,19 @@
 # Introduction
 
-This page is for [UP Xtreme PTL based products](https://up-board.org/up-xtreme-ptl)
+This page is for [UP Xtreme PTL based products](https://up-board.org/up-xtreme-ptl-edge/)
 
 Compatibility List:
 * UP Xtreme PTL Board
+* UP Xtreme PTL Edge
 
 ## Hardware Specifications
 
 * Intel® Core™ Ultra™ 3 Series (formerly Panther Lake)
 * Intel® Arc™ Graphics (Intel® Ultra™ 3 Series)
-* Up to 64GB LPDDR5
+* Up to 128GB via 2 x SODIMM DDR5
 * 40Pin Header
 
-[Full Specifications](https://up-board.org/up-xtreme-ptl/#TechSpecs) are available on up-board.org website.
+[Full Specifications](https://up-board.org/up-xtreme-ptl-edge/#TechSpecs) are available on up-board.org website.
 
 ## Pinout
 
