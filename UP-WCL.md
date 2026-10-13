@@ -9,7 +9,7 @@ Compatibility List:
 ## Hardware Specifications
 
 * Intel® Core™ 3 Series (formerly Wildcat Lake)
-* Intel® Arc™ Graphics (Intel® 3 Series)
+* Intel® Graphics (Intel® 3 Series)
 * Up to 24GB LPDDR5
 * Up to 256GB UFS
 * 40Pin Header
